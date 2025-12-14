@@ -1,4 +1,4 @@
-# Bannerlord GameMaster
+# Bannerlord GameMaster (BLGM)
 
 Console Commands Documentation
 
@@ -14,9 +14,21 @@ Console Commands Documentation
 
 ---
 
-## Welcome to GameMaster Documentation
+## Bannerlord.GameMaster (BLGM) Documentation
 
-GameMaster is a comprehensive mod for Mount & Blade II: Bannerlord that provides powerful console commands for managing heroes, clans, kingdoms, and game state. This documentation covers all available commands, their parameters, usage examples, and expected outputs.
+BLGM is a mod for Mount & Blade II: Bannerlord that provides console commands for managing heroes, clans, kingdoms, and game state. This documentation covers all available commands, their parameters, usage examples, and expected outputs. BLGM is intended as a foundation for other mods I am working on as well as a way to quickly to take control of a playthrough. This mod is also useful for testing, debugging, and troubleshooting other mods.
+
+All commands can be executing using entity Ids or entity names with including handling of partial matches and ambiguous matches. A query system is included to find entity Ids, names, and info by using partial or full Ids and names as well as tags.  <br /><br />
+
+
+**Example using tags to return all female wanderers**
+```
+gm.query.hero wanderer female
+```
+*parameters can be in any order, and you can also provide a search string searching Id's and names with or without tags*  <br /><br />
+
+
+BLGM is a work in progress and functionality will be added over time. All commands are extensively tested and have comprehensive error handling, but if missed any error case, please report it.
 
 ## Command Categories
 
