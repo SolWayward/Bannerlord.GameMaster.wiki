@@ -9,7 +9,7 @@
 <body>
     <header>
         <div class="header-content">
-            <h1>🎮 Bannerlord GameMaster</h1>
+            <h1>Bannerlord GameMaster</h1>
             <p class="subtitle">Console Commands Documentation</p>
         </div>
     </header>
@@ -40,7 +40,7 @@
             <h2>Command Categories</h2>
             <div class="command-grid">
                 <div class="command-category">
-                    <h3>🧙 Hero Management</h3>
+                    <h3>Hero Management</h3>
                     <p>
                         Commands for managing individual heroes including transferring clans, changing attributes,
                         managing state (alive/dead/prisoner), healing, and setting relationships between heroes.
@@ -55,7 +55,7 @@
                 </div>
 
                 <div class="command-category">
-                    <h3>🏰 Clan Management</h3>
+                    <h3>Clan Management</h3>
                     <p>
                         Commands for managing clans including adding heroes, managing gold distribution,
                         setting renown and tier, changing leadership, and destroying clans.
@@ -71,7 +71,7 @@
                 </div>
 
                 <div class="command-category">
-                    <h3>👑 Kingdom Management</h3>
+                    <h3>Kingdom Management</h3>
                     <p>
                         Commands for managing kingdoms including adding/removing clans, declaring war and peace,
                         transferring settlements, changing rulers, and destroying kingdoms.
@@ -87,7 +87,7 @@
                 </div>
 
                 <div class="command-category">
-                    <h3>🔍 Query Commands</h3>
+                    <h3>Query Commands</h3>
                     <p>
                         Advanced query commands for searching and filtering heroes, clans, and kingdoms
                         with flexible search criteria and type filters.
@@ -102,7 +102,7 @@
                 </div>
 
                 <div class="command-category">
-                    <h3>📝 Logger Commands</h3>
+                    <h3>Logger Commands</h3>
                     <p>
                         Commands for managing command logging, enabling detailed tracking of all console
                         commands executed for debugging and analysis purposes.
@@ -117,7 +117,7 @@
                 </div>
 
                 <div class="command-category">
-                    <h3>🧪 Testing Commands</h3>
+                    <h3>Testing Commands</h3>
                     <p>
                         Automated testing framework for validating console commands, running test suites,
                         and ensuring command reliability across game updates.
