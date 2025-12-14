@@ -28,7 +28,9 @@ gm.query.hero wanderer female
 *parameters can be in any order, and you can also provide a search string searching Id's and names with or without tags*  <br /><br />
 
 
-BLGM is a work in progress and functionality will be added over time. All commands are extensively tested and have comprehensive error handling, but if missed any error case, please report it.
+BLGM is a work in progress and functionality will be added over time. All commands are extensively tested and have comprehensive error handling, but if missed any error case, please report it.  <br /><br />
+
+**Note**: this mod also provides a C# api for use with other mods (undocumented) 
 
 ## Command Categories
 
