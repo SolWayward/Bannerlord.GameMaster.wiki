@@ -7,6 +7,7 @@
 - [Hero Commands](Hero-Commands)
 - [Clan Commands](Clan-Commands)
 - [Kingdom Commands](Kingdom-Commands)
+- [Item Management Commands](Item-Management-Commands)
 
 ### Query Commands
 - [Query Commands](Query-Commands)

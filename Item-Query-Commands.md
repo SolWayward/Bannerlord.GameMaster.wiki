@@ -333,6 +333,104 @@ gm.query.item horsearmor sort:value:desc
 gm.query.item horsearmor tier5 sort:name
 ```
 
+## Item Modifier Query Commands
+
+### gm.query.modifiers
+
+**Tag:** QUERY
+
+List all available item quality modifiers with their effects.
+
+**Parameters:**
+
+- `search` (string, Optional) - Search text to filter modifiers by name or ID
+
+**Examples:**
+
+List all modifiers:
+```
+gm.query.modifiers
+```
+
+Search for specific modifier:
+```
+gm.query.modifiers fine
+gm.query.modifiers masterwork
+gm.query.modifiers legendary
+```
+
+**Returns:**
+
+**Success:** "Found {count} modifier(s):"
+
+Displays a formatted table showing:
+- StringId
+- Name
+- Price Factor (multiplier applied to item value)
+
+Example output:
+```
+Found 10 modifier(s):
+
+StringId              Name                  Price Factor
+--------              ----                  ------------
+bent                  Bent                  x0.50
+chipped               Chipped               x0.75
+fine                  Fine                  x1.50
+masterwork            Masterwork            x2.50
+legendary             Legendary             x5.00
+```
+
+---
+
+### gm.query.modifier_info
+
+**Tag:** QUERY
+
+Display detailed information about a specific modifier.
+
+**Parameters:**
+
+- `modifier_name` (string, Required) - Modifier name or StringId
+
+**Examples:**
+
+Get detailed modifier info:
+```
+gm.query.modifier_info masterwork
+gm.query.modifier_info legendary
+gm.query.modifier_info fine
+```
+
+**Returns:**
+
+**Success:** Detailed information including:
+- StringId
+- Name
+- Price Multiplier
+- Damage Modifier
+- Speed Modifier
+- Missile Speed Modifier
+- Armor Modifier
+- Hit Points Modifier
+- Stack Count Modifier
+
+Example output:
+```
+Modifier Information:
+StringId: masterwork
+Name: Masterwork
+Price Multiplier: x2.50
+Damage Modifier: +3
+Speed Modifier: +2
+Missile Speed Modifier: +0
+Armor Modifier: +5
+Hit Points Modifier: +10
+Stack Count Modifier: +0
+```
+
+**Note:** Modifiers can only be applied to weapons and armor. Different modifiers provide different bonuses to item stats.
+
 ## Quick Reference
 
 **Basic Queries:**
@@ -340,11 +438,17 @@ gm.query.item horsearmor tier5 sort:name
 - `gm.query.item_any` - Search with OR logic
 - `gm.query.item_info` - Detailed item information
 
+**Modifier Queries:**
+- `gm.query.modifiers` - List all quality modifiers
+- `gm.query.modifier_info` - Detailed modifier information
+
 **Common Searches:**
 - `gm.query.item bow tier5` - Tier 5 bows
 - `gm.query.item armor civilian` - Civilian clothing
 - `gm.query.item weapon combat tier4` - Tier 4 combat weapons
 - `gm.query.item sort:value:desc` - Most expensive items
+- `gm.query.modifiers legendary` - Search for legendary modifier
+- `gm.query.modifier_info masterwork` - Get masterwork modifier stats
 
 **Tips:**
 1. Start broad, then narrow with additional filters
@@ -352,6 +456,8 @@ gm.query.item horsearmor tier5 sort:name
 3. Sort by value to find best deals or most expensive items
 4. Use civilian/combat filters to find specific equipment types
 5. Use item_any to compare different weapon or armor types
+6. Check modifier effects with `gm.query.modifier_info` before applying them
+7. Use `gm.query.modifiers` to discover all available quality levels
 
 ---
 

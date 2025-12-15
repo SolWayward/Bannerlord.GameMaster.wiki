@@ -11,7 +11,9 @@ For source code documentation, use this link instead:
 - [Hero Commands](Hero-Commands)
 - [Clan Commands](Clan-Commands)
 - [Kingdom Commands](Kingdom-Commands)
+- [Item Management Commands](Item-Management-Commands)
 - [Query Commands](Query-Commands)
+- [Item Query Commands](Item-Query-Commands)
 - [Logger Commands](Logger-Commands)
 - [Testing Commands](Testing-Commands)
 
@@ -72,16 +74,32 @@ Commands for managing kingdoms including adding/removing clans, declaring war an
 
 [View Kingdom Commands](Kingdom-Commands)
 
+### Item Management
+
+Commands for managing hero inventories and equipment. Add, remove, and transfer items between party inventories. Equip and unequip items for both battle and civilian equipment sets.
+
+- Add/remove items from party inventories
+- Transfer items between parties
+- Equip/unequip items and manage equipment slots
+- View all equipped items
+- Manage both battle and civilian equipment
+
+[View Item Management Commands](Item-Management-Commands)
+
 ### Query Commands
 
-Advanced query commands for searching and filtering heroes, clans, and kingdoms with flexible search criteria and type filters.
+Advanced query commands for searching and filtering heroes, clans, kingdoms, and items with flexible search criteria and type filters.
 
 - Search heroes by name, type, and status
 - Query clans with type filters
 - Find kingdoms and view detailed info
+- Search items by type, tier, and properties
 - Support for AND/OR logic in searches
+- Advanced sorting options
 
 [View Query Commands](Query-Commands)
+
+[View Item Query Commands](Item-Query-Commands)
 
 ### Logger Commands
 
@@ -137,6 +155,18 @@ Finds all female lords in the Empire faction.
 gm.kingdom.declare_war empire battania
 ```
 Declares war between the Empire and Battania kingdoms.
+
+**Adding Items to Inventory:**
+```
+gm.item.add imperial_sword 5 player
+```
+Adds 5 Imperial Swords to the player's party inventory.
+
+**Equipping Items:**
+```
+gm.item.equip chainmail player
+```
+Equips chainmail to the player's battle equipment.
 
 ## Command Conventions
 
