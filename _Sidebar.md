@@ -10,6 +10,7 @@
 
 ### Query Commands
 - [Query Commands](Query-Commands)
+- [Item Query Commands](Item-Query-Commands)
 
 ### System Commands
 - [Logger Commands](Logger-Commands)

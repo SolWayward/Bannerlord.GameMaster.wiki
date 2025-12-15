@@ -20,6 +20,7 @@ Search for heroes using text search and type filters with AND logic (all criteri
 
 - `[search terms]` (string, Optional) - Text to search in hero names, IDs, clan names, and kingdom names
 - `[type keywords]` (keywords, Optional) - Type filters: `lord`, `wanderer`, `notable`, `merchant`, `child`, `female`, `male`, `clanleader`, `kingdomruler`, `partyleader`, `fugitive`, `alive`, `dead`, `prisoner`, `withoutclan`, `withoutkingdom`, `married`
+- `[sort parameters]` (string, Optional) - Sorting: `sort:field` or `sort:field:desc`. Fields: `id`, `name`, `age`, `clan`, `kingdom`, or any type flag
 
 **Examples:**
 
@@ -43,6 +44,26 @@ Search by name:
 gm.query.hero john
 ```
 
+Sort heroes by name:
+```
+gm.query.hero sort:name
+```
+
+Sort by age (oldest first):
+```
+gm.query.hero sort:age:desc
+```
+
+Sort lords by clan name:
+```
+gm.query.hero lord sort:clan
+```
+
+Sort by wanderer type (wanderers first):
+```
+gm.query.hero sort:wanderer
+```
+
 **Returns:**
 
 **Success:** "Found {count} hero(es) matching {criteria}:"
@@ -63,6 +84,7 @@ Search for heroes using OR logic (matches ANY of the specified criteria instead 
 
 - `[search terms]` (string, Optional) - Text to search in hero names and identifiers
 - `[type keywords]` (keywords, Optional) - Same type keywords as gm.query.hero, but uses OR logic
+- `[sort parameters]` (string, Optional) - Same sorting options as gm.query.hero
 
 **Examples:**
 
@@ -122,6 +144,7 @@ Search for clans using text search and type filters with AND logic (all criteria
 
 - `[search terms]` (string, Optional) - Text to search in clan names, IDs, and kingdom names
 - `[type keywords]` (keywords, Optional) - Type filters: `active`, `eliminated`, `bandit`, `nonbandit`, `noble`, `minor`, `rebel`, `mercenary`, `mafia`, `outlaw`, `nomad`, `sect`, `withoutkingdom`, `empty`, `player`
+- `[sort parameters]` (string, Optional) - Sorting: `sort:field` or `sort:field:desc`. Fields: `id`, `name`, `tier`, `gold`, `renown`, `kingdom`, `heroes`, or any type flag
 
 **Examples:**
 
@@ -145,6 +168,21 @@ Find mercenary clans:
 gm.query.clan mercenary
 ```
 
+Sort clans by gold (richest first):
+```
+gm.query.clan sort:gold:desc
+```
+
+Sort noble clans by renown:
+```
+gm.query.clan noble sort:renown:desc
+```
+
+Sort by mercenary type (mercenaries first):
+```
+gm.query.clan sort:mercenary
+```
+
 **Returns:**
 
 **Success:** "Found {count} clan(s) matching {criteria}:"
@@ -165,6 +203,7 @@ Search for clans using OR logic (matches ANY of the specified criteria).
 
 - `[search terms]` (string, Optional) - Text to search in clan names and identifiers
 - `[type keywords]` (keywords, Optional) - Same type keywords as gm.query.clan, but uses OR logic
+- `[sort parameters]` (string, Optional) - Same sorting options as gm.query.clan
 
 **Examples:**
 
@@ -225,6 +264,7 @@ Search for kingdoms using text search and type filters with AND logic (all crite
 
 - `[search terms]` (string, Optional) - Text to search in kingdom names and IDs
 - `[type keywords]` (keywords, Optional) - Type filters: `active`, `eliminated`, `empty`, `player`, `atwar`
+- `[sort parameters]` (string, Optional) - Sorting: `sort:field` or `sort:field:desc`. Fields: `id`, `name`, `clans`, `heroes`, `fiefs`, `strength`, `ruler`, or any type flag
 
 **Examples:**
 
@@ -241,6 +281,21 @@ gm.query.kingdom empire
 Find eliminated kingdoms:
 ```
 gm.query.kingdom eliminated
+```
+
+Sort kingdoms by military strength (strongest first):
+```
+gm.query.kingdom sort:strength:desc
+```
+
+Sort kingdoms at war by clan count:
+```
+gm.query.kingdom atwar sort:clans:desc
+```
+
+Sort by atwar type (kingdoms at war first):
+```
+gm.query.kingdom sort:atwar
 ```
 
 **Returns:**
