@@ -1,6 +1,9 @@
 # Bannerlord GameMaster (BLGM)
 
-Console Commands Documentation
+**This wiki is for user documentation for using the BLGM within the game**
+
+For source code documentation, use this link instead:
+[Source Code Documentation](https://solwayward.github.io/Bannerlord.GameMaster/)
 
 ## Navigation
 
