@@ -460,6 +460,243 @@ Equipped items for Player:
   (No other civilian equipment)
 ```
 
+## Equipment Save/Load
+
+Save and load hero equipment sets to/from files for easy equipment management, backup, and sharing. The system supports both **battle equipment** and **civilian equipment**, storing them in JSON format for easy editing and version control. Equipment files are automatically saved to `Documents\Mount and Blade II Bannerlord\Configs\GameMaster\HeroSets\`.
+
+### Commands
+
+| Command | Description | Example |
+|---------|-------------|---------|
+| `gm.item.save_equipment` | Save hero's battle equipment to file | `gm.item.save_equipment player my_loadout` |
+| `gm.item.save_equipment_civilian` | Save hero's civilian equipment to file | `gm.item.save_equipment_civilian player fancy_clothes` |
+| `gm.item.save_equipment_both` | Save both equipment sets to files | `gm.item.save_equipment_both player complete_set` |
+| `gm.item.load_equipment` | Load hero's battle equipment from file | `gm.item.load_equipment player my_loadout` |
+| `gm.item.load_equipment_civilian` | Load hero's civilian equipment from file | `gm.item.load_equipment_civilian player fancy_clothes` |
+| `gm.item.load_equipment_both` | Load both equipment sets from files | `gm.item.load_equipment_both player complete_set` |
+
+---
+
+### gm.item.save_equipment
+
+**Tag:** EQUIPMENT_IO
+
+Saves a hero's **battle equipment** to a JSON file, including all item modifiers (quality levels).
+
+**Parameters:**
+- `hero_query` (string, Required) - Hero identifier (StringId or partial name match)
+- `filename` (string, Required) - Name for the equipment file (without extension)
+
+**Example:**
+```
+gm.item.save_equipment player warrior_build
+```
+
+**File Location:** `Documents\Mount and Blade II Bannerlord\Configs\GameMaster\HeroSets\warrior_build.json`
+
+**Returns:**
+**Success:** "Saved {hero_name}'s battle equipment to {filepath}"
+
+---
+
+### gm.item.save_equipment_civilian
+
+**Tag:** EQUIPMENT_IO
+
+Saves a hero's **civilian equipment** to a JSON file, including all item modifiers.
+
+**Parameters:**
+- `hero_query` (string, Required) - Hero identifier (StringId or partial name match)
+- `filename` (string, Required) - Name for the equipment file (without extension)
+
+**Example:**
+```
+gm.item.save_equipment_civilian player town_clothes
+```
+
+**File Location:** `Documents\Mount and Blade II Bannerlord\Configs\GameMaster\HeroSets\civilian\town_clothes.json`
+
+**Returns:**
+**Success:** "Saved {hero_name}'s civilian equipment to {filepath}"
+
+---
+
+### gm.item.save_equipment_both
+
+**Tag:** EQUIPMENT_IO
+
+Saves **both battle and civilian equipment** to separate JSON files with a single command.
+
+**Parameters:**
+- `hero_query` (string, Required) - Hero identifier (StringId or partial name match)
+- `filename` (string, Required) - Base name for the equipment files (without extension)
+
+**Example:**
+```
+gm.item.save_equipment_both player complete_setup
+```
+
+**File Locations:**
+- Battle: `Documents\Mount and Blade II Bannerlord\Configs\GameMaster\HeroSets\complete_setup.json`
+- Civilian: `Documents\Mount and Blade II Bannerlord\Configs\GameMaster\HeroSets\civilian\complete_setup.json`
+
+**Returns:**
+**Success:** "Saved {hero_name}'s battle equipment to {battle_filepath}" and "Saved {hero_name}'s civilian equipment to {civilian_filepath}"
+
+---
+
+### gm.item.load_equipment
+
+**Tag:** EQUIPMENT_IO
+
+Loads a hero's **battle equipment** from a previously saved JSON file.
+
+**Parameters:**
+- `hero_query` (string, Required) - Hero identifier (StringId or partial name match)
+- `filename` (string, Required) - Name of the equipment file (without extension)
+
+**Example:**
+```
+gm.item.load_equipment companion warrior_build
+```
+
+**File Location:** `Documents\Mount and Blade II Bannerlord\Configs\GameMaster\HeroSets\warrior_build.json`
+
+**Returns:**
+**Success:** "Loaded battle equipment for {hero_name} from {filepath}. Equipped {count} items."
+
+**Note:** If an item from the saved equipment doesn't exist in the current game, it will be skipped with a notification.
+
+---
+
+### gm.item.load_equipment_civilian
+
+**Tag:** EQUIPMENT_IO
+
+Loads a hero's **civilian equipment** from a previously saved JSON file.
+
+**Parameters:**
+- `hero_query` (string, Required) - Hero identifier (StringId or partial name match)
+- `filename` (string, Required) - Name of the equipment file (without extension)
+
+**Example:**
+```
+gm.item.load_equipment_civilian player town_clothes
+```
+
+**File Location:** `Documents\Mount and Blade II Bannerlord\Configs\GameMaster\HeroSets\civilian\town_clothes.json`
+
+**Returns:**
+**Success:** "Loaded civilian equipment for {hero_name} from {filepath}. Equipped {count} items."
+
+**Note:** Missing items are skipped during load with notification.
+
+---
+
+### gm.item.load_equipment_both
+
+**Tag:** EQUIPMENT_IO
+
+Loads **both battle and civilian equipment** from previously saved JSON files with a single command.
+
+**Parameters:**
+- `hero_query` (string, Required) - Hero identifier (StringId or partial name match)
+- `filename` (string, Required) - Base name of the equipment files (without extension)
+
+**Example:**
+```
+gm.item.load_equipment_both player complete_setup
+```
+
+**File Locations:**
+- Battle: `Documents\Mount and Blade II Bannerlord\Configs\GameMaster\HeroSets\complete_setup.json`
+- Civilian: `Documents\Mount and Blade II Bannerlord\Configs\GameMaster\HeroSets\civilian\complete_setup.json`
+
+**Returns:**
+**Success:** "Loaded battle equipment for {hero_name} from {battle_filepath}. Equipped {count} items." and "Loaded civilian equipment for {hero_name} from {civilian_filepath}. Equipped {count} items."
+
+**Note:** Handles cases where only one file exists gracefully - loads available equipment and reports any missing files.
+
+---
+
+### Usage Examples
+
+**Save Current Equipment:**
+```
+# Save player's battle equipment before experimenting
+gm.item.save_equipment player backup_before_test
+
+# Save player's civilian equipment
+gm.item.save_equipment_civilian player my_town_outfit
+
+# Save both sets at once
+gm.item.save_equipment_both player full_backup
+```
+
+**Load Saved Equipment:**
+```
+# Restore previously saved battle equipment
+gm.item.load_equipment player backup_before_test
+
+# Load civilian equipment
+gm.item.load_equipment_civilian player my_town_outfit
+
+# Load both sets at once
+gm.item.load_equipment_both player full_backup
+```
+
+**Create Equipment Templates:**
+```
+# Save a well-equipped hero as a template
+gm.item.save_equipment_both elite_guard cavalry_template
+
+# Apply the template to new companions
+gm.item.load_equipment_both new_companion cavalry_template
+```
+
+**Transfer Equipment Between Heroes:**
+```
+# Save equipment from one hero
+gm.item.save_equipment lord_1_1 lord_equipment
+
+# Load it onto another hero
+gm.item.load_equipment companion lord_equipment
+```
+
+### File Locations
+
+Equipment files are stored in your Bannerlord configuration directory:
+
+**Battle Equipment Files:**
+```
+Documents\Mount and Blade II Bannerlord\Configs\GameMaster\HeroSets\{filename}.json
+```
+
+**Civilian Equipment Files:**
+```
+Documents\Mount and Blade II Bannerlord\Configs\GameMaster\HeroSets\civilian\{filename}.json
+```
+
+The files are saved in **JSON format**, making them easy to:
+- Edit manually with a text editor
+- Share with other players
+- Version control with Git
+- Backup and restore
+
+### Notes
+
+1. **Automatic File Extension:** The `.json` extension is automatically added if not provided in the filename.
+
+2. **Item Modifiers Preserved:** Equipment quality modifiers (Fine, Masterwork, Legendary, etc.) are saved and restored with the equipment.
+
+3. **Missing Items Handled Gracefully:** If an item from a saved equipment file doesn't exist in the current game (e.g., from a mod that's no longer installed), it will be skipped during load with a notification, and other items will still be equipped.
+
+4. **Partial Loads:** The `load_both` command handles cases where only one equipment file exists (e.g., you only saved battle equipment). It will load available equipment and report which files were found/missing.
+
+5. **Directory Auto-Creation:** The `HeroSets` directories are automatically created if they don't exist when saving equipment.
+
+6. **Overwrite Warning:** Saving equipment with an existing filename will overwrite the previous file without warning.
+
 ## Quick Reference
 
 **Inventory Management:**
@@ -477,6 +714,14 @@ Equipped items for Player:
 - `gm.item.unequip_all` - Unequip all items (moves to inventory)
 - `gm.item.remove_equipped` - Delete all equipped items
 - `gm.item.list_equipped` - View all equipped items
+
+**Equipment Save/Load:**
+- `gm.item.save_equipment` - Save battle equipment to file
+- `gm.item.save_equipment_civilian` - Save civilian equipment to file
+- `gm.item.save_equipment_both` - Save both equipment sets
+- `gm.item.load_equipment` - Load battle equipment from file
+- `gm.item.load_equipment_civilian` - Load civilian equipment from file
+- `gm.item.load_equipment_both` - Load both equipment sets
 
 ## Equipment Slots
 
@@ -509,6 +754,10 @@ Equipped items for Player:
 8. **Item Modifiers:** Quality modifiers (fine, masterwork, legendary, etc.) affect item stats and value. Use `gm.query.modifiers` to see all available modifiers and their effects.
 
 9. **Batch Modifier Changes:** Use `gm.item.set_equipped_modifier` or `gm.item.set_inventory_modifier` to quickly upgrade/downgrade all items at once.
+
+10. **Equipment Backup:** Use `gm.item.save_equipment_both` to save equipment before making experimental changes. You can quickly restore it with `gm.item.load_equipment_both` if needed.
+
+11. **Equipment Templates:** Create reusable equipment templates by saving well-equipped heroes' gear, then load them onto new companions or heroes as needed.
 
 ## Related Commands
 
