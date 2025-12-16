@@ -23,13 +23,6 @@ Manage individual heroes including their attributes, skills, relationships, heal
 
 [View Hero Management Commands](API-Hero-Overview)
 
-**Key Capabilities:**
-- Create custom heroes (Planned)
-- Modify attributes, skills, and traits (Planned)
-- Manage relationships between characters
-- Control hero health and state
-- Teleport heroes to locations (Planned)
-- Imprison and release heroes
 
 ---
 
@@ -41,14 +34,6 @@ Create and manage clans, control membership, manage resources, and handle politi
 
 [View Clan Management Commands](API-Clan-Overview)
 
-**Key Capabilities:**
-- Create and destroy clans (Partial)
-- Add and remove clan members
-- Manage clan gold and resources
-- Set clan tier and renown
-- Change clan leadership
-- Manage kingdom affiliations
-
 ---
 
 ### [KINGDOM] Kingdom Management
@@ -58,12 +43,6 @@ Create and manage clans, control membership, manage resources, and handle politi
 Build and manage kingdoms, control diplomacy, manage clan membership, and shape the political landscape of Calradia.
 
 [View Kingdom Management Commands](API-Kingdom-Overview)
-
-**Key Capabilities:**
-- Create and destroy kingdoms (Partial)
-- Add and remove clans
-- Declare war and make peace
-- Change kingdom rulers
 
 ---
 
@@ -75,12 +54,6 @@ Add troops to hero parties. Build balanced military forces and strengthen armies
 
 [View Troop Management Commands](API-Troop-Overview)
 
-**Key Capabilities:**
-- Add troops to hero parties
-- Specify troop quantities
-- Instant Add whole formations or balanced armies (Planned)
-- Reinforce companions and lords
-
 ---
 
 ### [ITEM] Item Management
@@ -90,15 +63,6 @@ Add troops to hero parties. Build balanced military forces and strengthen armies
 Complete inventory and equipment control including adding items with quality modifiers, managing equipment slots, and saving/loading equipment sets.
 
 [View Item Management Commands](API-Item-Overview)
-
-**Key Capabilities:**
-- Add/remove items with quality modifiers
-- Equip weapons, armor, mounts, and harnesses
-- Save and load equipment sets
-- Manage inventory quantities
-- Refine, upgrade, and downgrade items
-- Control both battle and civilian equipment
-- Manage equipment slots
 
 ---
 
@@ -110,16 +74,7 @@ Advanced search and filtering system for heroes, clans, kingdoms, troops, and it
 
 [View Query Commands](API-Query-Overview)
 
-**Key Capabilities:**
-- Search heroes with multiple filters
-- Query clans by various criteria
-- Find kingdoms and view details
-- Search troops by formation, tier, culture
-- Query items by type and properties
-- Advanced sorting options
-- Detailed entity information
 
----
 
 ## Quick Reference Table
 
@@ -245,21 +200,6 @@ gm.query.hero --id lord_1_1 --details
 
 ---
 
-## Best Practices
-
-> **TIP:** Always use Query commands to find exact entity IDs before executing management commands
-
-> **TIP:** Enable command logging with `gm.log.enable` to track all command execution
-
-> **TIP:** Create save backups before using commands that make permanent changes
-
-> **TIP:** Test commands in a separate save file first to understand their effects
-
-> **NOTE:** Some commands make permanent changes that cannot be undone
-
-> **WARNING:** Commands like kill, destroy, and remove are irreversible - use with caution
-
----
 
 ## Command Categories Detail
 
@@ -327,37 +267,3 @@ gm.item.list_equipment hero_name
 ```
 
 ---
-
-## Related Pages
-
-### Getting Started
-- [Getting Started](Getting-Started) - Installation and basic usage
-- [Guide-Quick-Start](Guide-Quick-Start) - First commands guide
-
-### Reference Materials
-- [Reference-Index](Reference-Index) - All reference materials
-- [Reference-ItemModifiers](Reference-ItemModifiers) - Item quality modifiers
-- [Reference-EquipmentSlots](Reference-EquipmentSlots) - Equipment slot reference
-
-### User Guides
-- [Guide-Query-Syntax](Guide-Query-Syntax) - Query system guide
-- [Guide-Best-Practices](Guide-Best-Practices) - Best practices
-- [Guide-Troubleshooting](Guide-Troubleshooting) - Common issues
-
----
-
-## Support
-
-### Need Help?
-
-- **[Guide-Troubleshooting](Guide-Troubleshooting)** - Solutions to common problems
-- **[Guide-Query-Syntax](Guide-Query-Syntax)** - Learn the query system
-- **GitHub Issues** - Report bugs and request features
-
-### Contributing
-
-We welcome documentation improvements and command suggestions. Visit our repository to contribute.
-
----
-
-**Next Steps:** Choose a command category above to explore available commands, or visit the [Getting Started](Getting-Started) guide for basic usage.
