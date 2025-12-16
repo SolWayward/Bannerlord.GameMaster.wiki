@@ -1,6 +1,6 @@
 # Bannerlord GameMaster Wiki
 
-**Version:** 1.0.0
+**Version:** 1.3.10.5
 **Last Updated:** 2025-12-16
 
 Welcome to the official documentation for Bannerlord GameMaster, a comprehensive mod that provides powerful console commands for managing and customizing your Mount & Blade II: Bannerlord gameplay experience.
@@ -28,13 +28,7 @@ Bannerlord GameMaster is a modding tool that gives you complete control over you
 
 
 ## Getting Started
-
-New to Bannerlord GameMaster? Start here:
-
-1. [Getting Started](Getting-Started) - Installation and basic usage
-2. [API Reference](API-Reference) - Browse all available commands
-3. [Guide-Query-Syntax](Guide-Query-Syntax) - Learn the powerful query system
-4. [Guide-Best-Practices](Guide-Best-Practices) - Tips and best practices
+ - [API Reference](API-Reference) - Browse all available commands
 
 ---
 
@@ -49,58 +43,10 @@ New to Bannerlord GameMaster? Start here:
 
 ### Query & Search
 - [Query Commands](API-Query-Overview) - 18 commands for searching entities
-- [Guide-Query-Syntax](Guide-Query-Syntax) - Query syntax guide
-
-### Reference & Guides
-- [Reference-Index](Reference-Index) - All reference materials
-- [Guide-Best-Practices](Guide-Best-Practices) - Best practices guide
-- [Guide-Troubleshooting](Guide-Troubleshooting) - Troubleshooting guide
 
 ---
 
 ## Documentation Structure
-
-### Command Documentation
-Each command is documented with:
-- Complete syntax and parameters
-- Multiple usage examples
-- Return values and error conditions
-- Related commands and workflows
-- Best practices and tips
-
-### Reference Materials
-Comprehensive references for:
-- [Cultures](Reference-Cultures)
-- [Traits](Reference-Traits)
-- [Skills](Reference-Skills)
-- [Attributes](Reference-Attributes)
-- [Item Types](Reference-ItemTypes)
-- [Item Modifiers](Reference-ItemModifiers)
-- [Equipment Slots](Reference-EquipmentSlots)
-- [Factions](Reference-Factions)
-
-### User Guides
-Detailed guides covering:
-- [Quick Start Guide](Guide-Quick-Start)
-- [Query Syntax Guide](Guide-Query-Syntax)
-- [Best Practices](Guide-Best-Practices)
-- [Troubleshooting](Guide-Troubleshooting)
-
----
-
-## Support & Community
-
-### Getting Help
-- [Troubleshooting Guide](Guide-Troubleshooting) - Common issues and solutions
-- GitHub Issues - Report bugs and request features
-- Community Forums - Discuss with other users
-
-### Contributing
-We welcome contributions! See our contribution guidelines for:
-- Reporting bugs
-- Suggesting features
-- Improving documentation
-- Submitting code
 
 ---
 
@@ -115,15 +61,3 @@ We welcome contributions! See our contribution guidelines for:
 - Expanded troop management capabilities
 
 ---
-
-## License & Credits
-
-Bannerlord GameMaster is developed and maintained by the community.
-
-Mount & Blade II: Bannerlord is developed by TaleWorlds Entertainment.
-
-For source code documentation, visit: [Source Code Documentation](https://solwayward.github.io/Bannerlord.GameMaster/)
-
----
-
-**Ready to get started?** Check out the [Getting Started Guide](Getting-Started)
