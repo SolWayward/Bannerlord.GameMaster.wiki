@@ -17,7 +17,6 @@ Bannerlord GameMaster is a modding tool that gives you complete control over you
 
 | Section | Description | Commands |
 |---------|-------------|----------|
-| [Getting Started](Getting-Started) | Installation, setup, and first commands | - |
 | [API Reference](API-Reference) | Complete command reference | 70+ commands |
 | [Hero Management](API-Hero-Overview) | Manage characters and relationships | 12 commands |
 | [Clan Management](API-Clan-Overview) | Control clans and memberships | 10 commands |
