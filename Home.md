@@ -1,198 +1,287 @@
-# Bannerlord GameMaster (BLGM)
+# Bannerlord GameMaster Wiki
 
-**This wiki is for user documentation for using the BLGM within the game**
+**Version:** 1.0.0
+**Last Updated:** 2025-12-16
 
-For source code documentation, use this link instead:
-[Source Code Documentation](https://solwayward.github.io/Bannerlord.GameMaster/)
-
-## Navigation
-
-- [Home](Home)
-- [Hero Commands](Hero-Commands)
-- [Clan Commands](Clan-Commands)
-- [Kingdom Commands](Kingdom-Commands)
-- [Item Management Commands](Item-Management-Commands)
-- [Query Commands](Query-Commands)
-- [Item Query Commands](Item-Query-Commands)
-- [Logger Commands](Logger-Commands)
-- [Testing Commands](Testing-Commands)
+Welcome to the official documentation for Bannerlord GameMaster, a comprehensive mod that provides powerful console commands for managing and customizing your Mount & Blade II: Bannerlord gameplay experience.
 
 ---
 
-## Bannerlord.GameMaster (BLGM) Documentation
+## What is Bannerlord GameMaster?
 
-BLGM is a mod for Mount & Blade II: Bannerlord that provides console commands for managing heroes, clans, kingdoms, and game state. This documentation covers all available commands, their parameters, usage examples, and expected outputs. BLGM is intended as a foundation for other mods I am working on as well as a way to quickly to take control of a playthrough. This mod is also useful for testing, debugging, and troubleshooting other mods.
+Bannerlord GameMaster is a modding tool that gives you complete control over your game through an extensive set of console commands. Whether you want to create custom scenarios, test game mechanics, or enhance your roleplaying experience, GameMaster provides the tools you need.
 
-All commands can be executing using entity Ids or entity names with including handling of partial matches and ambiguous matches. A query system is included to find entity Ids, names, and info by using partial or full Ids and names as well as tags.  <br /><br />
+---
 
+## Quick Links
 
-**Example using tags to return all female wanderers**
-```
-gm.query.hero wanderer female
-```
-*parameters can be in any order, and you can also provide a search string searching Id's and names with or without tags*  <br /><br />
+| Section | Description | Commands |
+|---------|-------------|----------|
+| [Getting Started](Getting-Started) | Installation, setup, and first commands | - |
+| [API Reference](API-Reference) | Complete command reference | 70+ commands |
+| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 12 commands |
+| [Clan Management](API-Clan-Overview) | Control clans and memberships | 10 commands |
+| [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 8 commands |
+| [Troop Management](API-Troop-Overview) | Add and manage troops | 1 command |
+| [Item Management](API-Item-Overview) | Inventory and equipment control | 20 commands |
+| [Query Commands](API-Query-Overview) | Search and filter entities | 18 commands |
 
-
-BLGM is a work in progress and functionality will be added over time. All commands are extensively tested and have comprehensive error handling, but if missed any error case, please report it.  <br /><br />
-
-**Note**: this mod also provides a C# api for use with other mods (undocumented) 
+---
 
 ## Command Categories
 
-### Hero Management
+### [HERO] Hero Management
+Manage characters, their attributes, skills, relationships, and more. Control hero age, gold, health, traits, and relationships between characters.
 
-Commands for managing individual heroes including transferring clans, changing attributes, managing state (alive/dead/prisoner), healing, and setting relationships between heroes.
+[Get Started with Hero Management](API-Hero-Overview)
 
-- Transfer heroes between clans
-- Kill, imprison, and release heroes
-- Modify age, gold, and health
-- Set relationships between heroes
+**Key Features:**
+- Create and modify heroes
+- Manage attributes and skills
+- Control relationships and traits
+- Teleport, heal, imprison heroes
+- Set age, gold, and health
 
-[View Hero Commands](Hero-Commands)
+### [CLAN] Clan Management
+Create and manage clans, control membership, resources, and political affiliations. Build powerful dynasties and manage clan hierarchies.
 
-### Clan Management
+[Get Started with Clan Management](API-Clan-Overview)
 
-Commands for managing clans including adding heroes, managing gold distribution, setting renown and tier, changing leadership, and destroying clans.
-
-- Add heroes to clans
-- Manage clan gold and distribute to members
+**Key Features:**
+- Create and destroy clans
+- Manage clan membership
+- Control gold and resources
 - Set renown and tier
-- Change clan leaders
-- Destroy clans
+- Manage leadership transitions
 
-[View Clan Commands](Clan-Commands)
+### [KINGDOM] Kingdom Management
+Build kingdoms, manage diplomacy, and control the political landscape. Create alliances, declare wars, and shape the world.
 
-### Kingdom Management
+[Get Started with Kingdom Management](API-Kingdom-Overview)
 
-Commands for managing kingdoms including adding/removing clans, declaring war and peace, transferring settlements, changing rulers, and destroying kingdoms.
-
-- Add/remove clans from kingdoms
+**Key Features:**
+- Create and destroy kingdoms
+- Manage clan membership
 - Declare war and make peace
-- Transfer settlements and fiefs
-- Change kingdom rulers
-- Destroy kingdoms
+- Control rulers and succession
+- Manage diplomatic relations
 
-[View Kingdom Commands](Kingdom-Commands)
+### [TROOP] Troop Management
+Add and manage troops in your party. Build balanced military forces and strengthen armies.
 
-### Item Management
+[Get Started with Troop Management](API-Troop-Overview)
 
-Commands for managing hero inventories and equipment. Add, remove, and transfer items between party inventories. Equip and unequip items for both battle and civilian equipment sets.
+**Key Features:**
+- Add troops to hero parties
+- Build balanced forces
+- Reinforce companions and lords
 
-- Add/remove items from party inventories
-- Transfer items between parties
-- Equip/unequip items and manage equipment slots
-- View all equipped items
-- Manage both battle and civilian equipment
+### [ITEM] Item Management
+Complete inventory and equipment control with quality modifiers and saved loadouts. Manage items, equipment slots, and create custom gear sets.
 
-[View Item Management Commands](Item-Management-Commands)
+[Get Started with Item Management](API-Item-Overview)
 
-### Query Commands
+**Key Features:**
+- Add/remove items with modifiers
+- Equip weapons, armor, mounts
+- Save and load equipment sets
+- Manage inventory quantities
+- Refine, upgrade, downgrade items
 
-Advanced query commands for searching and filtering heroes, clans, kingdoms, and items with flexible search criteria and type filters.
+### [QUERY] Query Commands
+Search and find entities with powerful filtering and sorting capabilities. Advanced search with AND/OR logic and multiple filters.
 
-- Search heroes by name, type, and status
-- Query clans with type filters
-- Find kingdoms and view detailed info
-- Search items by type, tier, and properties
-- Support for AND/OR logic in searches
-- Advanced sorting options
+[Get Started with Query Commands](API-Query-Overview)
 
-[View Query Commands](Query-Commands)
+**Key Features:**
+- Search heroes, clans, kingdoms
+- Find troops and items
+- Advanced filtering options
+- Sort by multiple criteria
+- Detailed entity information
 
-[View Item Query Commands](Item-Query-Commands)
+---
 
-### Logger Commands
+## Key Features
 
-Commands for managing command logging, enabling detailed tracking of all console commands executed for debugging and analysis purposes.
+### Powerful Query System
+Search and filter heroes, clans, kingdoms, troops, and items with advanced syntax:
+```
+query.hero --name "John" --culture empire --age>25 --sort age
+```
 
-- Enable/disable command logging
-- View logging status and statistics
-- Clear log files
-- Configure custom log paths
+### Equipment Management
+Save and load complete equipment sets for your heroes:
+```
+item.save_equipment my_hero "Battle Loadout"
+item.load_equipment my_hero "Battle Loadout"
+```
 
-[View Logger Commands](Logger-Commands)
+### Item Quality Control
+Add items with specific quality modifiers:
+```
+item.add my_hero "Long Bow" --modifier masterwork --quantity 1
+```
 
-### Testing Commands
+### Comprehensive Coverage
+- 12 Hero management commands
+- 10 Clan management commands
+- 8 Kingdom management commands
+- 1 Troop management command
+- 20 Item management commands
+- 18 Query commands
+- Advanced filtering and sorting
 
-Automated testing framework for validating console commands, running test suites, and ensuring command reliability across game updates.
+---
 
-- Run all tests or specific categories
-- Execute individual test cases
-- View test results and reports
-- Register standard and integration tests
+## Conventions
 
-[View Testing Commands](Testing-Commands)
-
-## Getting Started
-
-**Note:** All commands must be entered in the Bannerlord console. Press `~` or `` ` `` to open the console in-game. All GameMaster commands begin with the `gm.` prefix.
-
-### Quick Start Guide
-
-**Basic Command Structure:**
+### Command Structure
+All commands follow a consistent pattern:
 ```
 gm.<category>.<command> [parameters]
 ```
 
-Replace `<category>` with hero, clan, kingdom, query, log, or test, and `<command>` with the specific command name.
+### Parameter Notation
+- `<parameter>` - **Required** parameter
+- `[parameter]` - **Optional** parameter
+- `hero_id` - Can be partial name or StringId
+- `clan_id` - Can be partial name or StringId
+- `kingdom_id` - Can be partial name or StringId
 
-### Common Usage Examples
-
-**Setting Hero Gold:**
-```
-gm.hero.set_gold lord_1_1 10000
-```
-Sets the gold of hero with ID "lord_1_1" to 10,000.
-
-**Searching for Heroes:**
-```
-gm.query.hero empire lord female
-```
-Finds all female lords in the Empire faction.
-
-**Declaring War:**
-```
-gm.kingdom.declare_war empire battania
-```
-Declares war between the Empire and Battania kingdoms.
-
-**Adding Items to Inventory:**
-```
-gm.item.add imperial_sword 5 player
-```
-Adds 5 Imperial Swords to the player's party inventory.
-
-**Equipping Items:**
-```
-gm.item.equip chainmail player
-```
-Equips chainmail to the player's battle equipment.
-
-## Command Conventions
-
-- **`<parameter>`** - **Required** - Parameters enclosed in angle brackets are required for the command to execute.
-- **`[parameter]`** - **Optional** - Parameters enclosed in square brackets are optional and can be omitted.
-- **`hero_id`** - **String** - Hero identifiers can be partial names or StringIds. The system will search for matches.
-- **`clan_id`** - **String** - Clan identifiers can be partial names or StringIds. The system will search for matches.
-- **`kingdom_id`** - **String** - Kingdom identifiers can be partial names or StringIds. The system will search for matches.
-
-## Important Notes
-
-**Warning:** Many commands make permanent changes to your game state. It is recommended to:
-
-- Create save backups before using commands
-- Test commands in a separate save file first
-- Enable logging with `gm.log.enable` to track all command usage
-- Some commands cannot be undone (e.g., killing heroes, destroying clans)
-
-## Support & Resources
-
-For more information about the GameMaster mod, bug reports, or feature requests, please visit the project repository or community forums. Each command page includes detailed documentation with parameters, examples, and expected outputs.
-
-**Tip:** Use the Query commands to find the exact IDs of heroes, clans, and kingdoms before using management commands. This ensures you're targeting the correct entities.
+### Entity Identifiers
+- Support partial name matching
+- Support StringId matching
+- Case-insensitive search
+- Handles ambiguous matches with selection prompts
 
 ---
 
-© 2024 Bannerlord GameMaster Mod - Console Commands Documentation
+## Best Practices
 
-All commands must be executed within the game console. Press ~ or ` to access.
+> **TIP:** Create save backups before using commands that make permanent changes
+
+> **TIP:** Use Query commands to find exact IDs before using management commands
+
+> **TIP:** Enable logging with `gm.log.enable` to track all command usage
+
+> **TIP:** Test commands in a separate save file first
+
+> **NOTE:** Some commands cannot be undone (e.g., killing heroes, destroying clans)
+
+---
+
+## Important Notes
+
+> **WARNING:** Many commands make permanent changes to your game state
+
+> **WARNING:** Always backup your saves before extensive command usage
+
+> **WARNING:** Some operations (kill, destroy) are irreversible
+
+> **NOTE:** Press `~` or `` ` `` to open the console in-game
+
+> **NOTE:** All GameMaster commands begin with the `gm.` prefix
+
+---
+
+## Getting Started
+
+New to Bannerlord GameMaster? Start here:
+
+1. [Getting Started](Getting-Started) - Installation and basic usage
+2. [API Reference](API-Reference) - Browse all available commands
+3. [Guide-Query-Syntax](Guide-Query-Syntax) - Learn the powerful query system
+4. [Guide-Best-Practices](Guide-Best-Practices) - Tips and best practices
+
+---
+
+## Browse by Category
+
+### Management Commands
+- [Hero Management](API-Hero-Overview) - 12 commands for character control
+- [Clan Management](API-Clan-Overview) - 10 commands for clan operations
+- [Kingdom Management](API-Kingdom-Overview) - 8 commands for kingdom control
+- [Troop Management](API-Troop-Overview) - 1 command for troop management
+- [Item Management](API-Item-Overview) - 20 commands for inventory control
+
+### Query & Search
+- [Query Commands](API-Query-Overview) - 18 commands for searching entities
+- [Guide-Query-Syntax](Guide-Query-Syntax) - Query syntax guide
+
+### Reference & Guides
+- [Reference-Index](Reference-Index) - All reference materials
+- [Guide-Best-Practices](Guide-Best-Practices) - Best practices guide
+- [Guide-Troubleshooting](Guide-Troubleshooting) - Troubleshooting guide
+
+---
+
+## Documentation Structure
+
+### Command Documentation
+Each command is documented with:
+- Complete syntax and parameters
+- Multiple usage examples
+- Return values and error conditions
+- Related commands and workflows
+- Best practices and tips
+
+### Reference Materials
+Comprehensive references for:
+- [Cultures](Reference-Cultures)
+- [Traits](Reference-Traits)
+- [Skills](Reference-Skills)
+- [Attributes](Reference-Attributes)
+- [Item Types](Reference-ItemTypes)
+- [Item Modifiers](Reference-ItemModifiers)
+- [Equipment Slots](Reference-EquipmentSlots)
+- [Factions](Reference-Factions)
+
+### User Guides
+Detailed guides covering:
+- [Quick Start Guide](Guide-Quick-Start)
+- [Query Syntax Guide](Guide-Query-Syntax)
+- [Best Practices](Guide-Best-Practices)
+- [Troubleshooting](Guide-Troubleshooting)
+
+---
+
+## Support & Community
+
+### Getting Help
+- [Troubleshooting Guide](Guide-Troubleshooting) - Common issues and solutions
+- GitHub Issues - Report bugs and request features
+- Community Forums - Discuss with other users
+
+### Contributing
+We welcome contributions! See our contribution guidelines for:
+- Reporting bugs
+- Suggesting features
+- Improving documentation
+- Submitting code
+
+---
+
+## Recent Updates
+
+**Version 1.0.0** (2025-12-16)
+- Complete wiki restructuring with hierarchical organization
+- Added comprehensive command documentation
+- Implemented advanced query system
+- Added equipment save/load functionality
+- Enhanced item management with quality modifiers
+- Expanded troop management capabilities
+
+---
+
+## License & Credits
+
+Bannerlord GameMaster is developed and maintained by the community.
+
+Mount & Blade II: Bannerlord is developed by TaleWorlds Entertainment.
+
+For source code documentation, visit: [Source Code Documentation](https://solwayward.github.io/Bannerlord.GameMaster/)
+
+---
+
+**Ready to get started?** Check out the [Getting Started Guide](Getting-Started)
