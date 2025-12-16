@@ -24,11 +24,11 @@ Manage individual heroes including their attributes, skills, relationships, heal
 [View Hero Management Commands](API-Hero-Overview)
 
 **Key Capabilities:**
-- Create custom heroes
-- Modify attributes, skills, and traits
+- Create custom heroes (Planned)
+- Modify attributes, skills, and traits (Planned)
 - Manage relationships between characters
 - Control hero health and state
-- Teleport heroes to locations
+- Teleport heroes to locations (Planned)
 - Imprison and release heroes
 
 ---
@@ -42,7 +42,7 @@ Create and manage clans, control membership, manage resources, and handle politi
 [View Clan Management Commands](API-Clan-Overview)
 
 **Key Capabilities:**
-- Create and destroy clans
+- Create and destroy clans (Partial)
 - Add and remove clan members
 - Manage clan gold and resources
 - Set clan tier and renown
@@ -60,18 +60,16 @@ Build and manage kingdoms, control diplomacy, manage clan membership, and shape 
 [View Kingdom Management Commands](API-Kingdom-Overview)
 
 **Key Capabilities:**
-- Create and destroy kingdoms
+- Create and destroy kingdoms (Partial)
 - Add and remove clans
 - Declare war and make peace
 - Change kingdom rulers
-- Manage diplomatic relations
-- Control political structure
 
 ---
 
 ### [TROOP] Troop Management
 
-**Commands:** 1 | **Status:** STABLE
+**Commands:** 1 | **Status:** Inprogress
 
 Add troops to hero parties. Build balanced military forces and strengthen armies with specific troop types.
 
@@ -80,7 +78,7 @@ Add troops to hero parties. Build balanced military forces and strengthen armies
 **Key Capabilities:**
 - Add troops to hero parties
 - Specify troop quantities
-- Build balanced forces
+- Instant Add whole formations or balanced armies (Planned)
 - Reinforce companions and lords
 
 ---
