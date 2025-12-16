@@ -65,9 +65,9 @@ The hero query parameter accepts:
 Create a basic balanced force for the player:
 
 ```
-gm.troops.give_hero_troops imperial_recruit 50 player
-gm.troops.give_hero_troops battanian_tribesman 50 player
-gm.troops.give_hero_troops aserai_recruit 30 player
+gm.troops.give_hero_troops player imperial_recruit 50
+gm.troops.give_hero_troops player battanian_tribesman 50
+gm.troops.give_hero_troops player aserai_recruit 30
 ```
 
 **Result:** Player receives 130 recruits from multiple cultures for diverse army composition.
@@ -77,10 +77,10 @@ gm.troops.give_hero_troops aserai_recruit 30 player
 Build a powerful army with high-tier troops:
 
 ```
-gm.troops.give_hero_troops imperial_legionary 30 player
-gm.troops.give_hero_troops battanian_fian_champion 20 player
-gm.troops.give_hero_troops vlandian_knight 15 player
-gm.troops.give_hero_troops imperial_elite_cataphract 10 player
+gm.troops.give_hero_troops player imperial_legionary 30
+gm.troops.give_hero_troops player battanian_fian_champion 20
+gm.troops.give_hero_troops player vlandian_knight 15
+gm.troops.give_hero_troops player imperial_elite_cataphract 10
 ```
 
 **Result:** Player has an elite 75-troop force with specialized high-tier units.
@@ -90,8 +90,8 @@ gm.troops.give_hero_troops imperial_elite_cataphract 10 player
 Give troops to companions in your party:
 
 ```
-gm.troops.give_hero_troops imperial_infantry 25 companion_name
-gm.troops.give_hero_troops empire_horseman 10 companion_name
+gm.troops.give_hero_troops companion_name imperial_infantry 25
+gm.troops.give_hero_troops companion_name empire_horseman 10
 ```
 
 **Result:** Companion receives 35 troops for independent operations.
@@ -101,9 +101,9 @@ gm.troops.give_hero_troops empire_horseman 10 companion_name
 Reinforce allied lords for campaign support:
 
 ```
-gm.troops.give_hero_troops imperial_palatine_guard 20 lord_1_1
-gm.troops.give_hero_troops imperial_elite_cataphract 15 lord_1_1
-gm.troops.give_hero_troops imperial_bucellarii 10 lord_1_1
+gm.troops.give_hero_troops lord_1_1 imperial_palatine_guard 20
+gm.troops.give_hero_troops lord_1_1 imperial_elite_cataphract 15
+gm.troops.give_hero_troops lord_1_1 imperial_bucellarii 10
 ```
 
 **Result:** Allied lord has a stronger army for coordinated military operations.
@@ -113,10 +113,10 @@ gm.troops.give_hero_troops imperial_bucellarii 10 lord_1_1
 Create a tactically balanced force:
 
 ```
-gm.troops.give_hero_troops imperial_legionary 40 player
-gm.troops.give_hero_troops imperial_archer 30 player
-gm.troops.give_hero_troops imperial_cavalry 20 player
-gm.troops.give_hero_troops imperial_cataphract 10 player
+gm.troops.give_hero_troops player imperial_legionary 40
+gm.troops.give_hero_troops player imperial_archer 30
+gm.troops.give_hero_troops player imperial_cavalry 20
+gm.troops.give_hero_troops player imperial_cataphract 10
 ```
 
 **Result:** 100-troop army with 40% infantry, 30% archers, 30% cavalry.

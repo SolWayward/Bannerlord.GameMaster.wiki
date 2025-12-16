@@ -5,16 +5,16 @@
 ## Syntax
 
 ```
-gm.troop.give_hero_troops <troop_query> <count> <hero_query>
+gm.troop.give_hero_troops <hero_query> <troop_query> <count>
 ```
 
 ## Parameters
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
+| `hero_query` | string | Yes | Query to find the target hero (e.g., "player", "raganvad") |
 | `troop_query` | string | Yes | Query to find the troop character (e.g., "imperial_recruit", "battanian") |
 | `count` | integer | Yes | Number of troops to add (range: 1-10000) |
-| `hero_query` | string | Yes | Query to find the target hero (e.g., "player", "raganvad") |
 
 ## Requirements
 
@@ -25,7 +25,7 @@ gm.troop.give_hero_troops <troop_query> <count> <hero_query>
 ## Examples
 
 ```bash
-gm.troop.give_hero_troops imperial_recruit 10 player
+gm.troop.give_hero_troops player imperial_recruit 10
 ```
 
 **Output:**
@@ -35,7 +35,7 @@ Party: Player's Army
 ```
 
 ```bash
-gm.troop.give_hero_troops battanian_highborn_warrior 5 raganvad
+gm.troop.give_hero_troops raganvad battanian_highborn_warrior 5
 ```
 
 **Output:**
@@ -45,7 +45,7 @@ Party: Raganvad's Army
 ```
 
 ```bash
-gm.troop.give_hero_troops imperial_cavalry 20 lord_1_1
+gm.troop.give_hero_troops lord_1_1 imperial_cavalry 20
 ```
 
 ## Notes

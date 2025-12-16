@@ -18,9 +18,9 @@ Adds a specified number of troops to a hero's party.
 
 **Parameters:**
 
+- `hero_query` (string, Required) - Query to find the target hero (e.g., "player", "raganvad")
 - `troop_query` (string, Required) - Query to find the troop character (e.g., "imperial_recruit", "battanian")
 - `count` (integer, Required) - Number of troops to add (range: 1-10000)
-- `hero_query` (string, Required) - Query to find the target hero (e.g., "player", "raganvad")
 
 **Requirements:**
 
@@ -32,22 +32,22 @@ Adds a specified number of troops to a hero's party.
 
 Add 10 Imperial Recruits to player's party:
 ```
-gm.troops.give_hero_troops imperial_recruit 10 player
+gm.troops.give_hero_troops player imperial_recruit 10
 ```
 
 Add 5 Battanian Highborn Warriors to Raganvad's party:
 ```
-gm.troops.give_hero_troops battanian_highborn_warrior 5 raganvad
+gm.troops.give_hero_troops raganvad battanian_highborn_warrior 5
 ```
 
 Add tier 3 cavalry to a lord:
 ```
-gm.troops.give_hero_troops imperial_cavalry 20 lord_1_1
+gm.troops.give_hero_troops lord_1_1 imperial_cavalry 20
 ```
 
 Add elite troops to a companion:
 ```
-gm.troops.give_hero_troops battanian_fian 15 wanderer_1
+gm.troops.give_hero_troops wanderer_1 battanian_fian 15
 ```
 
 **Returns:**
@@ -110,41 +110,41 @@ gm.query.troop cavalry tier5 sort:level:desc
 
 Add recruits to start a new army:
 ```
-gm.troops.give_hero_troops imperial_recruit 50 player
-gm.troops.give_hero_troops battanian_tribesman 50 player
+gm.troops.give_hero_troops player imperial_recruit 50
+gm.troops.give_hero_troops player battanian_tribesman 50
 ```
 
 Add elite troops for battles:
 ```
-gm.troops.give_hero_troops imperial_legionary 30 player
-gm.troops.give_hero_troops battanian_fian_champion 20 player
-gm.troops.give_hero_troops vlandian_knight 15 player
+gm.troops.give_hero_troops player imperial_legionary 30
+gm.troops.give_hero_troops player battanian_fian_champion 20
+gm.troops.give_hero_troops player vlandian_knight 15
 ```
 
 ### Reinforcing Companions
 
 Give troops to companions in your party:
 ```
-gm.troops.give_hero_troops imperial_infantry 25 companion_name
-gm.troops.give_hero_troops empire_horseman 10 companion_name
+gm.troops.give_hero_troops companion_name imperial_infantry 25
+gm.troops.give_hero_troops companion_name empire_horseman 10
 ```
 
 ### Strengthening Lords
 
 Add troops to allied lords:
 ```
-gm.troops.give_hero_troops imperial_elite_cataphract 20 lord_1_1
-gm.troops.give_hero_troops imperial_palatine_guard 15 lord_1_1
+gm.troops.give_hero_troops lord_1_1 imperial_elite_cataphract 20
+gm.troops.give_hero_troops lord_1_1 imperial_palatine_guard 15
 ```
 
 ### Mixed Force Composition
 
 Build a balanced army:
 ```
-gm.troops.give_hero_troops imperial_legionary 30 player
-gm.troops.give_hero_troops imperial_archer 20 player
-gm.troops.give_hero_troops imperial_cavalry 15 player
-gm.troops.give_hero_troops imperial_cataphract 10 player
+gm.troops.give_hero_troops player imperial_legionary 30
+gm.troops.give_hero_troops player imperial_archer 20
+gm.troops.give_hero_troops player imperial_cavalry 15
+gm.troops.give_hero_troops player imperial_cataphract 10
 ```
 
 ## Quick Reference
@@ -153,9 +153,9 @@ gm.troops.give_hero_troops imperial_cataphract 10 player
 - `gm.troops.give_hero_troops` - Add troops to hero party
 
 **Common Examples:**
-- `gm.troops.give_hero_troops imperial_recruit 10 player` - Add 10 Imperial Recruits to player
-- `gm.troops.give_hero_troops battanian_fian 20 raganvad` - Add 20 Battanian Fians to Raganvad
-- `gm.troops.give_hero_troops vlandian_knight 15 lord_2_1` - Add 15 Vlandian Knights to a lord
+- `gm.troops.give_hero_troops player imperial_recruit 10` - Add 10 Imperial Recruits to player
+- `gm.troops.give_hero_troops raganvad battanian_fian 20` - Add 20 Battanian Fians to Raganvad
+- `gm.troops.give_hero_troops lord_2_1 vlandian_knight 15` - Add 15 Vlandian Knights to a lord
 
 **Tips:**
 1. Use [Troop Query Commands](Troop-Query-Commands) to find exact troop IDs first
