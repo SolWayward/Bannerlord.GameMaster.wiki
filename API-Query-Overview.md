@@ -23,24 +23,24 @@ All query commands work in campaign mode and provide detailed information withou
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [[API-Query-hero\|gm.query.hero]] | Search heroes (AND logic) | Hero Queries | STABLE |
-| [[API-Query-hero_any\|gm.query.hero_any]] | Search heroes (OR logic) | Hero Queries | STABLE |
-| [[API-Query-hero_info\|gm.query.hero_info]] | Get detailed hero information | Hero Queries | STABLE |
-| [[API-Query-clan\|gm.query.clan]] | Search clans (AND logic) | Clan Queries | STABLE |
-| [[API-Query-clan_any\|gm.query.clan_any]] | Search clans (OR logic) | Clan Queries | STABLE |
-| [[API-Query-clan_info\|gm.query.clan_info]] | Get detailed clan information | Clan Queries | STABLE |
-| [[API-Query-kingdom\|gm.query.kingdom]] | Search kingdoms (AND logic) | Kingdom Queries | STABLE |
-| [[API-Query-kingdom_any\|gm.query.kingdom_any]] | Search kingdoms (OR logic) | Kingdom Queries | STABLE |
-| [[API-Query-kingdom_info\|gm.query.kingdom_info]] | Get detailed kingdom information | Kingdom Queries | STABLE |
-| [[API-Query-troop-list\|gm.query.troop]] | Search troops by filters | Troop Queries | STABLE |
-| [[API-Query-troop-find\|gm.query.troop_find]] | Find specific troop | Troop Queries | STABLE |
-| [[API-Query-troop-details\|gm.query.troop_details]] | Get troop details | Troop Queries | STABLE |
-| [[API-Query-item-list\|gm.query.item]] | Search items by filters | Item Queries | STABLE |
-| [[API-Query-item-find\|gm.query.item_find]] | Find specific item | Item Queries | STABLE |
-| [[API-Query-item-details\|gm.query.item_details]] | Get item details | Item Queries | STABLE |
-| [[API-Query-item-categories\|gm.query.item_categories]] | List item categories | Item Queries | STABLE |
-| [[API-Query-modifier-list\|gm.query.modifiers]] | List item modifiers | Modifier Queries | STABLE |
-| [[API-Query-modifier-details\|gm.query.modifier_details]] | Get modifier details | Modifier Queries | STABLE |
+| [gm.query.hero](API-Query-Hero-hero) | Search heroes (AND logic) | Hero Queries | STABLE |
+| [gm.query.hero_any](API-Query-Hero-hero_any) | Search heroes (OR logic) | Hero Queries | STABLE |
+| [gm.query.hero_info](API-Query-Hero-hero_info) | Get detailed hero information | Hero Queries | STABLE |
+| [gm.query.clan](API-Query-Clan-clan) | Search clans (AND logic) | Clan Queries | STABLE |
+| [gm.query.clan_any](API-Query-Clan-clan_any) | Search clans (OR logic) | Clan Queries | STABLE |
+| [gm.query.clan_info](API-Query-Clan-clan_info) | Get detailed clan information | Clan Queries | STABLE |
+| [gm.query.kingdom](API-Query-Kingdom-kingdom) | Search kingdoms (AND logic) | Kingdom Queries | STABLE |
+| [gm.query.kingdom_any](API-Query-Kingdom-kingdom_any) | Search kingdoms (OR logic) | Kingdom Queries | STABLE |
+| [gm.query.kingdom_info](API-Query-Kingdom-kingdom_info) | Get detailed kingdom information | Kingdom Queries | STABLE |
+| [gm.query.troop](API-Query-Troop-troop) | Search troops by filters | Troop Queries | STABLE |
+| [gm.query.troop_any](API-Query-Troop-troop_any) | Find specific troop | Troop Queries | STABLE |
+| [gm.query.troop_info](API-Query-Troop-troop_info) | Get troop details | Troop Queries | STABLE |
+| [gm.query.item](API-Query-Item-item) | Search items by filters | Item Queries | STABLE |
+| [gm.query.item_any](API-Query-Item-item_any) | Find specific item | Item Queries | STABLE |
+| [gm.query.item_info](API-Query-Item-item_info) | Get item details | Item Queries | STABLE |
+| [gm.query.modifiers](API-Query-Item-modifiers) | List item modifiers | Modifier Queries | STABLE |
+| [gm.query.modifier_info](API-Query-Item-modifier_info) | Get modifier details | Modifier Queries | STABLE |
+| [gm.query.character_objects](API-Query-Troop-character_objects) | List item categories | Item Queries | STABLE |
 
 ---
 
@@ -318,25 +318,25 @@ Query commands are read-only and never modify game state. They are completely sa
 ## Related Documentation
 
 ### Command Groups
-- [[API-Hero-Overview|Hero Management Commands]] - Manage heroes found via queries
-- [[API-Clan-Overview|Clan Management Commands]] - Manage clans found via queries
-- [[API-Kingdom-Overview|Kingdom Management Commands]] - Manage kingdoms found via queries
-- [[API-Troop-Overview|Troop Management Commands]] - Add troops found via queries
-- [[API-Item-Overview|Item Management Commands]] - Add items found via queries
+- [Hero Management Commands](API-Hero-Overview) - Manage heroes found via queries
+- [Clan Management Commands](API-Clan-Overview) - Manage clans found via queries
+- [Kingdom Management Commands](API-Kingdom-Overview) - Manage kingdoms found via queries
+- [Troop Management Commands](API-Troop-Overview) - Add troops found via queries
+- [Item Management Commands](API-Item-Overview) - Add items found via queries
 
 ### Reference Materials
-- [[Reference-Cultures|Cultures Reference]] - Cultural classifications used in queries
-- [[Reference-Traits|Traits Reference]] - Hero traits and characteristics
-- [[Reference-Skills|Skills Reference]] - Hero skills
-- [[Reference-ItemTypes|Item Types Reference]] - Item categories and classifications
-- [[Reference-ItemModifiers|Item Modifiers Reference]] - Quality modifier details
-- [[Reference-Factions|Factions Reference]] - Political factions
+- [Cultures Reference](Reference-Cultures) - Cultural classifications used in queries
+- [Traits Reference](Reference-Traits) - Hero traits and characteristics
+- [Skills Reference](Reference-Skills) - Hero skills
+- [Item Types Reference](Reference-ItemTypes) - Item categories and classifications
+- [Item Modifiers Reference](Reference-ItemModifiers) - Quality modifier details
+- [Factions Reference](Reference-Factions) - Political factions
 
 ### User Guides
-- [[Guide-Query-Syntax|Query Syntax Guide]] - Comprehensive query system guide
-- [[Guide-Quick-Start|Quick Start Guide]] - Getting started with GameMaster
-- [[Guide-Best-Practices|Best Practices]] - Recommended usage patterns
-- [[Guide-Troubleshooting|Troubleshooting]] - Common issues and solutions
+- [Query Syntax Guide](Guide-Query-Syntax) - Comprehensive query system guide
+- [Quick Start Guide](Guide-Quick-Start) - Getting started with GameMaster
+- [Best Practices](Guide-Best-Practices) - Recommended usage patterns
+- [Troubleshooting](Guide-Troubleshooting) - Common issues and solutions
 
 ---
 

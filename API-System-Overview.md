@@ -25,27 +25,27 @@ All system commands work in campaign mode and are designed for developers, teste
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [[API-System-log_enable\|gm.log.enable]] | Enable command logging | Logger Control | STABLE |
-| [[API-System-log_disable\|gm.log.disable]] | Disable command logging | Logger Control | STABLE |
-| [[API-System-log_status\|gm.log.status]] | Show logging status | Logger Info | STABLE |
-| [[API-System-log_clear\|gm.log.clear]] | Clear log file contents | Logger Management | STABLE |
-| [[API-System-log_help\|gm.log.help]] | Display logger help | Logger Info | STABLE |
+| [gm.log.enable](API-System-log_enable) | Enable command logging | Logger Control | STABLE |
+| [gm.log.disable](API-System-log_disable) | Disable command logging | Logger Control | STABLE |
+| [gm.log.status](API-System-log_status) | Show logging status | Logger Info | STABLE |
+| [gm.log.clear](API-System-log_clear) | Clear log file contents | Logger Management | STABLE |
+| [gm.log.help](API-System-log_help) | Display logger help | Logger Info | STABLE |
 
 #### Testing Commands
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [[API-System-test_register_standard\|gm.test.register_standard]] | Register standard tests | Registration | STABLE |
-| [[API-System-test_register_integration\|gm.test.register_integration]] | Register integration tests | Registration | STABLE |
-| [[API-System-test_register_all\|gm.test.register_all]] | Register all tests | Registration | STABLE |
-| [[API-System-test_register_all_run\|gm.test.register_all_run]] | Register and run all tests | Quick Test | STABLE |
-| [[API-System-test_run_all\|gm.test.run_all]] | Execute all registered tests | Execution | STABLE |
-| [[API-System-test_run_category\|gm.test.run_category]] | Run tests in category | Execution | STABLE |
-| [[API-System-test_run_single\|gm.test.run_single]] | Run specific test | Execution | STABLE |
-| [[API-System-test_list\|gm.test.list]] | List registered tests | Management | STABLE |
-| [[API-System-test_last_results\|gm.test.last_results]] | Show last test results | Management | STABLE |
-| [[API-System-test_clear\|gm.test.clear]] | Clear registered tests | Management | STABLE |
-| [[API-System-test_help\|gm.test.help]] | Display testing help | Management | STABLE |
+| [gm.test.register_standard](API-System-test_register_standard) | Register standard tests | Registration | STABLE |
+| [gm.test.register_integration](API-System-test_register_integration) | Register integration tests | Registration | STABLE |
+| [gm.test.register_all](API-System-test_register_all) | Register all tests | Registration | STABLE |
+| [gm.test.register_all_run](API-System-test_register_all_run) | Register and run all tests | Quick Test | STABLE |
+| [gm.test.run_all](API-System-test_run_all) | Execute all registered tests | Execution | STABLE |
+| [gm.test.run_category](API-System-test_run_category) | Run tests in category | Execution | STABLE |
+| [gm.test.run_single](API-System-test_run_single) | Run specific test | Execution | STABLE |
+| [gm.test.list](API-System-test_list) | List registered tests | Management | STABLE |
+| [gm.test.last_results](API-System-test_last_results) | Show last test results | Management | STABLE |
+| [gm.test.clear](API-System-test_clear) | Clear registered tests | Management | STABLE |
+| [gm.test.help](API-System-test_help) | Display testing help | Management | STABLE |
 
 ---
 
@@ -313,17 +313,17 @@ Test results persist until next test run:
 
 ### Command Groups
 All system commands support the other command groups:
-- [[API-Hero-Overview|Hero Management Commands]]
-- [[API-Clan-Overview|Clan Management Commands]]
-- [[API-Kingdom-Overview|Kingdom Management Commands]]
-- [[API-Troop-Overview|Troop Management Commands]]
-- [[API-Item-Overview|Item Management Commands]]
-- [[API-Query-Overview|Query Commands]]
+- [Hero Management Commands](API-Hero-Overview)
+- [Clan Management Commands](API-Clan-Overview)
+- [Kingdom Management Commands](API-Kingdom-Overview)
+- [Troop Management Commands](API-Troop-Overview)
+- [Item Management Commands](API-Item-Overview)
+- [Query Commands](API-Query-Overview)
 
 ### User Guides
-- [[Guide-Quick-Start|Quick Start Guide]] - Getting started with GameMaster
-- [[Guide-Best-Practices|Best Practices]] - Recommended usage patterns
-- [[Guide-Troubleshooting|Troubleshooting]] - Use logging for troubleshooting
+- [Quick Start Guide](Guide-Quick-Start) - Getting started with GameMaster
+- [Best Practices](Guide-Best-Practices) - Recommended usage patterns
+- [Troubleshooting](Guide-Troubleshooting) - Use logging for troubleshooting
 
 ---
 

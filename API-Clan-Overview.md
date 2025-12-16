@@ -23,16 +23,16 @@ All clan commands require campaign mode to be active. Many operations permanentl
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [[API-Clan-add_hero\|gm.clan.add_hero]] | Add hero to clan | Membership | STABLE |
-| [[API-Clan-add_gold\|gm.clan.add_gold]] | Add gold distributed to members | Resources | STABLE |
-| [[API-Clan-set_gold\|gm.clan.set_gold]] | Set total clan gold | Resources | STABLE |
-| [[API-Clan-add_gold_leader\|gm.clan.add_gold_leader]] | Add gold to leader only | Resources | STABLE |
-| [[API-Clan-give_gold\|gm.clan.give_gold]] | Give gold to specific member | Resources | STABLE |
-| [[API-Clan-set_renown\|gm.clan.set_renown]] | Set clan renown | Prestige | STABLE |
-| [[API-Clan-add_renown\|gm.clan.add_renown]] | Add or subtract renown | Prestige | STABLE |
-| [[API-Clan-set_tier\|gm.clan.set_tier]] | Set clan tier level | Prestige | STABLE |
-| [[API-Clan-set_leader\|gm.clan.set_leader]] | Change clan leader | Structure | STABLE |
-| [[API-Clan-destroy\|gm.clan.destroy]] | Destroy/eliminate clan | Structure | STABLE |
+| [gm.clan.add_hero](API-Clan-add_hero) | Add hero to clan | Membership | STABLE |
+| [gm.clan.add_gold](API-Clan-add_gold) | Add gold distributed to members | Resources | STABLE |
+| [gm.clan.set_gold](API-Clan-set_gold) | Set total clan gold | Resources | STABLE |
+| [gm.clan.add_gold_leader](API-Clan-add_gold_leader) | Add gold to leader only | Resources | STABLE |
+| [gm.clan.give_gold](API-Clan-give_gold) | Give gold to specific member | Resources | STABLE |
+| [gm.clan.set_renown](API-Clan-set_renown) | Set clan renown | Prestige | STABLE |
+| [gm.clan.add_renown](API-Clan-add_renown) | Add or subtract renown | Prestige | STABLE |
+| [gm.clan.set_tier](API-Clan-set_tier) | Set clan tier level | Prestige | STABLE |
+| [gm.clan.set_leader](API-Clan-set_leader) | Change clan leader | Structure | STABLE |
+| [gm.clan.destroy](API-Clan-destroy) | Destroy/eliminate clan | Structure | STABLE |
 
 ---
 
@@ -248,18 +248,18 @@ Tier 0-6 progression significantly impacts gameplay capabilities.
 ## Related Documentation
 
 ### Command Groups
-- [[API-Hero-Overview|Hero Management Commands]] - Manage individual clan members
-- [[API-Kingdom-Overview|Kingdom Management Commands]] - Manage clan kingdom affiliations
-- [[API-Query-Overview|Query Commands]] - Search and find clans
+- [Hero Management Commands](API-Hero-Overview) - Manage individual clan members
+- [Kingdom Management Commands](API-Kingdom-Overview) - Manage clan kingdom affiliations
+- [Query Commands](API-Query-Overview) - Search and find clans
 
 ### Reference Materials
-- [[Reference-Factions|Factions Reference]] - Political factions and kingdoms
-- [[Reference-Cultures|Cultures Reference]] - Cultural backgrounds for clans
+- [Factions Reference](Reference-Factions) - Political factions and kingdoms
+- [Cultures Reference](Reference-Cultures) - Cultural backgrounds for clans
 
 ### User Guides
-- [[Guide-Quick-Start|Quick Start Guide]] - Getting started with GameMaster commands
-- [[Guide-Best-Practices|Best Practices]] - Recommended usage patterns
-- [[Guide-Troubleshooting|Troubleshooting]] - Common issues and solutions
+- [Quick Start Guide](Guide-Quick-Start) - Getting started with GameMaster commands
+- [Best Practices](Guide-Best-Practices) - Recommended usage patterns
+- [Troubleshooting](Guide-Troubleshooting) - Common issues and solutions
 
 ---
 

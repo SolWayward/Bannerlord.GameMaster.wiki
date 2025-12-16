@@ -23,14 +23,14 @@ All kingdom commands require campaign mode to be active. Many operations have fa
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [[API-Kingdom-add_clan\|gm.kingdom.add_clan]] | Add clan to kingdom | Clan Management | STABLE |
-| [[API-Kingdom-remove_clan\|gm.kingdom.remove_clan]] | Remove clan from kingdom | Clan Management | STABLE |
-| [[API-Kingdom-declare_war\|gm.kingdom.declare_war]] | Declare war between kingdoms | Diplomacy | STABLE |
-| [[API-Kingdom-make_peace\|gm.kingdom.make_peace]] | Make peace between kingdoms | Diplomacy | STABLE |
-| [[API-Kingdom-give_fief\|gm.kingdom.give_fief]] | Transfer settlement to kingdom | Territories | STABLE |
-| [[API-Kingdom-give_fief_to_clan\|gm.kingdom.give_fief_to_clan]] | Transfer settlement to clan | Territories | STABLE |
-| [[API-Kingdom-set_ruler\|gm.kingdom.set_ruler]] | Change kingdom ruler | Structure | STABLE |
-| [[API-Kingdom-destroy\|gm.kingdom.destroy]] | Destroy/eliminate kingdom | Structure | STABLE |
+| [gm.kingdom.add_clan](API-Kingdom-add_clan) | Add clan to kingdom | Clan Management | STABLE |
+| [gm.kingdom.remove_clan](API-Kingdom-remove_clan) | Remove clan from kingdom | Clan Management | STABLE |
+| [gm.kingdom.declare_war](API-Kingdom-declare_war) | Declare war between kingdoms | Diplomacy | STABLE |
+| [gm.kingdom.make_peace](API-Kingdom-make_peace) | Make peace between kingdoms | Diplomacy | STABLE |
+| [gm.kingdom.give_fief](API-Kingdom-give_fief) | Transfer settlement to kingdom | Territories | STABLE |
+| [gm.kingdom.give_fief_to_clan](API-Kingdom-give_fief_to_clan) | Transfer settlement to clan | Territories | STABLE |
+| [gm.kingdom.set_ruler](API-Kingdom-set_ruler) | Change kingdom ruler | Structure | STABLE |
+| [gm.kingdom.destroy](API-Kingdom-destroy) | Destroy/eliminate kingdom | Structure | STABLE |
 
 ---
 
@@ -264,18 +264,18 @@ When clans are removed from kingdoms:
 ## Related Documentation
 
 ### Command Groups
-- [[API-Clan-Overview|Clan Management Commands]] - Manage clans within kingdoms
-- [[API-Hero-Overview|Hero Management Commands]] - Manage kingdom rulers and members
-- [[API-Query-Overview|Query Commands]] - Search and find kingdoms
+- [Clan Management Commands](API-Clan-Overview) - Manage clans within kingdoms
+- [Hero Management Commands](API-Hero-Overview) - Manage kingdom rulers and members
+- [Query Commands](API-Query-Overview) - Search and find kingdoms
 
 ### Reference Materials
-- [[Reference-Factions|Factions Reference]] - Political factions and kingdoms
-- [[Reference-Cultures|Cultures Reference]] - Cultural identities of kingdoms
+- [Factions Reference](Reference-Factions) - Political factions and kingdoms
+- [Cultures Reference](Reference-Cultures) - Cultural identities of kingdoms
 
 ### User Guides
-- [[Guide-Quick-Start|Quick Start Guide]] - Getting started with GameMaster commands
-- [[Guide-Best-Practices|Best Practices]] - Recommended usage patterns
-- [[Guide-Troubleshooting|Troubleshooting]] - Common issues and solutions
+- [Quick Start Guide](Guide-Quick-Start) - Getting started with GameMaster commands
+- [Best Practices](Guide-Best-Practices) - Recommended usage patterns
+- [Troubleshooting](Guide-Troubleshooting) - Common issues and solutions
 
 ---
 

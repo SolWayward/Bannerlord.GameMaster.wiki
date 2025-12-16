@@ -23,16 +23,16 @@ All hero management commands require campaign mode to be active. Many operations
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [[API-Hero-set_clan\|gm.hero.set_clan]] | Transfer hero to different clan | Clan Management | STABLE |
-| [[API-Hero-remove_clan\|gm.hero.remove_clan]] | Remove hero from their clan | Clan Management | STABLE |
-| [[API-Hero-kill\|gm.hero.kill]] | Kill a hero permanently | State Management | STABLE |
-| [[API-Hero-imprison\|gm.hero.imprison]] | Imprison a hero | State Management | STABLE |
-| [[API-Hero-release\|gm.hero.release]] | Release hero from captivity | State Management | STABLE |
-| [[API-Hero-set_age\|gm.hero.set_age]] | Set hero's age | Attributes | STABLE |
-| [[API-Hero-set_gold\|gm.hero.set_gold]] | Set hero's gold amount | Attributes | STABLE |
-| [[API-Hero-add_gold\|gm.hero.add_gold]] | Add or subtract gold | Attributes | STABLE |
-| [[API-Hero-heal\|gm.hero.heal]] | Heal hero to full health | Attributes | STABLE |
-| [[API-Hero-set_relation\|gm.hero.set_relation]] | Set relationship between heroes | Relationships | STABLE |
+| [gm.hero.set_clan](API-Hero-set_clan) | Transfer hero to different clan | Clan Management | STABLE |
+| [gm.hero.remove_clan](API-Hero-remove_clan) | Remove hero from their clan | Clan Management | STABLE |
+| [gm.hero.kill](API-Hero-kill) | Kill a hero permanently | State Management | STABLE |
+| [gm.hero.imprison](API-Hero-imprison) | Imprison a hero | State Management | STABLE |
+| [gm.hero.release](API-Hero-release) | Release hero from captivity | State Management | STABLE |
+| [gm.hero.set_age](API-Hero-set_age) | Set hero's age | Attributes | STABLE |
+| [gm.hero.set_gold](API-Hero-set_gold) | Set hero's gold amount | Attributes | STABLE |
+| [gm.hero.add_gold](API-Hero-add_gold) | Add or subtract gold | Attributes | STABLE |
+| [gm.hero.heal](API-Hero-heal) | Heal hero to full health | Attributes | STABLE |
+| [gm.hero.set_relation](API-Hero-set_relation) | Set relationship between heroes | Relationships | STABLE |
 
 ---
 
@@ -167,7 +167,7 @@ gm.hero.set_relation lord_1_1 lady_2_1 30
 
 ### TIP: Use Query Commands First
 
-Always use [[API-Query-Overview|query commands]] to find exact hero StringIds before executing management commands:
+Always use [query commands](API-Query-Overview) to find exact hero StringIds before executing management commands:
 
 ```
 gm.query.hero raganvad
@@ -244,22 +244,22 @@ Hero age affects:
 ## Related Documentation
 
 ### Command Groups
-- [[API-Clan-Overview|Clan Management Commands]] - Manage clans that heroes belong to
-- [[API-Kingdom-Overview|Kingdom Management Commands]] - Manage kingdoms and diplomacy
-- [[API-Item-Overview|Item Management Commands]] - Manage hero equipment and inventory
-- [[API-Query-Overview|Query Commands]] - Search and find heroes
+- [Clan Management Commands](API-Clan-Overview) - Manage clans that heroes belong to
+- [Kingdom Management Commands](API-Kingdom-Overview) - Manage kingdoms and diplomacy
+- [Item Management Commands](API-Item-Overview) - Manage hero equipment and inventory
+- [Query Commands](API-Query-Overview) - Search and find heroes
 
 ### Reference Materials
-- [[Reference-Cultures|Cultures Reference]] - Cultural backgrounds for heroes
-- [[Reference-Traits|Traits Reference]] - Personality traits affecting hero behavior
-- [[Reference-Skills|Skills Reference]] - Hero skills and progression
-- [[Reference-Attributes|Attributes Reference]] - Physical and mental attributes
-- [[Reference-Factions|Factions Reference]] - Political affiliations and kingdoms
+- [Cultures Reference](Reference-Cultures) - Cultural backgrounds for heroes
+- [Traits Reference](Reference-Traits) - Personality traits affecting hero behavior
+- [Skills Reference](Reference-Skills) - Hero skills and progression
+- [Attributes Reference](Reference-Attributes) - Physical and mental attributes
+- [Factions Reference](Reference-Factions) - Political affiliations and kingdoms
 
 ### User Guides
-- [[Guide-Quick-Start|Quick Start Guide]] - Getting started with GameMaster commands
-- [[Guide-Best-Practices|Best Practices]] - Recommended usage patterns
-- [[Guide-Troubleshooting|Troubleshooting]] - Common issues and solutions
+- [Quick Start Guide](Guide-Quick-Start) - Getting started with GameMaster commands
+- [Best Practices](Guide-Best-Practices) - Recommended usage patterns
+- [Troubleshooting](Guide-Troubleshooting) - Common issues and solutions
 
 ---
 

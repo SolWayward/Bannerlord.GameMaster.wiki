@@ -23,7 +23,7 @@ All troop commands require campaign mode to be active. Heroes must have valid pa
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [[API-Troop-give_hero_troops\|gm.troops.give_hero_troops]] | Add troops to hero party | Distribution | STABLE |
+| [gm.troops.give_hero_troops](API-Troop-give_hero_troops) | Add troops to hero party | Distribution | STABLE |
 
 ---
 
@@ -127,7 +127,7 @@ gm.troops.give_hero_troops imperial_cataphract 10 player
 
 ### TIP: Use Troop Query Commands First
 
-Before adding troops, use [[API-Query-Overview|query commands]] to find exact troop identifiers:
+Before adding troops, use [query commands](API-Query-Overview) to find exact troop identifiers:
 
 ```
 gm.query.troop imperial tier3
@@ -181,7 +181,7 @@ Heroes must belong to a party to receive troops:
 - Imprisoned heroes typically lack parties
 - Dead heroes cannot receive troops
 
-Use [[API-Hero-Overview|hero query commands]] to verify party status first.
+Use [hero query commands](API-Hero-Overview) to verify party status first.
 
 ### WARNING: Cannot Add Hero Characters
 
@@ -221,9 +221,9 @@ Balance cost vs. effectiveness based on your needs.
 ## Related Documentation
 
 ### Command Groups
-- [[API-Hero-Overview|Hero Management Commands]] - Manage heroes who command troops
-- [[API-Clan-Overview|Clan Management Commands]] - Clan resources for troop wages
-- [[API-Query-Overview|Query Commands]] - Search for troop types
+- [Hero Management Commands](API-Hero-Overview) - Manage heroes who command troops
+- [Clan Management Commands](API-Clan-Overview) - Clan resources for troop wages
+- [Query Commands](API-Query-Overview) - Search for troop types
 
 ### Query Commands
 For finding specific troops before adding:
@@ -232,13 +232,13 @@ For finding specific troops before adding:
 - `gm.query.troop <culture> <tier> sort:level:desc` - Sorted results
 
 ### Reference Materials
-- [[Reference-Cultures|Cultures Reference]] - Cultural troop specializations
-- [[Reference-Factions|Factions Reference]] - Faction-specific units
+- [Cultures Reference](Reference-Cultures) - Cultural troop specializations
+- [Factions Reference](Reference-Factions) - Faction-specific units
 
 ### User Guides
-- [[Guide-Quick-Start|Quick Start Guide]] - Getting started with GameMaster commands
-- [[Guide-Best-Practices|Best Practices]] - Recommended usage patterns
-- [[Guide-Troubleshooting|Troubleshooting]] - Common issues and solutions
+- [Quick Start Guide](Guide-Quick-Start) - Getting started with GameMaster commands
+- [Best Practices](Guide-Best-Practices) - Recommended usage patterns
+- [Troubleshooting](Guide-Troubleshooting) - Common issues and solutions
 
 ---
 
