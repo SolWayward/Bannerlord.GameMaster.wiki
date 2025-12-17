@@ -258,6 +258,107 @@ gm.hero.heal lord_1_1
 
 **Note:** Cannot heal dead heroes. Hero must be alive to use this command.
 
+## Hero Generation
+
+### gm.hero.create_lord
+
+**Tag:** GENERATION
+
+Creates a fresh lord with minimal stats and equipment. This is useful for creating blank-slate characters that you can customize.
+
+**Parameters:**
+
+- `gender` (string, Required) - Gender of the lord: 'male' or 'female' (also accepts 'm' or 'f')
+- `name` (string, Required) - The name for the new lord
+- `clan` (string, Required) - Clan identifier where the lord will be created (StringId or partial name match)
+
+**Examples:**
+
+Create a male lord:
+```
+gm.hero.create_lord male NewLord empire_south
+```
+
+Create a female lord:
+```
+gm.hero.create_lord female LadyWarrior aserai
+```
+
+Using short gender codes:
+```
+gm.hero.create_lord m FreshRecruit battania
+```
+
+**Returns:**
+
+**Success:** "Created fresh lord '{Lord Name}' (ID: {lord_id}):
+Age: {age} | Gender: {Male/Female} | Clan: {Clan Name}
+Level: 1 | Equipment: Minimal"
+
+**Details:**
+- Age: Random between 20-24 years
+- Level: 1 (minimal stats)
+- Equipment: Only basic civilian clothes
+- Appearance: Randomized face and body within the template's range
+- Template: Randomly selected lord template matching the specified gender
+
+**Note:** This creates a blank-slate lord with minimal capabilities. Use `generate_lords` if you want lords with decent stats and equipment.
+
+---
+
+### gm.hero.generate_lords
+
+**Tag:** GENERATION
+
+Generates new lords with random templates, good equipment, and decent stats. This is ideal for populating clans with capable fighters.
+
+**Parameters:**
+
+- `count` (integer, Optional) - Number of lords to create (default: 1, range: 1-20)
+- `clan` (string, Optional) - Target clan identifier (StringId or partial name match). If not specified, each lord goes to a different random clan
+
+**Examples:**
+
+Generate a single lord in a random clan:
+```
+gm.hero.generate_lords
+```
+
+Generate 3 lords in random clans:
+```
+gm.hero.generate_lords 3
+```
+
+Generate 5 lords all in the same clan:
+```
+gm.hero.generate_lords 5 empire_south
+```
+
+Generate multiple lords with specific clan:
+```
+gm.hero.generate_lords 10 battania
+```
+
+**Returns:**
+
+**Success:** "Successfully created {count} lord(s):
+  - {Lord Name} (ID: {lord_id}, Age: {age}, Clan: {Clan Name})
+  - {Lord Name} (ID: {lord_id}, Age: {age}, Clan: {Clan Name})
+  ..."
+
+**Details:**
+- Age: Random between 30-40 years
+- Level: Random between 15-25
+- Gender: Randomly selected (50/50 chance)
+- Equipment: Tier 4+ armor and Tier 3+ weapons from their culture
+- Stats: Focus points allocated to combat skills
+- Template: Randomly selected lord template with matching gender and culture
+- Clan Assignment: If no clan specified, each lord goes to a different random available clan
+
+**Note:** These lords are battle-ready with good stats and equipment. They're suitable for immediate deployment in combat scenarios.
+
+---
+
 ## Relationship Management
 
 ### gm.hero.set_relation
@@ -312,8 +413,102 @@ gm.hero.set_relation wanderer_1 notable_1 0
 - `gm.hero.add_gold` - Add/subtract gold
 - `gm.hero.heal` - Heal to full health
 
+**Hero Generation:**
+- `gm.hero.create_lord` - Create fresh lord with minimal stats
+- `gm.hero.generate_lords` - Generate lords with good stats and equipment
+
 **Relationships:**
 - `gm.hero.set_relation` - Set relation between heroes
+
+## Usage Examples
+
+### Example 1: Create Custom Lord
+
+Create a blank-slate lord for customization:
+```
+gm.hero.create_lord male CustomHero player_clan
+gm.hero.set_age CustomHero 25
+gm.hero.add_gold CustomHero 5000
+```
+
+### Example 2: Populate a Clan
+
+Generate multiple capable fighters for a clan:
+```
+gm.hero.generate_lords 5 empire_south
+```
+
+### Example 3: Create Diverse Lords
+
+Generate lords across multiple clans:
+```
+gm.hero.generate_lords 10
+```
+This will distribute 10 new lords across different available clans.
+
+### Example 4: Imprisonment Scenario
+
+Capture and imprison lords:
+```
+gm.hero.imprison enemy_lord_1 player
+gm.hero.imprison enemy_lord_2 player
+```
+
+Release prisoners:
+```
+gm.hero.release enemy_lord_1
+gm.hero.release enemy_lord_2
+```
+
+### Example 5: Diplomatic Relations
+
+Set up friendships and rivalries:
+```
+gm.hero.set_relation lord_1 lord_2 75
+gm.hero.set_relation lord_1 lord_3 -50
+```
+
+### Example 6: Hero Preparation
+
+Prepare a hero for combat:
+```
+gm.hero.heal wounded_hero
+gm.hero.add_gold wounded_hero 10000
+gm.hero.set_age wounded_hero 30
+```
+
+## Important Notes
+
+**Hero Generation:**
+- `create_lord` produces minimal lords (age 20-24, level 1, basic clothes) for customization
+- `generate_lords` produces capable lords (age 30-40, level 15-25, good equipment) ready for combat
+- Both commands create lords with randomized appearances for uniqueness
+- Gender is randomly assigned in `generate_lords` (50/50 split)
+
+**Clan Management:**
+- Transferring heroes between clans affects political relationships
+- Removing a hero from their clan makes them clanless and may affect game stability
+- Clan leader transfers should be handled carefully
+
+**State Management:**
+- Killing heroes is permanent and cannot be undone
+- Imprisoned heroes are held by the captor's party or settlement
+- Hero state changes trigger game events and affect relationships
+
+**Relationships:**
+- Relationship values range from -100 (enemies) to 100 (close friends)
+- Values below -10 indicate dislike, above 10 indicate friendship
+- Relationship changes affect diplomacy, marriage, and hero interactions
+
+**Age and Health:**
+- Hero age affects appearance and some mechanics
+- Healing instantly restores full health
+- Dead heroes cannot be healed
+
+**Gold Management:**
+- `set_gold` sets an absolute amount
+- `add_gold` can add (positive) or subtract (negative) from current amount
+- Negative gold values in `add_gold` subtract from hero's current gold
 
 ---
 
