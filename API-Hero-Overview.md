@@ -1,7 +1,7 @@
 # [HERO] Hero Management Commands
 
 **Category:** Hero Management
-**Commands:** 10 commands
+**Commands:** 12 commands
 **API Version:** 1.0.0
 **Status:** STABLE
 
@@ -33,6 +33,8 @@ All hero management commands require campaign mode to be active. Many operations
 | [gm.hero.add_gold](API-Hero-add_gold) | Add or subtract gold | Attributes | STABLE |
 | [gm.hero.heal](API-Hero-heal) | Heal hero to full health | Attributes | STABLE |
 | [gm.hero.set_relation](API-Hero-set_relation) | Set relationship between heroes | Relationships | STABLE |
+| [gm.hero.create_lord](API-Hero-create_lord) | Create fresh lord with minimal stats | Generation | STABLE |
+| [gm.hero.generate_lords](API-Hero-generate_lords) | Generate lords with good equipment | Generation | STABLE |
 
 ---
 
@@ -73,6 +75,14 @@ Commands for modifying hero attributes, resources, and health.
 Commands for managing diplomatic and personal relationships between heroes.
 
 **gm.hero.set_relation** - Sets the relationship value between two heroes. Relations range from -100 (enemies) to 100 (close friends). Affects diplomacy, marriage eligibility, and hero interactions.
+
+### Hero Generation Commands
+
+Commands for creating new hero characters.
+
+**gm.hero.create_lord** - Creates a fresh lord with minimal stats and equipment. Specify gender, name, and clan. The lord starts at age 20-24 with level 1 and only civilian clothes, ideal for customization. Random appearance is generated for uniqueness.
+
+**gm.hero.generate_lords** - Creates multiple lords with good equipment and decent stats. Lords have age 30-40, level 15-25, and high-tier culturally appropriate equipment. Can specify count and clan, or let the system distribute lords across different clans for balance.
 
 ---
 
@@ -161,6 +171,29 @@ gm.hero.set_relation lord_1_1 lady_2_1 30
 
 **Result:** Heroes are set to appropriate ages with positive relationship for marriage potential.
 
+### Example 6: Creating Custom Lords
+
+Generate new lords for specific purposes:
+
+```
+gm.hero.create_lord male CustomLord empire_south
+gm.hero.add_gold CustomLord 10000
+gm.item.add CustomLord imperial_armor 1
+```
+
+**Result:** Custom named lord with starting gold and equipment.
+
+### Example 7: Quickly Populating Clans
+
+Generate multiple lords to strengthen or populate clans:
+
+```
+gm.hero.generate_lords 5 empire_south
+gm.hero.generate_lords 3 battania
+```
+
+**Result:** Multiple well-equipped lords added to specified clans.
+
 ---
 
 ## Best Practices
@@ -196,6 +229,27 @@ Use `add_gold` instead of `set_gold` when adjusting hero wealth incrementally. T
 ### TIP: Relationship Balance
 
 When setting relationships, consider the broader diplomatic network. A hero with exclusively high or low relationships may behave unexpectedly in AI decision-making.
+
+### TIP: Lord Generation Options
+
+Choose between two lord creation commands based on your needs:
+- Use `create_lord` for custom-named lords you want to equip yourself
+- Use `generate_lords` for quick, battle-ready lords with equipment
+```
+gm.hero.create_lord male MyLord clan  // Minimal, customizable
+gm.hero.generate_lords 5 clan         // Pre-equipped, ready for battle
+```
+
+### TIP: Balanced Clan Population
+
+Distribute generated lords across multiple clans for game balance:
+```
+gm.hero.generate_lords 10  // Automatically distributes across different clans
+```
+Or strengthen specific clans:
+```
+gm.hero.generate_lords 5 weakened_clan
+```
 
 ---
 
@@ -239,6 +293,24 @@ Hero age affects:
 - Physical attribute decay (very high ages)
 - Coming of age events (around 18)
 
+### NOTE: Generated Lord Properties
+
+Lords created through generation commands have these characteristics:
+
+**create_lord:**
+- Age: 20-24
+- Level: 1
+- Equipment: Civilian clothes only
+- Custom name specified by user
+- Random appearance
+
+**generate_lords:**
+- Age: 30-40
+- Level: 15-25
+- Equipment: Tier 4+ armor, Tier 3+ weapons
+- Auto-generated names
+- Random gender distribution
+
 ---
 
 ## Related Documentation
@@ -263,7 +335,7 @@ Hero age affects:
 
 ---
 
-**Last Updated:** 2025-12-16
+**Last Updated:** 2025-12-17
 **API Version:** 1.0.0
 
 [Return to API Reference](API-Reference) | [Home](Home)

@@ -1,7 +1,7 @@
 # [SETTLEMENT] Settlement Management Commands
 
 **Category:** Settlement Management
-**Commands:** 10 commands
+**Commands:** 14 commands
 **API Version:** 1.0.0
 **Status:** STABLE
 
@@ -29,10 +29,14 @@ All settlement commands require campaign mode to be active. Many operations dire
 | [gm.settlement.set_loyalty](API-Settlement-set_loyalty) | Set city/castle loyalty | Properties | STABLE |
 | [gm.settlement.set_security](API-Settlement-set_security) | Set city/castle security | Properties | STABLE |
 | [gm.settlement.add_construction](API-Settlement-add_construction) | Add construction points | Resources | STABLE |
+| [gm.settlement.upgrade_buildings](API-Settlement-upgrade_buildings) | Upgrade all buildings to level | Resources | STABLE |
 | [gm.settlement.give_food](API-Settlement-give_food) | Add/remove food stock | Resources | STABLE |
 | [gm.settlement.give_gold](API-Settlement-give_gold) | Add/remove treasury gold | Resources | STABLE |
 | [gm.settlement.add_militia](API-Settlement-add_militia) | Add militia troops | Military | STABLE |
 | [gm.settlement.fill_garrison](API-Settlement-fill_garrison) | Fill garrison to capacity | Military | STABLE |
+| [gm.settlement.spawn_wanderer](API-Settlement-spawn_wanderer) | Spawn wanderer hero | NPCs | STABLE |
+| [gm.settlement.create_notable_caravan](API-Settlement-create_notable_caravan) | Create notable-owned caravan | NPCs | STABLE |
+| [gm.settlement.create_player_caravan](API-Settlement-create_player_caravan) | Create player-owned caravan | NPCs | STABLE |
 
 ---
 
@@ -58,6 +62,8 @@ Commands for managing settlement economic resources and construction.
 
 **gm.settlement.add_construction** - Adds construction points to cities and castles for building projects. Construction points determine how quickly building upgrades complete. Useful for accelerating settlement development or testing building mechanics.
 
+**gm.settlement.upgrade_buildings** - Instantly upgrades all buildings in a city or castle to the specified level (0-3). Bypasses normal construction time and costs. WARNING: Level 4+ will crash the game. Useful for quickly developing settlements or creating test scenarios.
+
 **gm.settlement.give_food** - Adds or removes food from settlement food stock. Food affects population growth, garrison upkeep, and siege resistance. Can use negative values to reduce food stocks. Essential for managing settlement economics and siege scenarios.
 
 **gm.settlement.give_gold** - Adds or removes gold from settlement treasury. Treasury gold is used for garrison wages, construction projects, and settlement upkeep. Can use negative values to reduce treasury. Important for managing settlement financial health.
@@ -69,6 +75,16 @@ Commands for managing settlement military strength and defense.
 **gm.settlement.add_militia** - Adds militia troops to cities and castles. Militia provide passive defense and reinforce garrisons during sieges. Militia troops are automatically generated based on settlement properties but can be manually adjusted for testing or balance.
 
 **gm.settlement.fill_garrison** - Automatically fills garrison to maximum capacity using proportional troop composition. Analyzes existing garrison troops and adds more of the same types proportionally until reaching party size limit. Requires at least one troop in garrison as template.
+
+### NPC and Caravan Management
+
+Commands for spawning NPCs and creating caravans in settlements.
+
+**gm.settlement.spawn_wanderer** - Spawns a random wanderer hero in a city or castle. The wanderer is created from available templates with proper name, portrait, and stats (age 25-35). Wanderers appear as notables and can be recruited as companions.
+
+**gm.settlement.create_notable_caravan** - Creates a caravan owned by a notable in a city. Automatically finds an available notable without a caravan and assigns the new caravan to them. The caravan will trade between settlements and generate income for the notable.
+
+**gm.settlement.create_player_caravan** - Creates a caravan for the player's clan in a city. Optionally assign a companion hero to lead the caravan. The caravan generates trade profits for the player's clan and can be managed like other party assets.
 
 ---
 
@@ -175,6 +191,19 @@ gm.settlement.rename vostrum TheVostrum
 
 **Result:** Settlements have customized names for role-playing or localization.
 
+### Example 7: Populating Settlements with NPCs
+
+Add wanderers and caravans to settlements:
+
+```
+gm.settlement.spawn_wanderer pen
+gm.settlement.spawn_wanderer pravend
+gm.settlement.create_notable_caravan pen
+gm.settlement.create_player_caravan vostrum companion_hero
+```
+
+**Result:** Settlements have new wanderers for recruitment and active caravans for trade.
+
 ---
 
 ## Best Practices
@@ -232,6 +261,28 @@ gm.settlement.give_gold test_city 200000
 ```
 
 Large construction points allow immediate building upgrades.
+
+### TIP: Caravan Management
+
+Create multiple caravans for economic growth:
+```
+gm.settlement.create_player_caravan pen companion_1
+gm.settlement.create_player_caravan pravend companion_2
+gm.settlement.create_notable_caravan vostrum
+```
+
+Player caravans generate clan income, while notable caravans add to world economy.
+
+### TIP: Wanderer Spawning
+
+Use wanderers to expand companion options:
+```
+gm.settlement.spawn_wanderer pen
+gm.settlement.spawn_wanderer pravend
+gm.settlement.spawn_wanderer vostrum
+```
+
+Wanderers can be recruited as companions or left as settlement notables.
 
 ---
 
@@ -291,6 +342,26 @@ Property changes affect gameplay mechanics:
 - **Militia** - Provides passive defense during sieges
 
 Balance these properties for intended gameplay experience.
+
+### NOTE: Caravan Creation Requirements
+
+Caravans can only be created in cities:
+- **Cities** - Supported for both notable and player caravans
+- **Castles** - Not supported
+- **Villages** - Not supported
+- **Hideouts** - Not supported
+
+Notable caravans require an available notable without existing caravans. Player caravans can optionally have companion leaders.
+
+### NOTE: Wanderer Spawning Locations
+
+Wanderers can be spawned in:
+- **Cities** - Supported
+- **Castles** - Supported
+- **Villages** - Not supported
+- **Hideouts** - Not supported
+
+Spawned wanderers have age 25-35 and appear as settlement notables.
 
 ---
 
