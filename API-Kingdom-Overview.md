@@ -1,7 +1,7 @@
 # [KINGDOM] Kingdom Management Commands
 
 **Category:** Kingdom Management
-**Commands:** 8 commands
+**Commands:** 6 commands
 **API Version:** 1.0.0
 **Status:** STABLE
 
@@ -27,10 +27,10 @@ All kingdom commands require campaign mode to be active. Many operations have fa
 | [gm.kingdom.remove_clan](API-Kingdom-remove_clan) | Remove clan from kingdom | Clan Management | STABLE |
 | [gm.kingdom.declare_war](API-Kingdom-declare_war) | Declare war between kingdoms | Diplomacy | STABLE |
 | [gm.kingdom.make_peace](API-Kingdom-make_peace) | Make peace between kingdoms | Diplomacy | STABLE |
-| [gm.kingdom.give_fief](API-Kingdom-give_fief) | Transfer settlement to kingdom | Territories | STABLE |
-| [gm.kingdom.give_fief_to_clan](API-Kingdom-give_fief_to_clan) | Transfer settlement to clan | Territories | STABLE |
 | [gm.kingdom.set_ruler](API-Kingdom-set_ruler) | Change kingdom ruler | Structure | STABLE |
 | [gm.kingdom.destroy](API-Kingdom-destroy) | Destroy/eliminate kingdom | Structure | STABLE |
+
+**Note:** Settlement ownership is now managed through [Settlement Commands](API-Settlement-Overview). Use `gm.settlement.set_owner`, `gm.settlement.set_owner_clan`, or `gm.settlement.set_owner_kingdom` instead of the deprecated `give_fief` commands.
 
 ---
 
@@ -51,14 +51,6 @@ Commands for managing war and peace between kingdoms.
 **gm.kingdom.declare_war** - Declares war between two kingdoms, setting them as hostile factions. This affects all clans and heroes within both kingdoms, enabling military actions, raids, and sieges. War has far-reaching effects on trade, party behavior, and AI decision-making.
 
 **gm.kingdom.make_peace** - Establishes peace between two kingdoms that are currently at war, ending hostilities. Peace enables trade, diplomatic interactions, and removes combat restrictions. Kingdoms must be at war for this command to work.
-
-### Territorial Management Commands
-
-Commands for transferring settlements and managing territorial holdings.
-
-**gm.kingdom.give_fief** - Transfers a settlement (town or castle) to another kingdom. The settlement is automatically assigned to a random eligible clan within the target kingdom. Only towns and castles can be transferred (villages follow their parent settlement).
-
-**gm.kingdom.give_fief_to_clan** - Transfers a settlement directly to a specific clan, giving them ownership of the fief. The settlement's kingdom alignment matches the clan's kingdom. More precise control than give_fief.
 
 ### Structure Management Commands
 
@@ -122,19 +114,7 @@ gm.kingdom.make_peace empire vlandia
 
 **Result:** New wars started, existing conflict resolved, creating complex diplomatic scenario.
 
-### Example 3: Territorial Redistribution
-
-Transfer settlements to rebalance kingdom power:
-
-```
-gm.kingdom.give_fief town_empire_1 battania
-gm.kingdom.give_fief castle_vlandia_2 empire
-gm.kingdom.give_fief_to_clan town_aserai_3 clan_empire_south_1
-```
-
-**Result:** Settlements transferred between kingdoms, power balance adjusted.
-
-### Example 4: Leadership Transition
+### Example 3: Leadership Transition
 
 Change kingdom ruler to create succession scenarios:
 
@@ -145,7 +125,7 @@ gm.kingdom.set_ruler vlandia player
 
 **Result:** New rulers take control of kingdoms, affecting policy and diplomacy.
 
-### Example 5: Kingdom Elimination
+### Example 4: Kingdom Elimination
 
 Systematically eliminate a kingdom from the game:
 
@@ -176,14 +156,14 @@ This confirms kingdom identity, shows member clans, and reveals diplomatic relat
 When moving clans between kingdoms:
 - Check if clan is the ruling clan (cannot be removed)
 - Consider diplomatic implications (war status)
-- Verify settlement ownership doesn't create conflicts
+- Consider existing settlement ownership
 
-### TIP: Settlement Transfer Strategy
+### TIP: Settlement Ownership Management
 
-For territorial management:
-- Use `give_fief` for automatic clan assignment
-- Use `give_fief_to_clan` for precise control
-- Only towns and castles transfer (villages follow automatically)
+For transferring settlements between kingdoms, use the [Settlement Management Commands](API-Settlement-Overview):
+- `gm.settlement.set_owner_kingdom` - Transfer to kingdom's ruling clan
+- `gm.settlement.set_owner_clan` - Transfer to specific clan
+- `gm.settlement.set_owner` - Transfer to specific hero's clan
 - Check settlement identifier with query commands first
 
 ### TIP: War and Peace Timing

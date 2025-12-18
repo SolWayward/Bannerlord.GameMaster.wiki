@@ -1,7 +1,7 @@
 # [CLAN] Clan Management Commands
 
 **Category:** Clan Management
-**Commands:** 10 commands
+**Commands:** 11 commands
 **API Version:** 1.0.0
 **Status:** STABLE
 
@@ -23,6 +23,7 @@ All clan commands require campaign mode to be active. Many operations permanentl
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
+| [gm.clan.create_clan](API-Clan-create_clan) | Create new clan with leader | Structure | STABLE |
 | [gm.clan.add_hero](API-Clan-add_hero) | Add hero to clan | Membership | STABLE |
 | [gm.clan.add_gold](API-Clan-add_gold) | Add gold distributed to members | Resources | STABLE |
 | [gm.clan.set_gold](API-Clan-set_gold) | Set total clan gold | Resources | STABLE |
@@ -68,7 +69,9 @@ Commands for managing clan prestige, reputation, and tier advancement.
 
 ### Structure Management
 
-Commands for modifying clan organizational structure.
+Commands for creating and modifying clan organizational structure.
+
+**gm.clan.create_clan** - Creates a new clan with the specified name and assigns a hero as its leader. The new clan starts as an independent entity with tier 0 and can be customized with other clan commands. This is the primary method for creating custom political organizations.
 
 **gm.clan.set_leader** - Changes the clan's leader to a different member. The new leader must already be a member of the clan. This affects clan decision-making and political influence.
 

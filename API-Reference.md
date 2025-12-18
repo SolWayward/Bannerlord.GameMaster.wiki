@@ -158,10 +158,19 @@ gm.query.hero --name "John" --culture empire --age>25 --sort age
 
 | Type | Description | Example |
 |------|-------------|---------|
-| `string` | Text value, quotes if spaces | `"Long Bow"` or `sword` |
+| `string` | Text value, single quotes if spaces | `'Long Bow'` or `sword` |
 | `int` | Whole number | `100` |
 | `float` | Decimal number | `25.5` |
 | `bool` | True or false | `true` or `false` |
+
+**IMPORTANT: Arguments with Spaces**
+
+The TaleWorlds console removes double quotes from arguments, so you must use **single quotes** for multi-word arguments:
+```
+gm.hero.create_lord male 'John Smith' empire      # Correct
+gm.settlement.rename pen 'Castle of Stone'        # Correct
+gm.clan.create_clan 'The Highland Clan' derthert  # Correct
+```
 
 ---
 

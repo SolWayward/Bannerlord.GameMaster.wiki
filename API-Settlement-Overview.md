@@ -1,7 +1,7 @@
 # [SETTLEMENT] Settlement Management Commands
 
 **Category:** Settlement Management
-**Commands:** 14 commands
+**Commands:** 17 commands
 **API Version:** 1.0.0
 **Status:** STABLE
 
@@ -26,8 +26,14 @@ All settlement commands require campaign mode to be active. Many operations dire
 | [gm.settlement.set_prosperity](API-Settlement-set_prosperity) | Set city/castle prosperity | Properties | STABLE |
 | [gm.settlement.set_hearths](API-Settlement-set_hearths) | Set village hearth value | Properties | STABLE |
 | [gm.settlement.rename](API-Settlement-rename) | Rename any settlement | Properties | STABLE |
+| [gm.settlement.reset_name](API-Settlement-reset_names) | Reset settlement to original name | Properties | STABLE |
+| [gm.settlement.reset_all_names](API-Settlement-reset_names) | Reset all settlements to original names | Properties | STABLE |
+| [gm.settlement.set_culture](API-Settlement-set_culture) | Change settlement culture | Properties | STABLE |
 | [gm.settlement.set_loyalty](API-Settlement-set_loyalty) | Set city/castle loyalty | Properties | STABLE |
 | [gm.settlement.set_security](API-Settlement-set_security) | Set city/castle security | Properties | STABLE |
+| [gm.settlement.set_owner](API-Settlement-set_owner) | Change settlement owner to hero | Ownership | STABLE |
+| [gm.settlement.set_owner_clan](API-Settlement-set_owner_clan) | Change settlement owner clan | Ownership | STABLE |
+| [gm.settlement.set_owner_kingdom](API-Settlement-set_owner_kingdom) | Change settlement owner kingdom | Ownership | STABLE |
 | [gm.settlement.add_construction](API-Settlement-add_construction) | Add construction points | Resources | STABLE |
 | [gm.settlement.upgrade_buildings](API-Settlement-upgrade_buildings) | Upgrade all buildings to level | Resources | STABLE |
 | [gm.settlement.give_food](API-Settlement-give_food) | Add/remove food stock | Resources | STABLE |
@@ -50,11 +56,27 @@ Commands for managing core settlement properties and characteristics.
 
 **gm.settlement.set_hearths** - Sets hearth value for villages, which represents population and productivity. Hearths affect tax income, militia recruitment, and production capacity. Higher hearth values increase village economic contribution. Valid range: 0-2000.
 
-**gm.settlement.rename** - Changes the display name of any settlement type. Useful for customization, role-playing scenarios, or localizing settlement names. Works on cities, castles, villages, and hideouts.
+**gm.settlement.rename** - Changes the display name of any settlement type. Useful for customization, role-playing scenarios, or localizing settlement names. Works on cities, castles, villages, and hideouts. Names persist through save/load cycles.
+
+**gm.settlement.reset_name** - Resets a single settlement to its original game name after it has been renamed. Useful for reverting custom names.
+
+**gm.settlement.reset_all_names** - Resets all renamed settlements to their original game names in one command. Useful for clearing all custom names at once.
+
+**gm.settlement.set_culture** - Changes the culture of a settlement, affecting available troops, architecture style, and settlement character. Valid cultures: empire, sturgia, aserai, vlandia, battania, khuzait.
 
 **gm.settlement.set_loyalty** - Sets loyalty level for cities and castles. Loyalty affects rebellion risk, tax efficiency, and local support. Low loyalty can trigger rebellion events. Valid range: 0-100.
 
 **gm.settlement.set_security** - Sets security level for cities and castles. Security affects crime rate, bandit spawns, and local stability. Higher security reduces criminal activity and improves settlement safety. Valid range: 0-100.
+
+### Ownership Management
+
+Commands for changing settlement ownership between heroes, clans, and kingdoms.
+
+**gm.settlement.set_owner** - Changes the settlement owner to a specific hero. Also updates the owner clan to the hero's clan and map faction to the hero's faction. Applies to cities and castles.
+
+**gm.settlement.set_owner_clan** - Changes the settlement owner clan to a specific clan. Also updates the owner to the clan leader and map faction to the clan's kingdom. Applies to cities and castles.
+
+**gm.settlement.set_owner_kingdom** - Changes the settlement owner to a kingdom's ruling clan. Also updates the owner to the kingdom ruler and map faction to the kingdom. Applies to cities and castles.
 
 ### Resource Management
 

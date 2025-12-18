@@ -5,7 +5,7 @@
 ## Syntax
 
 ```
-gm.hero.create_lord <gender> <name> <clan>
+gm.hero.create_lord <gender> <name> <clan> [random|template|template:ID] [culture]
 ```
 
 ## Parameters
@@ -13,12 +13,14 @@ gm.hero.create_lord <gender> <name> <clan>
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
 | `gender` | string | Yes | Gender of the lord: 'male', 'female', 'm', or 'f' |
-| `name` | string | Yes | Display name for the new lord |
+| `name` | string | Yes | Display name for the new lord. Use single quotes for multi-word names |
 | `clan` | string | Yes | Clan identifier (StringId or partial name match) |
+| `appearance` | string | No | Appearance mode: 'random' (full randomization), 'template' (default), or 'template:ID' (specific template) |
+| `culture` | string | No | Culture filter for template selection (e.g., empire, vlandia) |
 
 ## Description
 
-Creates a fresh lord with minimal stats and equipment. The lord is created with a random lord template matching the specified gender, assigned to the specified clan, and given the custom name. The lord starts at age 20-24 with level 1 and minimal equipment (only civilian clothes).
+Creates a fresh lord with minimal stats and equipment. The lord is created with a lord template matching the specified gender, assigned to the specified clan, and given the custom name. The lord starts at age 20-24 with level 1 and minimal equipment (only civilian clothes).
 
 This command is ideal for creating blank-slate lords that you can then customize with additional commands for stats, equipment, and relationships. The lord is created with:
 - Random culture-based lord template
@@ -67,9 +69,31 @@ gm.hero.create_lord m NewLord empire_south
 gm.hero.create_lord f NewLady empire_south
 ```
 
-**Multi-word Names:** Use quotes for names with spaces:
+**Multi-word Names:** Use SINGLE QUOTES for names with spaces (double quotes don't work in TaleWorlds console):
 ```bash
-gm.hero.create_lord male "Lord Marshal" empire_south
+gm.hero.create_lord male 'Lord Marshal' empire_south
+gm.hero.create_lord female 'Lady Catherine' vlandia
+```
+
+**Basic Creation:**
+```bash
+# Simple name, default appearance
+gm.hero.create_lord male CustomLord empire_south
+```
+
+**Appearance Options:**
+```bash
+# Default template appearance (no extra randomization)
+gm.hero.create_lord male NewLord empire
+
+# Full random appearance
+gm.hero.create_lord male NewLord empire random
+
+# Specific template
+gm.hero.create_lord male NewLord empire template:lord_1_1
+
+# Culture filter
+gm.hero.create_lord male NewLord empire culture empire
 ```
 
 **Customization Workflow:** After creating a fresh lord, customize them:

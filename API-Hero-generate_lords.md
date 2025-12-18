@@ -5,15 +5,17 @@
 ## Syntax
 
 ```
-gm.hero.generate_lords [count] [clan]
+gm.hero.generate_lords <count> [clan] [random|template] [culture]
 ```
 
 ## Parameters
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
-| `count` | integer | No | Number of lords to generate (1-20, default: 1) |
+| `count` | integer | Yes | Number of lords to generate (1-20) |
 | `clan` | string | No | Clan identifier (StringId or partial name match). If not specified, each lord is assigned to a different random clan |
+| `appearance` | string | No | Appearance mode: 'random' (full randomization) or 'template' (default, uses template appearance) |
+| `culture` | string | No | Culture filter for template selection (e.g., empire, vlandia) |
 
 ## Description
 
@@ -75,9 +77,22 @@ Successfully created 1 lord(s):
 
 ## Usage Tips
 
-**Default Single Lord:** Omit count to generate one lord:
+**Basic Generation:** Generate lords with default settings:
 ```bash
-gm.hero.generate_lords empire_south
+gm.hero.generate_lords 3                    # 3 lords to random clans
+gm.hero.generate_lords 5 empire_south       # 5 lords to specific clan
+```
+
+**Appearance Options:**
+```bash
+# Default template appearance
+gm.hero.generate_lords 3 empire_south template
+
+# Full random appearance
+gm.hero.generate_lords 3 empire_south random
+
+# Culture filter with template
+gm.hero.generate_lords 5 empire culture empire
 ```
 
 **Balanced Distribution:** Generate multiple lords without specifying clan for balanced distribution across factions:
