@@ -2,7 +2,7 @@
 
 **Category:** Item Management
 **Commands:** 20 commands
-**API Version:** 1.0.0
+**API Version:** 1.3.11.2
 **Status:** STABLE
 
 ---
@@ -317,6 +317,6 @@ For finding items before adding:
 ---
 
 **Last Updated:** 2025-12-16
-**API Version:** 1.0.0
+**API Version:** 1.3.11.2
 
 [Return to API Reference](API-Reference) | [Home](Home)

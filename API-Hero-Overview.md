@@ -2,7 +2,7 @@
 
 **Category:** Hero Management
 **Commands:** 12 commands
-**API Version:** 1.0.0
+**API Version:** 1.3.11.2
 **Status:** STABLE
 
 ---
@@ -336,6 +336,6 @@ Lords created through generation commands have these characteristics:
 ---
 
 **Last Updated:** 2025-12-17
-**API Version:** 1.0.0
+**API Version:** 1.3.11.2
 
 [Return to API Reference](API-Reference) | [Home](Home)

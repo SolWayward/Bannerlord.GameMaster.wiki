@@ -2,7 +2,7 @@
 
 **Category:** Query & Search
 **Commands:** 18 commands
-**API Version:** 1.0.0
+**API Version:** 1.3.11.2
 **Status:** STABLE
 
 ---
@@ -341,6 +341,6 @@ Query commands are read-only and never modify game state. They are completely sa
 ---
 
 **Last Updated:** 2025-12-16
-**API Version:** 1.0.0
+**API Version:** 1.3.11.2
 
 [Return to API Reference](API-Reference) | [Home](Home)

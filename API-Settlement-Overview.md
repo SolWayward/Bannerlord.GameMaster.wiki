@@ -2,7 +2,7 @@
 
 **Category:** Settlement Management
 **Commands:** 17 commands
-**API Version:** 1.0.0
+**API Version:** 1.3.11.2
 **Status:** STABLE
 
 ---
@@ -406,6 +406,6 @@ Spawned wanderers have age 25-35 and appear as settlement notables.
 ---
 
 **Last Updated:** 2025-12-17
-**API Version:** 1.0.0
+**API Version:** 1.3.11.2
 
 [Return to API Reference](API-Reference) | [Home](Home)

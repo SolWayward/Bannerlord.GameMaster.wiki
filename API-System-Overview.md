@@ -2,7 +2,7 @@
 
 **Category:** System & Debugging
 **Commands:** Logger (5 commands) + Testing (11 commands)
-**API Version:** 1.0.0
+**API Version:** 1.3.11.2
 **Status:** STABLE
 
 ---
@@ -376,6 +376,6 @@ For mod developers:
 ---
 
 **Last Updated:** 2025-12-16
-**API Version:** 1.0.0
+**API Version:** 1.3.11.2
 
 [Return to API Reference](API-Reference) | [Home](Home)
