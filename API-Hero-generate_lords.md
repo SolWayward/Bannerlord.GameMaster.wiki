@@ -16,7 +16,7 @@ gm.hero.generate_lords <count> [cultures] [gender] [clan] [randomFactor]
 | `cultures` | string | No | Culture filter(s). Use semicolon to separate multiple cultures (e.g., vlandia;battania). Can also use group keywords: main_cultures (default), bandit_cultures, all_cultures. Run [`gm.query.culture`](API-Query-Culture-culture) to see available cultures |
 | `gender` | string | No | Gender filter: 'both'/'b' (default), 'male'/'m', or 'female'/'f' |
 | `clan` | string | No | Clan identifier (StringId or partial name match). If not specified, each lord is assigned to a different random clan |
-| `randomFactor` | float | No | Template randomization factor (0.0-1.0). Default is 1.0. Higher values create more variety in appearance within template constraints |
+| `randomFactor` | float | No | Template randomization factor (0.0-1.0). Default is 0.5. Controls how much the template is randomized within its constraints (1 = more variety and still good looking, 0 = less variety, better looking) | |
 
 ## Description
 
