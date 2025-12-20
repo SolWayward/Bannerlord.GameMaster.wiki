@@ -5,97 +5,157 @@
 ## Syntax
 
 ```
-gm.hero.generate_lords <count> [clan] [random|template] [culture]
+gm.hero.generate_lords <count> [cultures] [gender] [clan] [randomFactor]
 ```
 
 ## Parameters
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
-| `count` | integer | Yes | Number of lords to generate (1-20) |
+| `count` | integer | Yes | Number of lords to generate (1-50) |
+| `cultures` | string | No | Culture filter(s). Use semicolon to separate multiple cultures (e.g., vlandia;battania). Can also use group keywords: main_cultures (default), bandit_cultures, all_cultures. Run [`gm.query.culture`](API-Query-Culture-culture) to see available cultures |
+| `gender` | string | No | Gender filter: 'both'/'b' (default), 'male'/'m', or 'female'/'f' |
 | `clan` | string | No | Clan identifier (StringId or partial name match). If not specified, each lord is assigned to a different random clan |
-| `appearance` | string | No | Appearance mode: 'random' (full randomization) or 'template' (default, uses template appearance) |
-| `culture` | string | No | Culture filter for template selection (e.g., empire, vlandia) |
+| `randomFactor` | float | No | Template randomization factor (0.0-1.0). Default is 1.0. Higher values create more variety in appearance within template constraints |
 
 ## Description
 
 Creates multiple lords from random templates with good equipment and decent stats. This command is ideal for quickly populating clans with capable lords ready for battle and governance. Each generated lord receives:
 
-- **Random Template:** Selected from available lord templates with random gender
-- **Age:** 30-40 (randomly selected)
-- **Level:** 15-25 with developed skills
-- **Equipment:** High-tier armor (Tier 4+) matching their culture
-- **Weapons:** Quality weapons (Tier 3+) from their culture
+- **Random Template:** Selected from available lord templates matching culture and gender filters
+- **Age:** 20-30 (randomly selected)
+- **Names:** Culture-appropriate names selected from their culture's name list
+- **Equipment:** High-tier armor and weapons matching their culture
 - **Occupation:** Lord
 - **Status:** Active and ready for duty
+- **Randomized Appearance:** Face, hair, and body features randomized within template constraints
 
 If no clan is specified, the command distributes lords across different clans to maintain balance. If a specific clan is provided, all generated lords join that clan.
 
-## Example
+## Examples
 
-### Generating Lords for Random Clans
+### Basic Generation
 
 ```bash
-gm.hero.generate_lords 3
+gm.hero.generate_lords 15
 ```
 
 **Output:**
 ```
-Successfully created 3 lord(s):
-  - {Lord Name 1} (ID: {lord_id_1}, Age: {Age}, Clan: {Clan Name 1})
-  - {Lord Name 2} (ID: {lord_id_2}, Age: {Age}, Clan: {Clan Name 2})
-  - {Lord Name 3} (ID: {lord_id_3}, Age: {Age}, Clan: {Clan Name 3})
+Created 15 lord(s):
+[Detailed formatted output with hero information]
 ```
 
-### Generating Lords for a Specific Clan
+### Generate Lords for Specific Clan
 
 ```bash
-gm.hero.generate_lords 5 empire_south
+gm.hero.generate_lords 15 vlandia player_faction male
 ```
 
 **Output:**
 ```
-Successfully created 5 lord(s):
-  - {Lord Name 1} (ID: {lord_id_1}, Age: {Age}, Clan: Southern Empire)
-  - {Lord Name 2} (ID: {lord_id_2}, Age: {Age}, Clan: Southern Empire)
-  - {Lord Name 3} (ID: {lord_id_3}, Age: {Age}, Clan: Southern Empire)
-  - {Lord Name 4} (ID: {lord_id_4}, Age: {Age}, Clan: Southern Empire)
-  - {Lord Name 5} (ID: {lord_id_5}, Age: {Age}, Clan: Southern Empire)
+Created 15 lord(s):
+[15 Vlandian male lords added to player faction]
 ```
 
-### Generating a Single Lord
+### Culture and Gender Filtering
 
 ```bash
-gm.hero.generate_lords 1 battania
+# Generate 5 female lords from main cultures
+gm.hero.generate_lords 5 main_cultures female
+
+# Generate 7 female lords from specific cultures
+gm.hero.generate_lords 7 main_cultures female
+
+# Generate 2 female lords from bandit cultures
+gm.hero.generate_lords 2 bandit_cultures f 0.9
+
+# Generate 30 male lords from all cultures
+gm.hero.generate_lords 30 all_cultures m
 ```
 
-**Output:**
+### Multiple Culture Selection
+
+```bash
+# Generate 10 lords from Vlandia and Battania
+gm.hero.generate_lords 10 vlandia;battania;sturgia both
+
+# Generate 12 lords from multiple cultures with specific clan
+gm.hero.generate_lords 12 aserai;sturgia;khuzait;empire both 'dey Meroc' 0.7
 ```
-Successfully created 1 lord(s):
-  - {Lord Name} (ID: {lord_id}, Age: {Age}, Clan: {Battania Clan})
+
+### Advanced Randomization Control
+
+```bash
+# Generate lords with specific randomization factor
+gm.hero.generate_lords 5 main_cultures player_faction b 0.8
 ```
 
 ## Usage Tips
 
-**Basic Generation:** Generate lords with default settings:
+**Culture Selection:**
 ```bash
-gm.hero.generate_lords 3                    # 3 lords to random clans
-gm.hero.generate_lords 5 empire_south       # 5 lords to specific clan
+# Use predefined groups
+gm.hero.generate_lords 10 main_cultures        # Empire, Vlandia, Sturgia, Aserai, Battania, Khuzait
+gm.hero.generate_lords 5 bandit_cultures       # Various bandit cultures
+gm.hero.generate_lords 20 all_cultures         # All available cultures
+
+# Specify individual cultures
+gm.hero.generate_lords 10 vlandia
+gm.hero.generate_lords 15 empire;aserai
+
+# Mix multiple specific cultures (no spaces around semicolons)
+gm.hero.generate_lords 8 vlandia;battania;sturgia
 ```
 
-**Appearance Options:**
+**Gender Filtering:**
 ```bash
-# Default template appearance
-gm.hero.generate_lords 3 empire_south template
+# Both genders (default)
+gm.hero.generate_lords 10 main_cultures both
+gm.hero.generate_lords 10 main_cultures b
 
-# Full random appearance
-gm.hero.generate_lords 3 empire_south random
+# Male only
+gm.hero.generate_lords 10 main_cultures male
+gm.hero.generate_lords 10 main_cultures m
 
-# Culture filter with template
-gm.hero.generate_lords 5 empire culture empire
+# Female only
+gm.hero.generate_lords 10 main_cultures female
+gm.hero.generate_lords 10 main_cultures f
 ```
 
-**Balanced Distribution:** Generate multiple lords without specifying clan for balanced distribution across factions:
+**Smart Argument Parsing:** The command intelligently parses arguments:
+```bash
+# Gender keyword detected first, cultures defaults to main_cultures
+gm.hero.generate_lords 15 female
+
+# Cultures specified, then gender
+gm.hero.generate_lords 15 vlandia male
+
+# Cultures, gender, then clan
+gm.hero.generate_lords 15 vlandia male player_faction
+
+# Can omit clan to distribute across random clans
+gm.hero.generate_lords 15 vlandia both
+```
+
+**Random Factor Control:** Control appearance variety (0.0 = less variety, 1.0 = more variety):
+```bash
+# Default randomization (1.0)
+gm.hero.generate_lords 10 vlandia
+
+# Less randomization for more template-like appearance
+gm.hero.generate_lords 10 vlandia both player_faction 0.5
+
+# Maximum randomization for unique appearances
+gm.hero.generate_lords 10 vlandia both player_faction 1.0
+```
+
+**Multi-word Clan Names:** Use SINGLE QUOTES for clan names with spaces:
+```bash
+gm.hero.generate_lords 10 vlandia male 'dey Meroc'
+```
+
+**Balanced Distribution:** Generate multiple lords without specifying clan for balanced distribution:
 ```bash
 gm.hero.generate_lords 10
 ```
@@ -103,67 +163,58 @@ This creates 10 lords distributed across different clans.
 
 **Strengthening Weak Clans:** Reinforce clans that need more members:
 ```bash
-gm.hero.generate_lords 3 weakened_clan
+gm.hero.generate_lords 5 main_cultures both weakened_clan
 ```
 
-**Testing Scenarios:** Quickly populate armies for testing:
+**Query Available Cultures:** Use culture query command to see all available options:
 ```bash
-gm.hero.generate_lords 5 empire_south
-gm.hero.generate_lords 5 battania
+gm.query.culture              # List all cultures
+gm.query.culture main         # List main cultures only
+gm.query.culture bandit       # List bandit cultures only
 ```
 
-**Maximum Limit:** The command accepts up to 20 lords per execution:
-```bash
-gm.hero.generate_lords 20 empire_south
-```
+## Comparison with create_lord
 
-**Comparison with create_lord:** Use this command when you need:
+**Use `gm.hero.generate_lords` when you need:**
+- Multiple lords quickly
 - Lords ready for immediate action
+- Culture and gender-specific lords
+- Random but appropriate names
 - Good equipment and stats
-- Quick army composition
 
-Use [`gm.hero.create_lord`](API-Hero-create_lord) when you want:
-- Custom names
-- Blank-slate lords to customize
-- Minimal starting equipment
-
-## Equipment Details
-
-Generated lords receive:
-- **Body Armor:** Tier 4+ culturally appropriate armor
-- **Head Armor:** Tier 4+ helmets from their culture
-- **Leg Armor:** Tier 4+ leg protection
-- **Hand Armor:** Tier 4+ gloves
-- **Cape:** Cultural capes when available
-- **Weapons:** Tier 3+ one-handed weapons from their culture
-
-Equipment is automatically selected based on the lord's cultural template, ensuring appropriate and effective gear.
+**Use [`gm.hero.create_lord`](API-Hero-create_lord) when you want:**
+- A single lord with custom name
+- More control over naming
+- Similar culture/gender filtering options
 
 ## Related Commands
 
 - [API-Hero-Overview](API-Hero-Overview) - All hero commands
-- [API-Hero-create_lord](API-Hero-create_lord) - Create minimal lord with custom name
+- [API-Hero-create_lord](API-Hero-create_lord) - Create single lord with custom name
+- [API-Hero-rename](API-Hero-rename) - Rename existing heroes
 - [gm.hero.set_age](API-Hero-set_age) - Adjust lord age
 - [gm.hero.set_clan](API-Hero-set_clan) - Transfer lord to different clan
 - [gm.hero.add_gold](API-Hero-add_gold) - Give gold to lord
 - [gm.item.add](API-Item-add) - Add more equipment
 - [gm.query.hero](API-Query-Hero-hero) - Find generated lords
-- [gm.query.hero_any](API-Query-Hero-hero_any) - Advanced hero search
+- [gm.query.culture](API-Query-Culture-culture) - Query available cultures
 
 ## Notes
 
 **Random Generation:** Lords are created with random:
-- Gender (50/50 split between male and female)
-- Age (30-40 range)
-- Level (15-25 range)
-- Template selection from available lord templates
-- Appearance (face, hair, body within template range)
+- Gender based on filter (or 50/50 split if 'both')
+- Age (20-30 range)
+- Template selection from available lord templates matching culture and gender
+- Appearance (face, hair, body within template range controlled by randomFactor)
+- Names from their culture's name list
 
 **Clan Distribution:** When no clan is specified:
 - Each lord goes to a different clan initially
 - After all clans have one, distribution cycles through clans again
 - Ensures balanced population across factions
 
-**Auto-naming:** Lords receive procedurally generated names based on their templates. For custom names, use [`gm.hero.create_lord`](API-Hero-create_lord) instead.
+**Culture Filtering:** The culture filter determines which templates can be selected, ensuring lords have appropriate appearance, names, and equipment for their culture.
 
-**Last Updated:** 2025-12-17
+**Auto-naming:** Lords receive procedurally generated names based on their culture's name lists. For custom names, use [`gm.hero.create_lord`](API-Hero-create_lord) instead, or use [`gm.hero.rename`](API-Hero-rename) after creation.
+
+**Last Updated:** 2025-12-20

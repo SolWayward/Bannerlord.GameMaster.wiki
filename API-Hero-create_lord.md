@@ -5,146 +5,221 @@
 ## Syntax
 
 ```
-gm.hero.create_lord <gender> <name> <clan> [random|template|template:ID] [culture]
+gm.hero.create_lord <name> [cultures] [gender] [clan] [randomFactor]
 ```
 
 ## Parameters
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
-| `gender` | string | Yes | Gender of the lord: 'male', 'female', 'm', or 'f' |
-| `name` | string | Yes | Display name for the new lord. Use single quotes for multi-word names |
-| `clan` | string | Yes | Clan identifier (StringId or partial name match) |
-| `appearance` | string | No | Appearance mode: 'random' (full randomization), 'template' (default), or 'template:ID' (specific template) |
-| `culture` | string | No | Culture filter for template selection (e.g., empire, vlandia) |
+| `name` | string | Yes | Display name for the new lord. Use SINGLE QUOTES for multi-word names |
+| `cultures` | string | No | Culture filter(s). Use semicolon to separate multiple cultures (e.g., vlandia;battania). Can also use group keywords: main_cultures (default), bandit_cultures, all_cultures. Run [`gm.query.culture`](API-Query-Culture-culture) to see available cultures |
+| `gender` | string | No | Gender filter: 'both'/'b' (default), 'male'/'m', or 'female'/'f' |
+| `clan` | string | No | Clan identifier (StringId or partial name match). If not specified, lord goes to a random clan |
+| `randomFactor` | float | No | Template randomization factor (0.0-1.0). Default is 0.5. Controls how much the template is randomized within its constraints (1 = more variety and still good looking, 0 = less variety, better looking) |
 
 ## Description
 
-Creates a fresh lord with minimal stats and equipment. The lord is created with a lord template matching the specified gender, assigned to the specified clan, and given the custom name. The lord starts at age 20-24 with level 1 and minimal equipment (only civilian clothes).
+Creates a single lord from random templates with good gear and decent stats. This command allows you to create a named lord with specific characteristics. The lord starts at age 20-30 with good equipment and is immediately ready for action.
 
-This command is ideal for creating blank-slate lords that you can then customize with additional commands for stats, equipment, and relationships. The lord is created with:
-- Random culture-based lord template
-- Age: 20-24 (randomly selected)
-- Level: 1 with no experience
-- Equipment: Basic civilian clothes only
-- Occupation: Lord
-- Status: Active
-- Randomized appearance (face, hair, body)
+Each created lord receives:
+- **Custom Name:** The name you specify
+- **Random Template:** Selected from available lord templates matching culture and gender filters
+- **Age:** 20-30 (randomly selected)
+- **Equipment:** High-tier armor and weapons matching their culture
+- **Occupation:** Lord
+- **Status:** Active and ready for duty
+- **Randomized Appearance:** Face, hair, and body features randomized within template constraints
 
-The lord is immediately added to the specified clan and appears in the game world.
+If no clan is specified, the lord is assigned to a random clan. If a specific clan is provided, the lord joins that clan.
 
-## Example
+## Examples
 
-### Creating a Male Lord
+### Basic Creation
 
 ```bash
-gm.hero.create_lord male NewLordName empire_south
+gm.hero.create_lord 'Sir Percival'
 ```
 
 **Output:**
 ```
-Created fresh lord 'NewLordName' (ID: {lord_id}):
-Age: {Age} | Gender: Male | Clan: {Clan Name}
-Level: 1 | Equipment: Minimal
+Created lord 'Sir Percival' (ID: {lord_id})
+[Detailed formatted output with hero information]
 ```
 
-### Creating a Female Lord
+### Creating with Culture and Gender
 
 ```bash
-gm.hero.create_lord female LadyName battania
+# Male Vlandian lord
+gm.hero.create_lord Ragnar vlandia male
+
+# Female Empire lord for player faction
+gm.hero.create_lord 'Lady Elara' empire female player_faction
+
+# Aserai male lord with specific randomization
+gm.hero.create_lord Khalid aserai male 'dey Meroc' 0.8
 ```
 
-**Output:**
+### Multi-word Names
+
+```bash
+# Always use SINGLE QUOTES for multi-word names
+gm.hero.create_lord 'Sir John Smith'
+gm.hero.create_lord 'Lady Catherine of Vlandia' vlandia female
+gm.hero.create_lord 'Lord Marshal' empire male player_faction
 ```
-Created fresh lord 'LadyName' (ID: {lord_id}):
-Age: {Age} | Gender: Female | Clan: {Clan Name}
-Level: 1 | Equipment: Minimal
+
+### Culture-Specific Lords
+
+```bash
+# Vlandian lord
+gm.hero.create_lord 'Count Roland' vlandia male
+
+# Battanian female
+gm.hero.create_lord 'Liath' battania female
+
+# Aserai male
+gm.hero.create_lord 'Emir Hassan' aserai male
+```
+
+### Random Factor Control
+
+```bash
+# Default randomization (0.5)
+gm.hero.create_lord 'Lord Marcus' empire
+
+# Less randomization for template-like appearance (better looking)
+gm.hero.create_lord 'Lady Sophia' vlandia female player_faction 0.3
+
+# More randomization for unique appearance (more variety)
+gm.hero.create_lord 'Khan Temujin' khuzait male 1.0
 ```
 
 ## Usage Tips
 
-**Gender Variations:** You can use short forms for gender:
+**Smart Argument Parsing:** The command intelligently parses arguments:
 ```bash
-gm.hero.create_lord m NewLord empire_south
-gm.hero.create_lord f NewLady empire_south
+# Gender keyword detected first, cultures defaults to main_cultures
+gm.hero.create_lord 'Sir John' male
+
+# Cultures specified, then gender
+gm.hero.create_lord 'Lady Maria' vlandia female
+
+# Cultures, gender, then clan
+gm.hero.create_lord 'Lord Marcus' empire male player_faction
+
+# Full specification with randomization factor
+gm.hero.create_lord 'Khan Boris' khuzait male player_faction 0.8
 ```
 
-**Multi-word Names:** Use SINGLE QUOTES for names with spaces (double quotes don't work in TaleWorlds console):
+**Culture Selection:**
 ```bash
-gm.hero.create_lord male 'Lord Marshal' empire_south
-gm.hero.create_lord female 'Lady Catherine' vlandia
+# Use predefined groups
+gm.hero.create_lord 'Hero Name' main_cultures
+gm.hero.create_lord 'Bandit Lord' bandit_cultures
+gm.hero.create_lord 'Any Lord' all_cultures
+
+# Specify individual culture
+gm.hero.create_lord 'Vlandian Lord' vlandia
+gm.hero.create_lord 'Empire Lady' empire female
 ```
 
-**Basic Creation:**
+**Gender Filtering:**
 ```bash
-# Simple name, default appearance
-gm.hero.create_lord male CustomLord empire_south
+# Both genders (default - random selection)
+gm.hero.create_lord 'Hero Name' main_cultures both
+gm.hero.create_lord 'Hero Name' main_cultures b
+
+# Male only
+gm.hero.create_lord 'Sir Name' main_cultures male
+gm.hero.create_lord 'Sir Name' main_cultures m
+
+# Female only
+gm.hero.create_lord 'Lady Name' main_cultures female
+gm.hero.create_lord 'Lady Name' main_cultures f
 ```
 
-**Appearance Options:**
+**Naming Conventions:** Best practices for naming:
 ```bash
-# Default template appearance (no extra randomization)
-gm.hero.create_lord male NewLord empire
+# Single-word names (no quotes needed)
+gm.hero.create_lord Marcus empire male
+gm.hero.create_lord Ragnar vlandia male
 
-# Full random appearance
-gm.hero.create_lord male NewLord empire random
-
-# Specific template
-gm.hero.create_lord male NewLord empire template:lord_1_1
-
-# Culture filter
-gm.hero.create_lord male NewLord empire culture empire
+# Multi-word names (SINGLE QUOTES required)
+gm.hero.create_lord 'Sir Marcus the Bold' empire male
+gm.hero.create_lord 'Lady Catherine of Battania' battania female
 ```
 
-**Customization Workflow:** After creating a fresh lord, customize them:
+**Random Factor Guide:**
+- `0.0-0.3`: Less variety, stays close to template (better looking, more uniform)
+- `0.4-0.6`: Balanced variety (default 0.5)
+- `0.7-1.0`: Maximum variety, unique appearances (still good looking, more diverse)
+
+**Clan Assignment:**
 ```bash
-# Create the lord
-gm.hero.create_lord male CustomLord empire_south
-
-# Add equipment
-gm.item.add CustomLord imperial_armor 1
-gm.item.equip CustomLord imperial_armor
-
-# Add gold and adjust stats
-gm.hero.add_gold CustomLord 10000
-gm.hero.set_age CustomLord 30
-```
-
-**Clan Selection:** The lord can be added to any active clan:
-```bash
-# Empire clans
-gm.hero.create_lord male EmpireLord empire_south
-
-# Battania clans
-gm.hero.create_lord female BattanianLady battania
-
 # Player clan
-gm.hero.create_lord male PlayerLord player_clan
+gm.hero.create_lord 'My Companion' vlandia male player_faction
+
+# Specific NPC clan
+gm.hero.create_lord 'Empire Lord' empire male empire_south
+
+# Multi-word clan name (use SINGLE QUOTES)
+gm.hero.create_lord 'New Lord' aserai male 'dey Meroc'
+
+# Random clan (omit clan parameter)
+gm.hero.create_lord 'Random Lord' vlandia male
 ```
 
-**Finding Created Lords:** Query to find your created lords:
+**Query Available Cultures:** Use culture query command to see all available options:
 ```bash
-gm.query.hero CustomLord
-gm.query.hero_info gm_lord_*
+gm.query.culture              # List all cultures
+gm.query.culture main         # List main cultures only
+gm.query.culture bandit       # List bandit cultures only
 ```
+
+**Renaming After Creation:** Use the rename command if you want to change the name later:
+```bash
+gm.hero.create_lord 'Initial Name' vlandia male
+gm.hero.rename 'Initial Name' 'New Name'
+```
+
+## Comparison with generate_lords
+
+**Use `gm.hero.create_lord` when you need:**
+- A single lord with custom name
+- More control over naming
+- Similar culture/gender filtering options
+- Specific randomization control
+
+**Use [`gm.hero.generate_lords`](API-Hero-generate_lords) when you want:**
+- Multiple lords quickly
+- Lords with random appropriate names
+- Bulk population of clans
+- Same culture/gender filtering capabilities
 
 ## Related Commands
 
 - [API-Hero-Overview](API-Hero-Overview) - All hero commands
-- [API-Hero-generate_lords](API-Hero-generate_lords) - Generate lords with good equipment and stats
+- [API-Hero-generate_lords](API-Hero-generate_lords) - Generate multiple lords with random names
+- [API-Hero-rename](API-Hero-rename) - Rename existing heroes
 - [gm.hero.set_age](API-Hero-set_age) - Adjust lord age
 - [gm.hero.set_clan](API-Hero-set_clan) - Change lord's clan
 - [gm.hero.add_gold](API-Hero-add_gold) - Give gold to lord
 - [gm.item.add](API-Item-add) - Add equipment to lord
 - [gm.item.equip](API-Item-equip) - Equip items on lord
 - [gm.query.hero](API-Query-Hero-hero) - Find heroes by name
+- [gm.query.culture](API-Query-Culture-culture) - Query available cultures
 
 ## Notes
 
-**Minimal Starting State:** This command creates lords with minimal equipment and stats by design. Use [`gm.hero.generate_lords`](API-Hero-generate_lords) if you want pre-equipped lords with decent stats.
+**Custom Naming:** Unlike [`gm.hero.generate_lords`](API-Hero-generate_lords), this command allows you to specify exact names for your lords, making it ideal for role-playing or creating specific characters.
 
-**Random Appearance:** Each lord gets a randomized appearance (face features, hair style) based on their template's race and gender, making each creation unique.
+**Random Appearance:** Each lord gets a randomized appearance (face features, hair style) based on their template's race and gender, controlled by the randomFactor parameter.
 
-**Template Selection:** The command randomly selects from available lord templates matching the specified gender. The template determines the lord's base culture and appearance characteristics.
+**Template Selection:** The command randomly selects from available lord templates matching the specified culture and gender filters. The template determines the lord's base culture and appearance characteristics.
 
-**Last Updated:** 2025-12-17
+**Culture Filtering:** The culture filter determines which templates can be selected, ensuring lords have appropriate appearance and equipment for their culture.
+
+**Single Quotes Required:** The TaleWorlds console system requires SINGLE QUOTES (not double quotes) for multi-word arguments. Double quotes will not work.
+
+**Last Updated:** 2025-12-20
