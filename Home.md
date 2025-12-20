@@ -17,10 +17,11 @@ Bannerlord GameMaster is a modding tool that gives you complete control over you
 
 | Section | Description | Commands |
 |---------|-------------|----------|
-| [API Reference](API-Reference) | Complete command reference | 70+ commands |
+| [API Reference](API-Reference) | Complete command reference | 89 commands |
 | [Hero Management](API-Hero-Overview) | Manage characters and relationships | 12 commands |
 | [Clan Management](API-Clan-Overview) | Control clans and memberships | 10 commands |
 | [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 8 commands |
+| [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 20 commands |
 | [Troop Management](API-Troop-Overview) | Add and manage troops | 1 command |
 | [Item Management](API-Item-Overview) | Inventory and equipment control | 20 commands |
 | [Query Commands](API-Query-Overview) | Search and filter entities | 18 commands |
@@ -37,6 +38,7 @@ Bannerlord GameMaster is a modding tool that gives you complete control over you
 - [Hero Management](API-Hero-Overview) - 12 commands for character control
 - [Clan Management](API-Clan-Overview) - 10 commands for clan operations
 - [Kingdom Management](API-Kingdom-Overview) - 8 commands for kingdom control
+- [Settlement Management](API-Settlement-Overview) - 20 commands for settlement control
 - [Troop Management](API-Troop-Overview) - 1 command for troop management
 - [Item Management](API-Item-Overview) - 20 commands for inventory control
 

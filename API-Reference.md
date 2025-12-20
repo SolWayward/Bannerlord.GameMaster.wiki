@@ -7,7 +7,7 @@
 
 ## Overview
 
-This page provides a complete reference to all Bannerlord GameMaster console commands. Commands are organized into six major categories, each addressing different aspects of game management and control.
+This page provides a complete reference to all Bannerlord GameMaster console commands. Commands are organized into seven major categories, each addressing different aspects of game management and control.
 
 All commands use the `gm.<category>.<command>` pattern and support flexible entity identification through partial names, StringIds, and the powerful query system.
 
@@ -43,6 +43,16 @@ Create and manage clans, control membership, manage resources, and handle politi
 Build and manage kingdoms, control diplomacy, manage clan membership, and shape the political landscape of Calradia.
 
 [View Kingdom Management Commands](API-Kingdom-Overview)
+
+---
+
+### [SETTLEMENT] Settlement Management
+
+**Commands:** 20 | **Status:** STABLE
+
+Control settlements including cities, castles, and villages. Manage properties like prosperity, loyalty, security, and hearths. Control resources, military strength, building development, and spawn NPCs and caravans.
+
+[View Settlement Management Commands](API-Settlement-Overview)
 
 ---
 
@@ -83,11 +93,12 @@ Advanced search and filtering system for heroes, clans, kingdoms, troops, and it
 | [HERO] Hero | 12 | Character management and modification | [API-Hero-Overview](API-Hero-Overview) |
 | [CLAN] Clan | 10 | Clan operations and membership | [API-Clan-Overview](API-Clan-Overview) |
 | [KINGDOM] Kingdom | 8 | Kingdom control and diplomacy | [API-Kingdom-Overview](API-Kingdom-Overview) |
+| [SETTLEMENT] Settlement | 20 | Settlement properties and resources | [API-Settlement-Overview](API-Settlement-Overview) |
 | [TROOP] Troop | 1 | Military force management | [API-Troop-Overview](API-Troop-Overview) |
 | [ITEM] Item | 20 | Inventory and equipment control | [API-Item-Overview](API-Item-Overview) |
 | [QUERY] Query | 18 | Search and filter entities | [API-Query-Overview](API-Query-Overview) |
 
-**Total Commands:** 69
+**Total Commands:** 89
 
 ---
 
@@ -218,6 +229,7 @@ Commands that modify game state:
 - [Hero Management](API-Hero-Overview) - Character control
 - [Clan Management](API-Clan-Overview) - Clan operations
 - [Kingdom Management](API-Kingdom-Overview) - Kingdom control
+- [Settlement Management](API-Settlement-Overview) - Settlement properties and resources
 - [Troop Management](API-Troop-Overview) - Military forces
 - [Item Management](API-Item-Overview) - Inventory control
 
