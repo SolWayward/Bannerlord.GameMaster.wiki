@@ -54,10 +54,6 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 | [Item Management](API-Item-Overview) | Inventory and equipment control | 20 commands |
 | [Query Commands](API-Query-Overview) | Search and filter entities | 18 commands |
 
-
-## Getting Started
- - [API Reference](API-Reference) - Browse all available commands
-
 ---
 
 ## Recent Updates
