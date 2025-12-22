@@ -1,7 +1,7 @@
 # [HERO] Hero Management Commands
 
 **Category:** Hero Management
-**Commands:** 12 commands
+**Commands:** 13 commands
 **API Version:** 1.3.11.2
 **Status:** STABLE
 
@@ -32,6 +32,7 @@ All hero management commands require campaign mode to be active. Many operations
 | [gm.hero.set_gold](API-Hero-set_gold) | Set hero's gold amount | Attributes | STABLE |
 | [gm.hero.add_gold](API-Hero-add_gold) | Add or subtract gold | Attributes | STABLE |
 | [gm.hero.heal](API-Hero-heal) | Heal hero to full health | Attributes | STABLE |
+| [gm.hero.rename](API-Hero-rename) | Change hero's display name | Attributes | STABLE |
 | [gm.hero.set_relation](API-Hero-set_relation) | Set relationship between heroes | Relationships | STABLE |
 | [gm.hero.create_lord](API-Hero-create_lord) | Create fresh lord with minimal stats | Generation | STABLE |
 | [gm.hero.generate_lords](API-Hero-generate_lords) | Generate lords with good equipment | Generation | STABLE |

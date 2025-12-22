@@ -1,7 +1,7 @@
 # [ITEM] Item Management Commands
 
 **Category:** Item Management
-**Commands:** 20 commands
+**Commands:** 21 commands
 **API Version:** 1.3.11.2
 **Status:** STABLE
 
@@ -41,8 +41,9 @@ All item commands require campaign mode to be active. Heroes must belong to part
 | [gm.item.load_equipment](load_equipment) | Load battle equipment | Equipment Sets | STABLE |
 | [gm.item.load_equipment_civilian](load_equipment_civilian) | Load civilian equipment | Equipment Sets | STABLE |
 | [gm.item.load_equipment_both](load_equipment_both) | Load both equipment sets | Equipment Sets | STABLE |
-| [gm.item.add_with_modifier](add_with_modifier) | Add item with quality modifier | Advanced | STABLE |
-| [gm.item.set_quantity](set_quantity) | Set item stack quantity | Advanced | STABLE |
+| [gm.item.set_equipped_modifier](set_equipped_modifier) | Set quality modifier on equipped item | Advanced | STABLE |
+| [gm.item.set_inventory_modifier](set_inventory_modifier) | Set quality modifier on inventory item | Advanced | STABLE |
+| [gm.item.remove_equipped_modifier](remove_equipped_modifier) | Remove quality modifier from equipped item | Advanced | STABLE |
 
 ---
 
