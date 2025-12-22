@@ -56,20 +56,6 @@ This change prevents the game from treating semicolons as command separators.
 
 ---
 
-## Documentation Structure
-
-All commands follow a consistent documentation format:
-- **Syntax:** Command format with parameters
-- **Named Arguments:** How to use named argument notation
-- **Parameters:** Detailed parameter descriptions
-- **Description:** What the command does
-- **Examples:** Practical usage examples
-- **Usage Tips:** Best practices and common patterns
-- **Related Commands:** Links to similar commands
-- **Notes:** Important information and caveats
-
----
-
 ## Command Syntax Guidelines
 
 ### Single Quotes for Multi-Word Arguments
