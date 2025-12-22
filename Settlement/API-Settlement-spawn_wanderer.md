@@ -20,12 +20,15 @@ gm.settlement.spawn_wanderer <settlement> [cultures] [gender]
 
 Spawns a random wanderer hero with proper name, portrait, and stats in the specified settlement. The wanderer is created from available wanderer templates matching the culture and gender filters, receives a culture-appropriate name, and is automatically placed in the settlement as an active NPC. Wanderers can be recruited as companions by the player or other lords.
 
+**Note**: Wanderer hire price might be really high, because the price is based on their gear and this command equips them with good gear.
+
 The command:
 - Selects a random wanderer template from the game's database matching filters
 - Creates a unique hero instance with age between 20-30
 - Assigns culture-appropriate name from the culture's name list
 - Ensures proper initialization as an active wanderer in the settlement
 - Places the wanderer in the settlement's notable/tavern area
+- Equips wanderer with good gear
 
 ## Examples
 
