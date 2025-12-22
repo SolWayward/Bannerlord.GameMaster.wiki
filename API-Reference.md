@@ -94,7 +94,7 @@ Advanced search and filtering system for heroes, clans, kingdoms, troops, and it
 | [CLAN] Clan | 10 | Clan operations and membership | [API-Clan-Overview](API-Clan-Overview) |
 | [KINGDOM] Kingdom | 8 | Kingdom control and diplomacy | [API-Kingdom-Overview](API-Kingdom-Overview) |
 | [SETTLEMENT] Settlement | 20 | Settlement properties and resources | [API-Settlement-Overview](API-Settlement-Overview) |
-| [TROOP] Troop | 1 | Military force management | [API-Troop-Overview](API-Troop-Overview) |
+| [TROOP] Troop | 5 | Military force management | [API-Troop-Overview](API-Troop-Overview) |
 | [ITEM] Item | 20 | Inventory and equipment control | [API-Item-Overview](API-Item-Overview) |
 | [QUERY] Query | 18 | Search and filter entities | [API-Query-Overview](API-Query-Overview) |
 
