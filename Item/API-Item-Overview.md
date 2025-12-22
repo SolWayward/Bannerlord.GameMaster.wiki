@@ -23,27 +23,27 @@ All item commands require campaign mode to be active. Heroes must belong to part
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [gm.item.add](add) | Add items to party inventory | Inventory | STABLE |
-| [gm.item.remove](remove) | Remove items from party | Inventory | STABLE |
-| [gm.item.remove_all](remove_all) | Clear all party inventory | Inventory | STABLE |
-| [gm.item.transfer](transfer) | Transfer items between parties | Inventory | STABLE |
-| [gm.item.list_inventory](list_inventory) | View party inventory | Inventory | STABLE |
-| [gm.item.equip](equip) | Auto-equip item to hero | Equipment | STABLE |
-| [gm.item.unequip](unequip) | Remove specific equipped item | Equipment | STABLE |
-| [gm.item.equip_slot](equip_slot) | Equip to specific slot | Equipment | STABLE |
-| [gm.item.unequip_slot](unequip_slot) | Unequip specific slot | Equipment | STABLE |
-| [gm.item.unequip_all](unequip_all) | Unequip all items | Equipment | STABLE |
-| [gm.item.remove_equipped](remove_equipped) | Delete all equipped items | Equipment | STABLE |
-| [gm.item.list_equipped](list_equipped) | View equipped items | Equipment | STABLE |
-| [gm.item.save_equipment](save_equipment) | Save battle equipment to file | Equipment Sets | STABLE |
-| [gm.item.save_equipment_civilian](save_equipment_civilian) | Save civilian equipment | Equipment Sets | STABLE |
-| [gm.item.save_equipment_both](save_equipment_both) | Save both equipment sets | Equipment Sets | STABLE |
-| [gm.item.load_equipment](load_equipment) | Load battle equipment | Equipment Sets | STABLE |
-| [gm.item.load_equipment_civilian](load_equipment_civilian) | Load civilian equipment | Equipment Sets | STABLE |
-| [gm.item.load_equipment_both](load_equipment_both) | Load both equipment sets | Equipment Sets | STABLE |
-| [gm.item.set_equipped_modifier](set_equipped_modifier) | Set quality modifier on equipped item | Advanced | STABLE |
-| [gm.item.set_inventory_modifier](set_inventory_modifier) | Set quality modifier on inventory item | Advanced | STABLE |
-| [gm.item.remove_equipped_modifier](remove_equipped_modifier) | Remove quality modifier from equipped item | Advanced | STABLE |
+| [gm.item.add](API-Item-add) | Add items to party inventory | Inventory | STABLE |
+| [gm.item.remove](API-Item-remove) | Remove items from party | Inventory | STABLE |
+| [gm.item.remove_all](API-Item-remove_all) | Clear all party inventory | Inventory | STABLE |
+| [gm.item.transfer](API-Item-transfer) | Transfer items between parties | Inventory | STABLE |
+| [gm.item.list_inventory](API-Item-list_inventory) | View party inventory | Inventory | STABLE |
+| [gm.item.equip](API-Item-equip) | Auto-equip item to hero | Equipment | STABLE |
+| [gm.item.unequip](API-Item-unequip) | Remove specific equipped item | Equipment | STABLE |
+| [gm.item.equip_slot](API-Item-equip_slot) | Equip to specific slot | Equipment | STABLE |
+| [gm.item.unequip_slot](API-Item-unequip_slot) | Unequip specific slot | Equipment | STABLE |
+| [gm.item.unequip_all](API-Item-unequip_all) | Unequip all items | Equipment | STABLE |
+| [gm.item.remove_equipped](API-Item-remove_equipped) | Delete all equipped items | Equipment | STABLE |
+| [gm.item.list_equipped](API-Item-list_equipped) | View equipped items | Equipment | STABLE |
+| [gm.item.save_equipment](API-Item-save_equipment) | Save battle equipment to file | Equipment Sets | STABLE |
+| [gm.item.save_equipment_civilian](API-Item-save_equipment_civilian) | Save civilian equipment | Equipment Sets | STABLE |
+| [gm.item.save_equipment_both](API-Item-save_equipment_both) | Save both equipment sets | Equipment Sets | STABLE |
+| [gm.item.load_equipment](API-Item-load_equipment) | Load battle equipment | Equipment Sets | STABLE |
+| [gm.item.load_equipment_civilian](API-Item-load_equipment_civilian) | Load civilian equipment | Equipment Sets | STABLE |
+| [gm.item.load_equipment_both](API-Item-load_equipment_both) | Load both equipment sets | Equipment Sets | STABLE |
+| [gm.item.set_equipped_modifier](API-Item-set_equipped_modifier) | Set quality modifier on equipped item | Advanced | STABLE |
+| [gm.item.set_inventory_modifier](API-Item-set_inventory_modifier) | Set quality modifier on inventory item | Advanced | STABLE |
+| [gm.item.remove_equipped_modifier](API-Item-remove_equipped_modifier) | Remove quality modifier from equipped item | Advanced | STABLE |
 
 ---
 

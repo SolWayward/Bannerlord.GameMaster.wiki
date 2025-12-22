@@ -23,12 +23,12 @@ All kingdom commands require campaign mode to be active. Many operations have fa
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [gm.kingdom.add_clan](add_clan) | Add clan to kingdom | Clan Management | STABLE |
-| [gm.kingdom.remove_clan](remove_clan) | Remove clan from kingdom | Clan Management | STABLE |
-| [gm.kingdom.declare_war](declare_war) | Declare war between kingdoms | Diplomacy | STABLE |
-| [gm.kingdom.make_peace](make_peace) | Make peace between kingdoms | Diplomacy | STABLE |
-| [gm.kingdom.set_ruler](set_ruler) | Change kingdom ruler | Structure | STABLE |
-| [gm.kingdom.destroy](destroy) | Destroy/eliminate kingdom | Structure | STABLE |
+| [gm.kingdom.add_clan](API-Kingdom-add_clan) | Add clan to kingdom | Clan Management | STABLE |
+| [gm.kingdom.remove_clan](API-Kingdom-remove_clan) | Remove clan from kingdom | Clan Management | STABLE |
+| [gm.kingdom.declare_war](API-Kingdom-declare_war) | Declare war between kingdoms | Diplomacy | STABLE |
+| [gm.kingdom.make_peace](API-Kingdom-make_peace) | Make peace between kingdoms | Diplomacy | STABLE |
+| [gm.kingdom.set_ruler](API-Kingdom-set_ruler) | Change kingdom ruler | Structure | STABLE |
+| [gm.kingdom.destroy](API-Kingdom-destroy) | Destroy/eliminate kingdom | Structure | STABLE |
 
 **Note:** Settlement ownership is now managed through [Settlement Commands](API-Settlement-Overview). Use `gm.settlement.set_owner`, `gm.settlement.set_owner_clan`, or `gm.settlement.set_owner_kingdom` instead of the deprecated `give_fief` commands.
 
