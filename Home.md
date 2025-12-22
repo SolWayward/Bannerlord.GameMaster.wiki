@@ -3,18 +3,6 @@
 **Version:** 1.3.11.4
 **Last Updated:** 2025-12-22
 
-Welcome to the official documentation for Bannerlord GameMaster, a comprehensive mod that provides powerful console commands for managing and customizing your Mount & Blade II: Bannerlord gameplay experience.
-
----
-
-## What is Bannerlord GameMaster?
-
-Bannerlord GameMaster is a modding tool that gives you complete control over your game through an extensive set of console commands. Whether you want to create custom scenarios, test game mechanics, or enhance your roleplaying experience, GameMaster provides the tools you need.
-
----
-
-## New Features (2025-12-22)
-
 ### Named Argument Notation
 
 Commands now support **named argument notation**, allowing you to specify optional parameters in any order using the format `argName:value` (with a colon and no spaces).
@@ -46,37 +34,6 @@ gm.hero.generate_lords 10 vlandia gender:male randomFactor:0.8
 - **New:** `vlandia,battania,sturgia`
 
 This change prevents the game from treating semicolons as command separators.
-
-### Enhanced Clan Generation
-
-- Generated clans now act like normal clans and can be recruited by kingdoms
-- Clan leaders start with decent parties and companions
-- New `generate_clans` command for bulk clan creation
-- Custom names extended for better random name generation
-
-### New Hero Commands
-
-- `gm.hero.create_companions` - Create companions directly in a party
-- `gm.hero.create_party` - Create a party for any hero
-- `gm.hero.add_hero_to_party` - Move a hero to another hero's party
-- `gm.hero.set_culture` - Change a hero's culture
-
-### New Clan Commands
-
-- `gm.clan.generate_clans` - Generate multiple clans at once
-- `gm.clan.rename` - Rename clans
-- `gm.clan.set_culture` - Change a clan's culture
-
-### New Troop Commands
-
-- `gm.troops.add_basic` - Add basic tier troops
-- `gm.troops.add_elite` - Add elite tier troops
-- `gm.troops.add_mercenary` - Add mercenary troops
-- `gm.troops.add_mixed` - Add mixed tier troops (basic + elite + mercenary)
-
-### Party Creation Logic
-
-Lords are now only made party leaders if their clan is below the maximum party count for their tier. Otherwise, they're created as regular family members. Use `gm.hero.create_party` to give them parties later.
 
 ---
 
