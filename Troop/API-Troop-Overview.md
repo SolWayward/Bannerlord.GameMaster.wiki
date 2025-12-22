@@ -1,7 +1,7 @@
 # [TROOP] Troop Management Commands
 
 **Category:** Troop Management
-**Commands:** 1 command
+**Commands:** 5 commands
 **API Version:** 1.3.11.2
 **Status:** STABLE
 
@@ -23,7 +23,11 @@ All troop commands require campaign mode to be active. Heroes must have valid pa
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [gm.troops.give_hero_troops](give_hero_troops) | Add troops to hero party | Distribution | STABLE |
+| [gm.troops.give_hero_troops](API-Troop-give_hero_troops) | Add specific troops to hero party | Distribution | STABLE |
+| [gm.troops.add_basic](API-Troop-add_basic) | Add basic tier troops from leader's culture | Bulk Addition | STABLE |
+| [gm.troops.add_elite](API-Troop-add_elite) | Add elite tier troops from leader's culture | Bulk Addition | STABLE |
+| [gm.troops.add_mercenary](API-Troop-add_mercenary) | Add random mercenary troops | Bulk Addition | STABLE |
+| [gm.troops.add_mixed](API-Troop-add_mixed) | Add mixed tier troops (basic, elite, mercenary) | Bulk Addition | STABLE |
 
 ---
 
@@ -31,9 +35,21 @@ All troop commands require campaign mode to be active. Heroes must have valid pa
 
 ### Troop Distribution
 
-Commands for distributing military units to hero parties.
+Commands for distributing specific military units to hero parties.
 
-**gm.troops.give_hero_troops** - Adds a specified number of troops to a hero's party. This is the primary method for military force creation and reinforcement. Supports any troop type (infantry, archers, cavalry, etc.) and can add up to 10,000 troops per command. The hero must have a party, and the troop cannot be a hero character (only regular units).
+**gm.troops.give_hero_troops** - Adds a specified number of troops to a hero's party. This is the primary method for adding specific troop types. Supports any troop type (infantry, archers, cavalry, etc.) and can add up to 10,000 troops per command. The hero must have a party, and the troop cannot be a hero character (only regular units). Works for any hero in a party, not just party leaders.
+
+### Bulk Troop Addition
+
+Commands for quickly adding culture-based troops to party leaders. These commands only work for heroes who are party leaders.
+
+**gm.troops.add_basic** - Adds basic tier troops from the party leader's culture. The troop type is automatically determined by the leader's culture (e.g., Vlandian Recruits, Imperial Recruits). Quick way to build entry-level armies without specifying exact troop IDs.
+
+**gm.troops.add_elite** - Adds elite tier troops from the party leader's culture. Provides high-tier units based on the culture's elite troop pool. Useful for creating powerful armies quickly without looking up specific elite unit names.
+
+**gm.troops.add_mercenary** - Adds random mercenary troops from the party leader's culture. Troops are randomly selected from the culture's mercenary pool, providing variety and specialized units.
+
+**gm.troops.add_mixed** - Adds mixed tier troops (basic, elite, and mercenary) in equal proportions. The count parameter specifies how many of EACH type to add, resulting in 3x total troops. Perfect for creating balanced, diverse armies quickly.
 
 ---
 
@@ -60,7 +76,17 @@ The hero query parameter accepts:
 
 ## Usage Examples
 
-### Example 1: Building a Starting Army
+### Example 1: Quick Army Building with Culture Troops
+
+Create a balanced force using culture-based commands:
+
+```
+gm.troops.add_mixed player 20
+```
+
+**Result:** Player receives 60 troops (20 basic + 20 elite + 20 mercenary) from their culture.
+
+### Example 2: Building a Starting Army
 
 Create a basic balanced force for the player:
 
@@ -72,9 +98,17 @@ gm.troops.give_hero_troops player aserai_recruit 30
 
 **Result:** Player receives 130 recruits from multiple cultures for diverse army composition.
 
-### Example 2: Elite Force Assembly
+### Example 3: Elite Force Assembly
 
-Build a powerful army with high-tier troops:
+Build a powerful army quickly:
+
+```
+gm.troops.add_elite player 50
+```
+
+**Result:** Player receives 50 elite troops from their culture.
+
+Or build with specific high-tier troops:
 
 ```
 gm.troops.give_hero_troops player imperial_legionary 30
@@ -85,9 +119,20 @@ gm.troops.give_hero_troops player imperial_elite_cataphract 10
 
 **Result:** Player has an elite 75-troop force with specialized high-tier units.
 
-### Example 3: Companion Reinforcement
+### Example 4: Reinforcing Allied Lords
 
-Give troops to companions in your party:
+Strengthen allied party leaders:
+
+```
+gm.troops.add_basic derthert 100
+gm.troops.add_elite derthert 30
+```
+
+**Result:** Derthert receives 100 basic and 30 elite Vlandian troops.
+
+### Example 5: Companion Reinforcement
+
+Give troops to companions in your party (note: companions are usually not party leaders):
 
 ```
 gm.troops.give_hero_troops companion_name imperial_infantry 25
@@ -96,19 +141,7 @@ gm.troops.give_hero_troops companion_name empire_horseman 10
 
 **Result:** Companion receives 35 troops for independent operations.
 
-### Example 4: Ally Strengthening
-
-Reinforce allied lords for campaign support:
-
-```
-gm.troops.give_hero_troops lord_1_1 imperial_palatine_guard 20
-gm.troops.give_hero_troops lord_1_1 imperial_elite_cataphract 15
-gm.troops.give_hero_troops lord_1_1 imperial_bucellarii 10
-```
-
-**Result:** Allied lord has a stronger army for coordinated military operations.
-
-### Example 5: Balanced Army Composition
+### Example 6: Balanced Army Composition
 
 Create a tactically balanced force:
 
@@ -242,7 +275,7 @@ For finding specific troops before adding:
 
 ---
 
-**Last Updated:** 2025-12-16
+**Last Updated:** 2025-12-22
 **API Version:** 1.3.11.2
 
 [Return to API Reference](API-Reference) | [Home](Home)

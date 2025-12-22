@@ -1,7 +1,7 @@
 # [CLAN] Clan Management Commands
 
 **Category:** Clan Management
-**Commands:** 12 commands
+**Commands:** 13 commands
 **API Version:** 1.3.11.2
 **Status:** STABLE
 
@@ -25,6 +25,7 @@ All clan commands require campaign mode to be active. Many operations permanentl
 |---------|-------------|----------|--------|
 | [gm.clan.create_clan](API-Clan-create_clan) | Create new clan with leader | Structure | STABLE |
 | [gm.clan.generate_clans](API-Clan-generate_clans) | Generate multiple clans | Structure | STABLE |
+| [gm.clan.create_minor_clan](API-Clan-create_minor_clan) | Create minor faction clan | Structure | STABLE |
 | [gm.clan.add_hero](API-Clan-add_hero) | Add hero to clan | Membership | STABLE |
 | [gm.clan.add_gold](API-Clan-add_gold) | Add gold distributed to members | Resources | STABLE |
 | [gm.clan.set_gold](API-Clan-set_gold) | Set total clan gold | Resources | STABLE |
