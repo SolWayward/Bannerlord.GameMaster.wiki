@@ -1,6 +1,6 @@
 # Bannerlord GameMaster Wiki
 
-**Version:** 1.3.10.5
+**Version:** 1.3.11.4
 **Last Updated:** 2025-12-22
 
 Welcome to the official documentation for Bannerlord GameMaster, a comprehensive mod that provides powerful console commands for managing and customizing your Mount & Blade II: Bannerlord gameplay experience.
