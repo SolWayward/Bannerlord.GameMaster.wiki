@@ -56,21 +56,6 @@ This change prevents the game from treating semicolons as command separators.
 
 ---
 
-## Browse by Category
-
-### Management Commands
-- [Hero Management](API-Hero-Overview) - 16+ commands for character control
-- [Clan Management](API-Clan-Overview) - 12+ commands for clan operations
-- [Kingdom Management](API-Kingdom-Overview) - 8 commands for kingdom control
-- [Settlement Management](API-Settlement-Overview) - 20 commands for settlement control
-- [Troop Management](API-Troop-Overview) - 5+ commands for troop management
-- [Item Management](API-Item-Overview) - 20 commands for inventory control
-
-### Query & Search
-- [Query Commands](API-Query-Overview) - 18 commands for searching entities
-
----
-
 ## Documentation Structure
 
 All commands follow a consistent documentation format:
