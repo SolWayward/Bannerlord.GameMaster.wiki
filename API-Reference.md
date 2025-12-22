@@ -21,7 +21,7 @@ All commands use the `gm.<category>.<command>` pattern and support flexible enti
 
 Manage individual heroes including their attributes, skills, relationships, health, and state. Control character creation, modification, teleportation, imprisonment, and death.
 
-[View Hero Management Commands](API-Hero-Overview)
+[View Hero Management Commands](Hero/API-Hero-Overview)
 
 
 ---
@@ -32,7 +32,7 @@ Manage individual heroes including their attributes, skills, relationships, heal
 
 Create and manage clans, control membership, manage resources, and handle political affiliations. Build dynasties and manage clan hierarchies.
 
-[View Clan Management Commands](API-Clan-Overview)
+[View Clan Management Commands](Clan/API-Clan-Overview)
 
 ---
 
@@ -42,7 +42,7 @@ Create and manage clans, control membership, manage resources, and handle politi
 
 Build and manage kingdoms, control diplomacy, manage clan membership, and shape the political landscape of Calradia.
 
-[View Kingdom Management Commands](API-Kingdom-Overview)
+[View Kingdom Management Commands](Kingdom/API-Kingdom-Overview)
 
 ---
 
@@ -52,7 +52,7 @@ Build and manage kingdoms, control diplomacy, manage clan membership, and shape 
 
 Control settlements including cities, castles, and villages. Manage properties like prosperity, loyalty, security, and hearths. Control resources, military strength, building development, and spawn NPCs and caravans.
 
-[View Settlement Management Commands](API-Settlement-Overview)
+[View Settlement Management Commands](Settlement/API-Settlement-Overview)
 
 ---
 

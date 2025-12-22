@@ -13,10 +13,31 @@ gm.hero.create_lord <name> [cultures] [gender] [clan] [randomFactor]
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
 | `name` | string | Yes | Display name for the new lord. Use SINGLE QUOTES for multi-word names |
-| `cultures` | string | No | Culture filter(s). Use semicolon to separate multiple cultures (e.g., vlandia;battania). Can also use group keywords: main_cultures (default), bandit_cultures, all_cultures. Run [`gm.query.culture`](API-Query-Culture-culture) to see available cultures |
+| `cultures` | string | No | Culture filter(s). Use commas to separate multiple cultures (e.g., vlandia,battania). Can also use group keywords: main_cultures (default), bandit_cultures, all_cultures. Run [`gm.query.culture`](API-Query-Culture-culture) to see available cultures |
 | `gender` | string | No | Gender filter: 'both'/'b' (default), 'male'/'m', or 'female'/'f' |
 | `clan` | string | No | Clan identifier (StringId or partial name match). If not specified, lord goes to a random clan |
 | `randomFactor` | float | No | Template randomization factor (0.0-1.0). Default is 0.5. Controls how much the template is randomized within its constraints (1 = more variety and still good looking, 0 = less variety, better looking) |
+
+## Named Arguments
+
+This command supports **named argument notation**, allowing you to specify optional parameters in any order using the format `argName:value` (with a colon and no spaces).
+
+**Benefits:**
+- Specify optional parameters without providing all preceding parameters
+- Arguments can be in any order when using named notation
+- Mix positional and named arguments
+
+**Examples:**
+```bash
+# Using named arguments to skip positional parameters
+gm.hero.create_lord name:'Sir Percival' gender:female cultures:vlandia
+
+# Specify only the parameters you need
+gm.hero.create_lord 'Lady Knight' gender:female clan:player_faction
+
+# Mix positional and named arguments
+gm.hero.create_lord 'Lord Marcus' vlandia gender:male randomFactor:0.8
+```
 
 ## Description
 
@@ -32,6 +53,8 @@ Each created lord receives:
 - **Randomized Appearance:** Face, hair, and body features randomized within template constraints
 
 If no clan is specified, the lord is assigned to a random clan. If a specific clan is provided, the lord joins that clan.
+
+**Party Creation:** The lord will only be made a party leader if the clan is not at their maximum allowed parties for their tier. Otherwise, the lord is created as a regular family member. You can create a party for them later using [`gm.hero.create_party`](API-Hero-create_party).
 
 ## Examples
 
@@ -222,4 +245,6 @@ gm.hero.rename 'Initial Name' 'New Name'
 
 **Single Quotes Required:** The TaleWorlds console system requires SINGLE QUOTES (not double quotes) for multi-word arguments. Double quotes will not work.
 
-**Last Updated:** 2025-12-20
+**Party Assignment Logic:** Lords are only made party leaders if their clan is below the maximum party count for their tier. Otherwise, they're created as clan members without parties. Use [`gm.hero.create_party`](API-Hero-create_party) to give them a party later.
+
+**Last Updated:** 2025-12-22

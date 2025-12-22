@@ -200,7 +200,7 @@ gm.hero.generate_lords 3 battania
 
 ### TIP: Use Query Commands First
 
-Always use [query commands](API-Query-Overview) to find exact hero StringIds before executing management commands:
+Always use [query commands](../Query/API-Query-Overview) to find exact hero StringIds before executing management commands:
 
 ```
 gm.query.hero raganvad

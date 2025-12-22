@@ -13,10 +13,31 @@ gm.hero.generate_lords <count> [cultures] [gender] [clan] [randomFactor]
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
 | `count` | integer | Yes | Number of lords to generate (1-50) |
-| `cultures` | string | No | Culture filter(s). Use semicolon to separate multiple cultures (e.g., vlandia;battania). Can also use group keywords: main_cultures (default), bandit_cultures, all_cultures. Run [`gm.query.culture`](API-Query-Culture-culture) to see available cultures |
+| `cultures` | string | No | Culture filter(s). Use commas to separate multiple cultures (e.g., vlandia,battania). Can also use group keywords: main_cultures (default), bandit_cultures, all_cultures. Run [`gm.query.culture`](API-Query-Culture-culture) to see available cultures |
 | `gender` | string | No | Gender filter: 'both'/'b' (default), 'male'/'m', or 'female'/'f' |
 | `clan` | string | No | Clan identifier (StringId or partial name match). If not specified, each lord is assigned to a different random clan |
-| `randomFactor` | float | No | Template randomization factor (0.0-1.0). Default is 0.5. Controls how much the template is randomized within its constraints (1 = more variety and still good looking, 0 = less variety, better looking) | |
+| `randomFactor` | float | No | Template randomization factor (0.0-1.0). Default is 1.0. Controls how much the template is randomized within its constraints (1 = more variety and still good looking, 0 = less variety, better looking) |
+
+## Named Arguments
+
+This command supports **named argument notation**, allowing you to specify optional parameters in any order using the format `argName:value` (with a colon and no spaces).
+
+**Benefits:**
+- Specify optional parameters without providing all preceding parameters
+- Arguments can be in any order when using named notation
+- Mix positional and named arguments
+
+**Examples:**
+```bash
+# Using named arguments to skip positional parameters
+gm.hero.generate_lords count:10 gender:female
+
+# Specify cultures using named notation
+gm.hero.generate_lords 12 cultures:vlandia,battania gender:male
+
+# Mix positional and named arguments
+gm.hero.generate_lords 15 vlandia clan:player_faction
+```
 
 ## Description
 
@@ -31,6 +52,8 @@ Creates multiple lords from random templates with good equipment and decent stat
 - **Randomized Appearance:** Face, hair, and body features randomized within template constraints
 
 If no clan is specified, the command distributes lords across different clans to maintain balance. If a specific clan is provided, all generated lords join that clan.
+
+**Party Creation:** Lords will only be made party leaders if their clan is not at the maximum allowed parties for their tier. Otherwise, lords are created as regular family members. You can create parties for them later using [`gm.hero.create_party`](API-Hero-create_party).
 
 ## Examples
 
@@ -77,11 +100,11 @@ gm.hero.generate_lords 30 all_cultures m
 ### Multiple Culture Selection
 
 ```bash
-# Generate 10 lords from Vlandia and Battania
-gm.hero.generate_lords 10 vlandia;battania;sturgia both
+# Generate 10 lords from Vlandia, Battania, and Sturgia
+gm.hero.generate_lords 10 vlandia,battania,sturgia both
 
 # Generate 12 lords from multiple cultures with specific clan
-gm.hero.generate_lords 12 aserai;sturgia;khuzait;empire both 'dey Meroc' 0.7
+gm.hero.generate_lords 12 aserai,sturgia,khuzait,empire both 'dey Meroc' 0.7
 ```
 
 ### Advanced Randomization Control
@@ -102,10 +125,10 @@ gm.hero.generate_lords 20 all_cultures         # All available cultures
 
 # Specify individual cultures
 gm.hero.generate_lords 10 vlandia
-gm.hero.generate_lords 15 empire;aserai
+gm.hero.generate_lords 15 empire,aserai
 
-# Mix multiple specific cultures (no spaces around semicolons)
-gm.hero.generate_lords 8 vlandia;battania;sturgia
+# Mix multiple specific cultures (no spaces around commas)
+gm.hero.generate_lords 8 vlandia,battania,sturgia
 ```
 
 **Gender Filtering:**
@@ -217,4 +240,6 @@ gm.query.culture bandit       # List bandit cultures only
 
 **Auto-naming:** Lords receive procedurally generated names based on their culture's name lists. For custom names, use [`gm.hero.create_lord`](API-Hero-create_lord) instead, or use [`gm.hero.rename`](API-Hero-rename) after creation.
 
-**Last Updated:** 2025-12-20
+**Party Assignment Logic:** Lords are only made party leaders if their clan is below the maximum party count for their tier. Otherwise, they're created as clan members without parties. Use [`gm.hero.create_party`](API-Hero-create_party) to give them parties later.
+
+**Last Updated:** 2025-12-22
