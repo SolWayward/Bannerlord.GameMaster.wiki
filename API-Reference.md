@@ -58,7 +58,7 @@ Control settlements including cities, castles, and villages. Manage properties l
 
 ### [TROOP] Troop Management
 
-**Commands:** 1 | **Status:** Inprogress
+**Commands:** 5 | **Status:** Inprogress
 
 Add troops to hero parties. Build balanced military forces and strengthen armies with specific troop types.
 
