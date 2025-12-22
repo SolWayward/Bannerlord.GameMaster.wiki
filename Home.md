@@ -23,6 +23,8 @@ gm.hero.generate_lords count:10 gender:female
 
 # Incorrect (spaces break parsing)
 gm.hero.generate_lords count: 10 gender: female
+
+# Positional arguments still work and can be mixed with named arguments
 ```
 
 ### Culture Separators
