@@ -3,59 +3,6 @@
 **Version:** 1.3.11.4
 **Last Updated:** 2025-12-22
 
-### Named Argument Notation
-
-Commands now support **named argument notation**, allowing you to specify optional parameters in any order using the format `argName:value` (with a colon and no spaces).
-
-**Benefits:**
-- Specify optional parameters without providing all preceding parameters
-- Arguments can be in any order when using named notation
-- Mix positional and named arguments
-
-**Examples:**
-```bash
-# Traditional positional arguments
-gm.hero.generate_lords 10 vlandia male player_faction 0.8
-
-# Using named arguments (same result)
-gm.hero.generate_lords count:10 cultures:vlandia gender:male clan:player_faction
-
-# Skip optional parameters
-gm.hero.generate_lords 10 gender:female clan:player_faction
-
-# Mix both styles
-gm.hero.generate_lords 10 vlandia gender:male randomFactor:0.8
-```
-
-### Culture Argument Separator Change
-
-**IMPORTANT:** Multiple cultures are now separated by **commas** (`,`) instead of semicolons (`;`):
-- **Old:** `vlandia;battania;sturgia`
-- **New:** `vlandia,battania,sturgia`
-
-This change prevents the game from treating semicolons as command separators.
-
----
-
-## Quick Links
-
-| Section | Description | Commands |
-|---------|-------------|----------|
-| [API Reference](API-Reference) | Complete command reference | 100+ commands |
-| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 16+ commands |
-| [Clan Management](API-Clan-Overview) | Control clans and memberships | 12+ commands |
-| [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 8 commands |
-| [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 20 commands |
-| [Troop Management](API-Troop-Overview) | Add and manage troops | 5+ commands |
-| [Item Management](API-Item-Overview) | Inventory and equipment control | 20 commands |
-| [Query Commands](API-Query-Overview) | Search and filter entities | 18 commands |
-
-
-## Getting Started
- - [API Reference](API-Reference) - Browse all available commands
-
----
-
 ## Command Syntax Guidelines
 
 ### Single Quotes for Multi-Word Arguments
@@ -90,6 +37,26 @@ gm.hero.generate_lords 10 vlandia;battania;sturgia
 # Incorrect (spaces break parsing)
 gm.hero.generate_lords 10 vlandia, battania, sturgia
 ```
+
+
+---
+
+## Quick Links
+
+| Section | Description | Commands |
+|---------|-------------|----------|
+| [API Reference](API-Reference) | Complete command reference | 100+ commands |
+| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 16+ commands |
+| [Clan Management](API-Clan-Overview) | Control clans and memberships | 12+ commands |
+| [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 8 commands |
+| [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 20 commands |
+| [Troop Management](API-Troop-Overview) | Add and manage troops | 5+ commands |
+| [Item Management](API-Item-Overview) | Inventory and equipment control | 20 commands |
+| [Query Commands](API-Query-Overview) | Search and filter entities | 18 commands |
+
+
+## Getting Started
+ - [API Reference](API-Reference) - Browse all available commands
 
 ---
 
