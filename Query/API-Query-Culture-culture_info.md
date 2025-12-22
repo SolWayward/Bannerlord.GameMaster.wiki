@@ -137,8 +137,8 @@ Solution: Provide a valid culture ID as parameter.
 - [`gm.query.culture`](Culture-culture) - List all cultures with filtering
 - [`gm.hero.generate_lords`](API-Hero-generate_lords) - Generate lords with culture filter
 - [`gm.hero.create_lord`](API-Hero-create_lord) - Create lord with culture filter
-- [`gm.settlement.spawn_wanderer`](../Settlement/API-Settlement-spawn_wanderer) - Spawn wanderer with culture filter
-- [`gm.settlement.set_culture`](../Settlement/API-Settlement-set_culture) - Change settlement culture
+- [`gm.settlement.spawn_wanderer`](API-Settlement-spawn_wanderer) - Spawn wanderer with culture filter
+- [`gm.settlement.set_culture`](API-Settlement-set_culture) - Change settlement culture
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 ## Notes

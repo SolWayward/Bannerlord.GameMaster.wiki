@@ -42,13 +42,13 @@ This change prevents the game from treating semicolons as command separators.
 | Section | Description | Commands |
 |---------|-------------|----------|
 | [API Reference](API-Reference) | Complete command reference | 100+ commands |
-| [Hero Management](Hero/API-Hero-Overview) | Manage characters and relationships | 16+ commands |
-| [Clan Management](Clan/API-Clan-Overview) | Control clans and memberships | 12+ commands |
-| [Kingdom Management](Kingdom/API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 8 commands |
-| [Settlement Management](Settlement/API-Settlement-Overview) | Control settlements and properties | 20 commands |
-| [Troop Management](Troop/API-Troop-Overview) | Add and manage troops | 5+ commands |
-| [Item Management](Item/API-Item-Overview) | Inventory and equipment control | 20 commands |
-| [Query Commands](Query/API-Query-Overview) | Search and filter entities | 18 commands |
+| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 16+ commands |
+| [Clan Management](API-Clan-Overview) | Control clans and memberships | 12+ commands |
+| [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 8 commands |
+| [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 20 commands |
+| [Troop Management](API-Troop-Overview) | Add and manage troops | 5+ commands |
+| [Item Management](API-Item-Overview) | Inventory and equipment control | 20 commands |
+| [Query Commands](API-Query-Overview) | Search and filter entities | 18 commands |
 
 
 ## Getting Started
@@ -59,15 +59,15 @@ This change prevents the game from treating semicolons as command separators.
 ## Browse by Category
 
 ### Management Commands
-- [Hero Management](Hero/API-Hero-Overview) - 16+ commands for character control
-- [Clan Management](Clan/API-Clan-Overview) - 12+ commands for clan operations
-- [Kingdom Management](Kingdom/API-Kingdom-Overview) - 8 commands for kingdom control
-- [Settlement Management](Settlement/API-Settlement-Overview) - 20 commands for settlement control
-- [Troop Management](Troop/API-Troop-Overview) - 5+ commands for troop management
-- [Item Management](Item/API-Item-Overview) - 20 commands for inventory control
+- [Hero Management](API-Hero-Overview) - 16+ commands for character control
+- [Clan Management](API-Clan-Overview) - 12+ commands for clan operations
+- [Kingdom Management](API-Kingdom-Overview) - 8 commands for kingdom control
+- [Settlement Management](API-Settlement-Overview) - 20 commands for settlement control
+- [Troop Management](API-Troop-Overview) - 5+ commands for troop management
+- [Item Management](API-Item-Overview) - 20 commands for inventory control
 
 ### Query & Search
-- [Query Commands](Query/API-Query-Overview) - 18 commands for searching entities
+- [Query Commands](API-Query-Overview) - 18 commands for searching entities
 
 ---
 

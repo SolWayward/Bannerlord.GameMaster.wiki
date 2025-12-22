@@ -30,7 +30,7 @@ All kingdom commands require campaign mode to be active. Many operations have fa
 | [gm.kingdom.set_ruler](set_ruler) | Change kingdom ruler | Structure | STABLE |
 | [gm.kingdom.destroy](destroy) | Destroy/eliminate kingdom | Structure | STABLE |
 
-**Note:** Settlement ownership is now managed through [Settlement Commands](../Settlement/API-Settlement-Overview). Use `gm.settlement.set_owner`, `gm.settlement.set_owner_clan`, or `gm.settlement.set_owner_kingdom` instead of the deprecated `give_fief` commands.
+**Note:** Settlement ownership is now managed through [Settlement Commands](API-Settlement-Overview). Use `gm.settlement.set_owner`, `gm.settlement.set_owner_clan`, or `gm.settlement.set_owner_kingdom` instead of the deprecated `give_fief` commands.
 
 ---
 
@@ -160,7 +160,7 @@ When moving clans between kingdoms:
 
 ### TIP: Settlement Ownership Management
 
-For transferring settlements between kingdoms, use the [Settlement Management Commands](../Settlement/API-Settlement-Overview):
+For transferring settlements between kingdoms, use the [Settlement Management Commands](API-Settlement-Overview):
 - `gm.settlement.set_owner_kingdom` - Transfer to kingdom's ruling clan
 - `gm.settlement.set_owner_clan` - Transfer to specific clan
 - `gm.settlement.set_owner` - Transfer to specific hero's clan
@@ -244,9 +244,9 @@ When clans are removed from kingdoms:
 ## Related Documentation
 
 ### Command Groups
-- [Clan Management Commands](../Clan/API-Clan-Overview) - Manage clans within kingdoms
-- [Hero Management Commands](../Hero/API-Hero-Overview) - Manage kingdom rulers and members
-- [Query Commands](../Query/API-Query-Overview) - Search and find kingdoms
+- [Clan Management Commands](API-Clan-Overview) - Manage clans within kingdoms
+- [Hero Management Commands](API-Hero-Overview) - Manage kingdom rulers and members
+- [Query Commands](API-Query-Overview) - Search and find kingdoms
 
 ### Reference Materials
 - [Factions Reference](Reference-Factions) - Political factions and kingdoms
@@ -262,4 +262,4 @@ When clans are removed from kingdoms:
 **Last Updated:** 2025-12-16
 **API Version:** 1.3.11.2
 
-[Return to API Reference](../API-Reference) | [Home](../Home)
+[Return to API Reference](API-Reference) | [Home](Home)

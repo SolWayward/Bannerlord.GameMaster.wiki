@@ -318,11 +318,11 @@ Query commands are read-only and never modify game state. They are completely sa
 ## Related Documentation
 
 ### Command Groups
-- [Hero Management Commands](../Hero/API-Hero-Overview) - Manage heroes found via queries
-- [Clan Management Commands](../Clan/API-Clan-Overview) - Manage clans found via queries
-- [Kingdom Management Commands](../Kingdom/API-Kingdom-Overview) - Manage kingdoms found via queries
-- [Troop Management Commands](../Troop/API-Troop-Overview) - Add troops found via queries
-- [Item Management Commands](../Item/API-Item-Overview) - Add items found via queries
+- [Hero Management Commands](API-Hero-Overview) - Manage heroes found via queries
+- [Clan Management Commands](API-Clan-Overview) - Manage clans found via queries
+- [Kingdom Management Commands](API-Kingdom-Overview) - Manage kingdoms found via queries
+- [Troop Management Commands](API-Troop-Overview) - Add troops found via queries
+- [Item Management Commands](API-Item-Overview) - Add items found via queries
 
 ### Reference Materials
 - [Cultures Reference](Reference-Cultures) - Cultural classifications used in queries
@@ -343,4 +343,4 @@ Query commands are read-only and never modify game state. They are completely sa
 **Last Updated:** 2025-12-16
 **API Version:** 1.3.11.2
 
-[Return to API Reference](../API-Reference) | [Home](../Home)
+[Return to API Reference](API-Reference) | [Home](Home)

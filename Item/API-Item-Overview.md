@@ -295,8 +295,8 @@ Inventory items stack by type:
 ## Related Documentation
 
 ### Command Groups
-- [Hero Management Commands](../Hero/API-Hero-Overview) - Manage heroes who own equipment
-- [Query Commands](../Query/API-Query-Overview) - Search for items and modifiers
+- [Hero Management Commands](API-Hero-Overview) - Manage heroes who own equipment
+- [Query Commands](API-Query-Overview) - Search for items and modifiers
 
 ### Query Commands
 For finding items before adding:
@@ -319,4 +319,4 @@ For finding items before adding:
 **Last Updated:** 2025-12-16
 **API Version:** 1.3.11.2
 
-[Return to API Reference](../API-Reference) | [Home](../Home)
+[Return to API Reference](API-Reference) | [Home](Home)

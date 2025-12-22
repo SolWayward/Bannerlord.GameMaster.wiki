@@ -313,12 +313,12 @@ Test results persist until next test run:
 
 ### Command Groups
 All system commands support the other command groups:
-- [Hero Management Commands](../Hero/API-Hero-Overview)
-- [Clan Management Commands](../Clan/API-Clan-Overview)
-- [Kingdom Management Commands](../Kingdom/API-Kingdom-Overview)
-- [Troop Management Commands](../Troop/API-Troop-Overview)
-- [Item Management Commands](../Item/API-Item-Overview)
-- [Query Commands](../Query/API-Query-Overview)
+- [Hero Management Commands](API-Hero-Overview)
+- [Clan Management Commands](API-Clan-Overview)
+- [Kingdom Management Commands](API-Kingdom-Overview)
+- [Troop Management Commands](API-Troop-Overview)
+- [Item Management Commands](API-Item-Overview)
+- [Query Commands](API-Query-Overview)
 
 ### User Guides
 - [Quick Start Guide](Guide-Quick-Start) - Getting started with GameMaster
@@ -378,4 +378,4 @@ For mod developers:
 **Last Updated:** 2025-12-16
 **API Version:** 1.3.11.2
 
-[Return to API Reference](../API-Reference) | [Home](../Home)
+[Return to API Reference](API-Reference) | [Home](Home)

@@ -38,7 +38,7 @@ gm.clan.add_hero battania wanderer_empire_1
 ## Related Commands
 
 - [API-Clan-Overview](API-Clan-Overview) - Clan management overview
-- [API-Hero-set_clan](../Hero/API-Hero-set_clan) - Set hero's clan (Hero command equivalent)
+- [API-Hero-set_clan](API-Hero-set_clan) - Set hero's clan (Hero command equivalent)
 - [API-Clan-set_leader](API-Clan-set_leader) - Change clan leadership
 
 **Last Updated:** 2025-12-16

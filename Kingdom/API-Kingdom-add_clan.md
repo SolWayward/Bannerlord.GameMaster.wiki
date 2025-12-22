@@ -41,6 +41,6 @@ gm.kingdom.add_clan aserai_clan vlandia
 
 - [gm.kingdom.remove_clan](remove_clan) - Remove clan from kingdom
 - [gm.kingdom.set_ruler](set_ruler) - Change kingdom ruler
-- [gm.clan.create](../Clan/API-Clan-create) - Create new clan
+- [gm.clan.create](API-Clan-create) - Create new clan
 
 **Last Updated:** 2025-12-16

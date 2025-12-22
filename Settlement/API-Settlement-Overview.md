@@ -391,8 +391,8 @@ Spawned wanderers have age 25-35 and appear as settlement notables.
 
 ### Command Groups
 - [Settlement Query Commands](API-Query-Overview#settlement-queries) - Search and find settlements
-- [Kingdom Management Commands](../Kingdom/API-Kingdom-Overview) - Manage settlement ownership through kingdoms
-- [Troop Management Commands](../Troop/API-Troop-Overview) - Manage garrison troops
+- [Kingdom Management Commands](API-Kingdom-Overview) - Manage settlement ownership through kingdoms
+- [Troop Management Commands](API-Troop-Overview) - Manage garrison troops
 
 ### Reference Materials
 - [Settlement Types Reference](Reference-Settlements) - Settlement categories and mechanics
@@ -408,4 +408,4 @@ Spawned wanderers have age 25-35 and appear as settlement notables.
 **Last Updated:** 2025-12-17
 **API Version:** 1.3.11.2
 
-[Return to API Reference](../API-Reference) | [Home](../Home)
+[Return to API Reference](API-Reference) | [Home](Home)
