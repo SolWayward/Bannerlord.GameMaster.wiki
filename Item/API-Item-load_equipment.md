@@ -49,7 +49,7 @@ TIP: Use this to quickly apply equipment templates to multiple heroes.
 
 ## Related Commands
 
-- [`gm.item.save_equipment`](API-Item-save_equipment) - Save battle equipment to file
-- [`gm.item.load_equipment_both`](API-Item-load_equipment_both) - Load both equipment sets
+- [`gm.item.save_equipment`](save_equipment) - Save battle equipment to file
+- [`gm.item.load_equipment_both`](load_equipment_both) - Load both equipment sets
 
 **Last Updated:** 2025-12-16

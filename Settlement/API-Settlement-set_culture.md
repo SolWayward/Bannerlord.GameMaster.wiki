@@ -94,7 +94,7 @@ gm.settlement.set_culture car_pherpi empire
 - [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
 - [gm.settlement.rename](API-Settlement-rename) - Rename settlement
 - [gm.query.settlement](API-Query-Settlement) - Find settlements by culture
-- [gm.settlement.set_owner_clan](API-Settlement-set_owner_clan) - Change ownership
+- [gm.settlement.set_owner_clan](set_owner_clan) - Change ownership
 
 ## Notes
 

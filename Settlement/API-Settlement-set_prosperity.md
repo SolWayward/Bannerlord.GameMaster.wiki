@@ -42,9 +42,9 @@ Previous prosperity: {old_value}
 
 ## Related Commands
 
-- [API-Settlement-set_hearths](API-Settlement-set_hearths) - Set village hearth value (village equivalent)
-- [API-Settlement-set_loyalty](API-Settlement-set_loyalty) - Set settlement loyalty
-- [API-Settlement-give_gold](API-Settlement-give_gold) - Add gold to settlement treasury
+- [API-Settlement-set_hearths](set_hearths) - Set village hearth value (village equivalent)
+- [API-Settlement-set_loyalty](set_loyalty) - Set settlement loyalty
+- [API-Settlement-give_gold](give_gold) - Add gold to settlement treasury
 - [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
 
 **Last Updated:** 2025-12-17

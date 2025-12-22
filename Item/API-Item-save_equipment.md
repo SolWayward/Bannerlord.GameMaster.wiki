@@ -45,11 +45,11 @@ NOTE: The `.json` extension is automatically added if not provided.
 
 NOTE: Overwriting an existing filename will replace the previous file without warning.
 
-TIP: Use this to create equipment templates that can be loaded onto other heroes with [`gm.item.load_equipment`](API-Item-load_equipment).
+TIP: Use this to create equipment templates that can be loaded onto other heroes with [`gm.item.load_equipment`](load_equipment).
 
 ## Related Commands
 
-- [`gm.item.load_equipment`](API-Item-load_equipment) - Load battle equipment from file
-- [`gm.item.save_equipment_both`](API-Item-save_equipment_both) - Save both equipment sets
+- [`gm.item.load_equipment`](load_equipment) - Load battle equipment from file
+- [`gm.item.save_equipment_both`](save_equipment_both) - Save both equipment sets
 
 **Last Updated:** 2025-12-16

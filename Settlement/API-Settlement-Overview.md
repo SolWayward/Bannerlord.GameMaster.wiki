@@ -23,26 +23,26 @@ All settlement commands require campaign mode to be active. Many operations dire
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [gm.settlement.set_prosperity](API-Settlement-set_prosperity) | Set city/castle prosperity | Properties | STABLE |
-| [gm.settlement.set_hearths](API-Settlement-set_hearths) | Set village hearth value | Properties | STABLE |
+| [gm.settlement.set_prosperity](set_prosperity) | Set city/castle prosperity | Properties | STABLE |
+| [gm.settlement.set_hearths](set_hearths) | Set village hearth value | Properties | STABLE |
 | [gm.settlement.rename](API-Settlement-rename) | Rename any settlement | Properties | STABLE |
-| [gm.settlement.reset_name](API-Settlement-reset_names) | Reset settlement to original name | Properties | STABLE |
-| [gm.settlement.reset_all_names](API-Settlement-reset_names) | Reset all settlements to original names | Properties | STABLE |
-| [gm.settlement.set_culture](API-Settlement-set_culture) | Change settlement culture | Properties | STABLE |
-| [gm.settlement.set_loyalty](API-Settlement-set_loyalty) | Set city/castle loyalty | Properties | STABLE |
-| [gm.settlement.set_security](API-Settlement-set_security) | Set city/castle security | Properties | STABLE |
-| [gm.settlement.set_owner](API-Settlement-set_owner) | Change settlement owner to hero | Ownership | STABLE |
-| [gm.settlement.set_owner_clan](API-Settlement-set_owner_clan) | Change settlement owner clan | Ownership | STABLE |
-| [gm.settlement.set_owner_kingdom](API-Settlement-set_owner_kingdom) | Change settlement owner kingdom | Ownership | STABLE |
-| [gm.settlement.add_construction](API-Settlement-add_construction) | Add construction points | Resources | STABLE |
-| [gm.settlement.upgrade_buildings](API-Settlement-upgrade_buildings) | Upgrade all buildings to level | Resources | STABLE |
-| [gm.settlement.give_food](API-Settlement-give_food) | Add/remove food stock | Resources | STABLE |
-| [gm.settlement.give_gold](API-Settlement-give_gold) | Add/remove treasury gold | Resources | STABLE |
-| [gm.settlement.add_militia](API-Settlement-add_militia) | Add militia troops | Military | STABLE |
-| [gm.settlement.fill_garrison](API-Settlement-fill_garrison) | Fill garrison to capacity | Military | STABLE |
-| [gm.settlement.spawn_wanderer](API-Settlement-spawn_wanderer) | Spawn wanderer hero | NPCs | STABLE |
-| [gm.settlement.create_notable_caravan](API-Settlement-create_notable_caravan) | Create notable-owned caravan | NPCs | STABLE |
-| [gm.settlement.create_player_caravan](API-Settlement-create_player_caravan) | Create player-owned caravan | NPCs | STABLE |
+| [gm.settlement.reset_name](reset_names) | Reset settlement to original name | Properties | STABLE |
+| [gm.settlement.reset_all_names](reset_names) | Reset all settlements to original names | Properties | STABLE |
+| [gm.settlement.set_culture](set_culture) | Change settlement culture | Properties | STABLE |
+| [gm.settlement.set_loyalty](set_loyalty) | Set city/castle loyalty | Properties | STABLE |
+| [gm.settlement.set_security](set_security) | Set city/castle security | Properties | STABLE |
+| [gm.settlement.set_owner](set_owner) | Change settlement owner to hero | Ownership | STABLE |
+| [gm.settlement.set_owner_clan](set_owner_clan) | Change settlement owner clan | Ownership | STABLE |
+| [gm.settlement.set_owner_kingdom](set_owner_kingdom) | Change settlement owner kingdom | Ownership | STABLE |
+| [gm.settlement.add_construction](add_construction) | Add construction points | Resources | STABLE |
+| [gm.settlement.upgrade_buildings](upgrade_buildings) | Upgrade all buildings to level | Resources | STABLE |
+| [gm.settlement.give_food](give_food) | Add/remove food stock | Resources | STABLE |
+| [gm.settlement.give_gold](give_gold) | Add/remove treasury gold | Resources | STABLE |
+| [gm.settlement.add_militia](add_militia) | Add militia troops | Military | STABLE |
+| [gm.settlement.fill_garrison](fill_garrison) | Fill garrison to capacity | Military | STABLE |
+| [gm.settlement.spawn_wanderer](spawn_wanderer) | Spawn wanderer hero | NPCs | STABLE |
+| [gm.settlement.create_notable_caravan](create_notable_caravan) | Create notable-owned caravan | NPCs | STABLE |
+| [gm.settlement.create_player_caravan](create_player_caravan) | Create player-owned caravan | NPCs | STABLE |
 
 ---
 
@@ -391,8 +391,8 @@ Spawned wanderers have age 25-35 and appear as settlement notables.
 
 ### Command Groups
 - [Settlement Query Commands](API-Query-Overview#settlement-queries) - Search and find settlements
-- [Kingdom Management Commands](API-Kingdom-Overview) - Manage settlement ownership through kingdoms
-- [Troop Management Commands](API-Troop-Overview) - Manage garrison troops
+- [Kingdom Management Commands](../Kingdom/API-Kingdom-Overview) - Manage settlement ownership through kingdoms
+- [Troop Management Commands](../Troop/API-Troop-Overview) - Manage garrison troops
 
 ### Reference Materials
 - [Settlement Types Reference](Reference-Settlements) - Settlement categories and mechanics
@@ -408,4 +408,4 @@ Spawned wanderers have age 25-35 and appear as settlement notables.
 **Last Updated:** 2025-12-17
 **API Version:** 1.3.11.2
 
-[Return to API Reference](API-Reference) | [Home](Home)
+[Return to API Reference](../API-Reference) | [Home](../Home)

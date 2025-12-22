@@ -119,8 +119,8 @@ TIP: Use this command before management commands to find exact StringIds and ens
 
 ## Related Commands
 
-- [`gm.query.hero_any`](API-Query-Hero-hero_any) - Search with OR logic
-- [`gm.query.hero_info`](API-Query-Hero-hero_info) - Get detailed hero information
+- [`gm.query.hero_any`](Hero-hero_any) - Search with OR logic
+- [`gm.query.hero_info`](Hero-hero_info) - Get detailed hero information
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

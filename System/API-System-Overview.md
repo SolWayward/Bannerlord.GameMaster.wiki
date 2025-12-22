@@ -25,27 +25,27 @@ All system commands work in campaign mode and are designed for developers, teste
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [gm.log.enable](API-System-log_enable) | Enable command logging | Logger Control | STABLE |
-| [gm.log.disable](API-System-log_disable) | Disable command logging | Logger Control | STABLE |
-| [gm.log.status](API-System-log_status) | Show logging status | Logger Info | STABLE |
-| [gm.log.clear](API-System-log_clear) | Clear log file contents | Logger Management | STABLE |
-| [gm.log.help](API-System-log_help) | Display logger help | Logger Info | STABLE |
+| [gm.log.enable](log_enable) | Enable command logging | Logger Control | STABLE |
+| [gm.log.disable](log_disable) | Disable command logging | Logger Control | STABLE |
+| [gm.log.status](log_status) | Show logging status | Logger Info | STABLE |
+| [gm.log.clear](log_clear) | Clear log file contents | Logger Management | STABLE |
+| [gm.log.help](log_help) | Display logger help | Logger Info | STABLE |
 
 #### Testing Commands
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [gm.test.register_standard](API-System-test_register_standard) | Register standard tests | Registration | STABLE |
-| [gm.test.register_integration](API-System-test_register_integration) | Register integration tests | Registration | STABLE |
-| [gm.test.register_all](API-System-test_register_all) | Register all tests | Registration | STABLE |
-| [gm.test.register_all_run](API-System-test_register_all_run) | Register and run all tests | Quick Test | STABLE |
-| [gm.test.run_all](API-System-test_run_all) | Execute all registered tests | Execution | STABLE |
-| [gm.test.run_category](API-System-test_run_category) | Run tests in category | Execution | STABLE |
-| [gm.test.run_single](API-System-test_run_single) | Run specific test | Execution | STABLE |
-| [gm.test.list](API-System-test_list) | List registered tests | Management | STABLE |
-| [gm.test.last_results](API-System-test_last_results) | Show last test results | Management | STABLE |
-| [gm.test.clear](API-System-test_clear) | Clear registered tests | Management | STABLE |
-| [gm.test.help](API-System-test_help) | Display testing help | Management | STABLE |
+| [gm.test.register_standard](test_register_standard) | Register standard tests | Registration | STABLE |
+| [gm.test.register_integration](test_register_integration) | Register integration tests | Registration | STABLE |
+| [gm.test.register_all](test_register_all) | Register all tests | Registration | STABLE |
+| [gm.test.register_all_run](test_register_all_run) | Register and run all tests | Quick Test | STABLE |
+| [gm.test.run_all](test_run_all) | Execute all registered tests | Execution | STABLE |
+| [gm.test.run_category](test_run_category) | Run tests in category | Execution | STABLE |
+| [gm.test.run_single](test_run_single) | Run specific test | Execution | STABLE |
+| [gm.test.list](test_list) | List registered tests | Management | STABLE |
+| [gm.test.last_results](test_last_results) | Show last test results | Management | STABLE |
+| [gm.test.clear](test_clear) | Clear registered tests | Management | STABLE |
+| [gm.test.help](test_help) | Display testing help | Management | STABLE |
 
 ---
 
@@ -313,12 +313,12 @@ Test results persist until next test run:
 
 ### Command Groups
 All system commands support the other command groups:
-- [Hero Management Commands](API-Hero-Overview)
-- [Clan Management Commands](API-Clan-Overview)
-- [Kingdom Management Commands](API-Kingdom-Overview)
-- [Troop Management Commands](API-Troop-Overview)
-- [Item Management Commands](API-Item-Overview)
-- [Query Commands](API-Query-Overview)
+- [Hero Management Commands](../Hero/API-Hero-Overview)
+- [Clan Management Commands](../Clan/API-Clan-Overview)
+- [Kingdom Management Commands](../Kingdom/API-Kingdom-Overview)
+- [Troop Management Commands](../Troop/API-Troop-Overview)
+- [Item Management Commands](../Item/API-Item-Overview)
+- [Query Commands](../Query/API-Query-Overview)
 
 ### User Guides
 - [Quick Start Guide](Guide-Quick-Start) - Getting started with GameMaster
@@ -378,4 +378,4 @@ For mod developers:
 **Last Updated:** 2025-12-16
 **API Version:** 1.3.11.2
 
-[Return to API Reference](API-Reference) | [Home](Home)
+[Return to API Reference](../API-Reference) | [Home](../Home)

@@ -127,10 +127,10 @@ Some settlements naturally have higher limits.
 
 ## Related Commands
 
-- [API-Settlement-add_militia](API-Settlement-add_militia) - Add militia for additional defense
-- [API-Settlement-give_food](API-Settlement-give_food) - Ensure food for garrison upkeep
-- [API-Settlement-give_gold](API-Settlement-give_gold) - Provide funds for wages
-- [API-Troop-give_hero_troops](API-Troop-give_hero_troops) - Add specific troops before filling
+- [API-Settlement-add_militia](add_militia) - Add militia for additional defense
+- [API-Settlement-give_food](give_food) - Ensure food for garrison upkeep
+- [API-Settlement-give_gold](give_gold) - Provide funds for wages
+- [API-Troop-give_hero_troops](../Troop/API-Troop-give_hero_troops) - Add specific troops before filling
 - [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
 
 **Last Updated:** 2025-12-17

@@ -190,8 +190,8 @@ gm.query.culture bandit       # List bandit cultures only
 
 - [API-Clan-Overview](API-Clan-Overview) - All clan commands
 - [gm.clan.create_clan](API-Clan-create_clan) - Create single clan with custom name
-- [gm.clan.rename](API-Clan-rename) - Rename clans after creation
-- [gm.clan.set_culture](API-Clan-set_culture) - Change clan culture
+- [gm.clan.rename](rename) - Rename clans after creation
+- [gm.clan.set_culture](set_culture) - Change clan culture
 - [gm.clan.set_tier](API-Clan-set_tier) - Adjust clan tier
 - [gm.clan.add_gold](API-Clan-add_gold) - Give gold to clans
 - [gm.clan.set_renown](API-Clan-set_renown) - Set clan renown
@@ -231,6 +231,6 @@ gm.query.culture bandit       # List bandit cultures only
 
 **Culture Matching:** Clan names, leader names, and equipment all match the selected culture(s), ensuring appropriate cultural aesthetics.
 
-**Custom Names:** For custom clan names, use [`gm.clan.create_clan`](API-Clan-create_clan) instead, or use [`gm.clan.rename`](API-Clan-rename) after generation.
+**Custom Names:** For custom clan names, use [`gm.clan.create_clan`](API-Clan-create_clan) instead, or use [`gm.clan.rename`](rename) after generation.
 
 **Last Updated:** 2025-12-22

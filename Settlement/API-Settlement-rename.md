@@ -66,7 +66,7 @@ To reset a settlement to its original name, use [`gm.settlement.reset_name`](API
 
 - [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
 - [gm.settlement.reset_name](API-Settlement-reset_name) - Reset to original name
-- [gm.settlement.reset_all_names](API-Settlement-reset_names) - Reset all settlements
+- [gm.settlement.reset_all_names](reset_names) - Reset all settlements
 - [gm.query.settlement](API-Query-Settlement) - Find settlements by name
 
 **Last Updated:** 2025-12-18

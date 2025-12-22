@@ -39,7 +39,7 @@ gm.kingdom.declare_war vlandia aserai
 
 ## Related Commands
 
-- [gm.kingdom.make_peace](API-Kingdom-make_peace) - Establish peace between kingdoms
-- [gm.kingdom.destroy](API-Kingdom-destroy) - Destroy kingdom
+- [gm.kingdom.make_peace](make_peace) - Establish peace between kingdoms
+- [gm.kingdom.destroy](destroy) - Destroy kingdom
 
 **Last Updated:** 2025-12-16

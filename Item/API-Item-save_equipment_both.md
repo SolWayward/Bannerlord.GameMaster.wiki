@@ -49,11 +49,11 @@ NOTE: Saves both battle and civilian equipment to separate JSON files with a sin
 
 NOTE: This is the most convenient way to backup a hero's complete equipment set.
 
-TIP: Use with [`gm.item.load_equipment_both`](API-Item-load_equipment_both) for complete equipment management.
+TIP: Use with [`gm.item.load_equipment_both`](load_equipment_both) for complete equipment management.
 
 ## Related Commands
 
-- [`gm.item.load_equipment_both`](API-Item-load_equipment_both) - Load both equipment sets
-- [`gm.item.save_equipment`](API-Item-save_equipment) - Save battle equipment only
+- [`gm.item.load_equipment_both`](load_equipment_both) - Load both equipment sets
+- [`gm.item.save_equipment`](save_equipment) - Save battle equipment only
 
 **Last Updated:** 2025-12-16

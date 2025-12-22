@@ -86,8 +86,8 @@ gm.settlement.create_player_caravan vostrum companion_3
 ## Related Commands
 
 - [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
-- [API-Settlement-create_notable_caravan](API-Settlement-create_notable_caravan) - Create notable-owned caravans
-- [API-Settlement-spawn_wanderer](API-Settlement-spawn_wanderer) - Spawn wanderer heroes
+- [API-Settlement-create_notable_caravan](create_notable_caravan) - Create notable-owned caravans
+- [API-Settlement-spawn_wanderer](spawn_wanderer) - Spawn wanderer heroes
 - [gm.query.hero](API-Query-Hero-hero) - Find heroes by name
 - [gm.query.hero_any](API-Query-Hero-hero_any) - Advanced hero search
 - [gm.query.settlement](API-Query-Settlement) - Find settlements by name

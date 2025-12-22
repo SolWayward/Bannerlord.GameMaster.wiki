@@ -40,7 +40,7 @@ TIP: This is useful for quickly upgrading or downgrading all of a hero's equippe
 
 ## Related Commands
 
-- [`gm.item.set_inventory_modifier`](API-Item-set_inventory_modifier) - Set modifiers for inventory items
-- [`gm.item.remove_equipped_modifier`](API-Item-remove_equipped_modifier) - Remove modifiers from equipped items
+- [`gm.item.set_inventory_modifier`](set_inventory_modifier) - Set modifiers for inventory items
+- [`gm.item.remove_equipped_modifier`](remove_equipped_modifier) - Remove modifiers from equipped items
 
 **Last Updated:** 2025-12-16

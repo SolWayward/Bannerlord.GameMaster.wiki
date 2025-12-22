@@ -33,8 +33,8 @@ Kingdom Name has been destroyed/eliminated.
 
 ## Related Commands
 
-- [gm.kingdom.declare_war](API-Kingdom-declare_war) - Declare war between kingdoms
-- [gm.kingdom.remove_clan](API-Kingdom-remove_clan) - Remove clan from kingdom
-- [gm.clan.destroy](API-Clan-destroy) - Destroy clan
+- [gm.kingdom.declare_war](declare_war) - Declare war between kingdoms
+- [gm.kingdom.remove_clan](remove_clan) - Remove clan from kingdom
+- [gm.clan.destroy](../Clan/API-Clan-destroy) - Destroy clan
 
 **Last Updated:** 2025-12-16

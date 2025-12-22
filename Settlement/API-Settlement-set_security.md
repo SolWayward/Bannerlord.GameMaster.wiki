@@ -42,8 +42,8 @@ Previous security: {old_value}
 
 ## Related Commands
 
-- [API-Settlement-set_loyalty](API-Settlement-set_loyalty) - Set settlement loyalty
-- [API-Settlement-set_prosperity](API-Settlement-set_prosperity) - Set settlement prosperity
+- [API-Settlement-set_loyalty](set_loyalty) - Set settlement loyalty
+- [API-Settlement-set_prosperity](set_prosperity) - Set settlement prosperity
 - [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
 
 **Last Updated:** 2025-12-17

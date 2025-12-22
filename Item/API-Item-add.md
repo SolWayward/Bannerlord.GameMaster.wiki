@@ -53,7 +53,7 @@ TIP: Use [`gm.query.modifiers`](API-Query-modifiers) to see available quality mo
 
 ## Related Commands
 
-- [`gm.item.remove`](API-Item-remove) - Remove items from inventory
+- [`gm.item.remove`](remove) - Remove items from inventory
 - [`gm.query.item`](API-Query-item) - Search for items
 
 **Last Updated:** 2025-12-16

@@ -89,7 +89,7 @@ Upgrades: None (Max Tier)
 
 ## Notes
 
-TIP: Use [`gm.query.troop`](API-Query-Troop-troop) to find the exact StringId before using this command.
+TIP: Use [`gm.query.troop`](Troop-troop) to find the exact StringId before using this command.
 
 NOTE: The StringId must be an exact match. Use query commands to locate troops if you're unsure of the exact ID.
 
@@ -99,8 +99,8 @@ TIP: The equipment list helps evaluate troop effectiveness and combat role.
 
 ## Related Commands
 
-- [`gm.query.troop`](API-Query-Troop-troop) - Search for troops
-- [`gm.query.troop_any`](API-Query-Troop-troop_any) - Search with OR logic
+- [`gm.query.troop`](Troop-troop) - Search for troops
+- [`gm.query.troop_any`](Troop-troop_any) - Search with OR logic
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

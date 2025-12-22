@@ -316,10 +316,10 @@ Lords created through generation commands have these characteristics:
 ## Related Documentation
 
 ### Command Groups
-- [Clan Management Commands](API-Clan-Overview) - Manage clans that heroes belong to
-- [Kingdom Management Commands](API-Kingdom-Overview) - Manage kingdoms and diplomacy
-- [Item Management Commands](API-Item-Overview) - Manage hero equipment and inventory
-- [Query Commands](API-Query-Overview) - Search and find heroes
+- [Clan Management Commands](../Clan/API-Clan-Overview) - Manage clans that heroes belong to
+- [Kingdom Management Commands](../Kingdom/API-Kingdom-Overview) - Manage kingdoms and diplomacy
+- [Item Management Commands](../Item/API-Item-Overview) - Manage hero equipment and inventory
+- [Query Commands](../Query/API-Query-Overview) - Search and find heroes
 
 ### Reference Materials
 - [Cultures Reference](Reference-Cultures) - Cultural backgrounds for heroes
@@ -338,4 +338,4 @@ Lords created through generation commands have these characteristics:
 **Last Updated:** 2025-12-17
 **API Version:** 1.3.11.2
 
-[Return to API Reference](API-Reference) | [Home](Home)
+[Return to API Reference](../API-Reference) | [Home](../Home)

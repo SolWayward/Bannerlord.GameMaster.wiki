@@ -33,8 +33,8 @@ Clan Name removed from Kingdom Name.
 
 ## Related Commands
 
-- [gm.kingdom.add_clan](API-Kingdom-add_clan) - Add clan to kingdom
-- [gm.kingdom.set_ruler](API-Kingdom-set_ruler) - Change kingdom ruler
-- [gm.clan.destroy](API-Clan-destroy) - Destroy clan
+- [gm.kingdom.add_clan](add_clan) - Add clan to kingdom
+- [gm.kingdom.set_ruler](set_ruler) - Change kingdom ruler
+- [gm.clan.destroy](../Clan/API-Clan-destroy) - Destroy clan
 
 **Last Updated:** 2025-12-16

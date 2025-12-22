@@ -41,11 +41,11 @@ NOTE: Searches and removes the item from all slots in both battle and civilian e
 
 NOTE: The unequipped item is moved to the hero's party inventory.
 
-TIP: Use [`gm.item.list_equipped`](API-Item-list_equipped) to see what items are currently equipped.
+TIP: Use [`gm.item.list_equipped`](list_equipped) to see what items are currently equipped.
 
 ## Related Commands
 
-- [`gm.item.equip`](API-Item-equip) - Equip item
-- [`gm.item.unequip_slot`](API-Item-unequip_slot) - Unequip specific slot
+- [`gm.item.equip`](equip) - Equip item
+- [`gm.item.unequip_slot`](unequip_slot) - Unequip specific slot
 
 **Last Updated:** 2025-12-16

@@ -159,19 +159,19 @@ Headers are properly aligned with the column data using dynamic column width cal
 
 ## Related Commands
 
-- [`gm.query.modifier_info`](API-Query-Item-modifier_info) - Get detailed modifier information with stat bonuses
+- [`gm.query.modifier_info`](Item-modifier_info) - Get detailed modifier information with stat bonuses
 - [`gm.item.set_equipped_modifier`](API-Item-set_equipped_modifier) - Apply modifier to equipped items
 - [`gm.item.set_inventory_modifier`](API-Item-set_inventory_modifier) - Apply modifier to inventory items
 - [`gm.item.remove_equipped_modifier`](API-Item-remove_equipped_modifier) - Remove modifiers from equipped items
-- [`gm.query.item`](API-Query-Item-item) - Search for items
-- [`gm.query.item_info`](API-Query-Item-item_info) - Get item details
+- [`gm.query.item`](Item-item) - Search for items
+- [`gm.query.item_info`](Item-item_info) - Get item details
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 ## Notes
 
 **Application Scope:** Modifiers can only be applied to weapons and armor using item management commands. They cannot be applied to other item types like trade goods or horses.
 
-**Stat Effects:** While this command shows price multipliers, use [`gm.query.modifier_info`](API-Query-Item-modifier_info) to see detailed stat bonuses including damage, armor, speed, etc.
+**Stat Effects:** While this command shows price multipliers, use [`gm.query.modifier_info`](Item-modifier_info) to see detailed stat bonuses including damage, armor, speed, etc.
 
 **Visual Effects:** Modifiers may affect the visual appearance and name display of items in the game (e.g., "Masterwork Imperial Sword").
 

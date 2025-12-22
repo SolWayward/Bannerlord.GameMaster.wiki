@@ -73,9 +73,9 @@ gm.settlement.set_security fortress 100
 
 ## Related Commands
 
-- [API-Settlement-fill_garrison](API-Settlement-fill_garrison) - Fill garrison with regular troops
-- [API-Settlement-set_loyalty](API-Settlement-set_loyalty) - Affects militia morale
-- [API-Settlement-set_security](API-Settlement-set_security) - Affects militia effectiveness
+- [API-Settlement-fill_garrison](fill_garrison) - Fill garrison with regular troops
+- [API-Settlement-set_loyalty](set_loyalty) - Affects militia morale
+- [API-Settlement-set_security](set_security) - Affects militia effectiveness
 - [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
 
 **Last Updated:** 2025-12-17

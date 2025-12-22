@@ -23,7 +23,7 @@ All troop commands require campaign mode to be active. Heroes must have valid pa
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [gm.troops.give_hero_troops](API-Troop-give_hero_troops) | Add troops to hero party | Distribution | STABLE |
+| [gm.troops.give_hero_troops](give_hero_troops) | Add troops to hero party | Distribution | STABLE |
 
 ---
 
@@ -127,7 +127,7 @@ gm.troops.give_hero_troops player imperial_cataphract 10
 
 ### TIP: Use Troop Query Commands First
 
-Before adding troops, use [query commands](API-Query-Overview) to find exact troop identifiers:
+Before adding troops, use [query commands](../Query/API-Query-Overview) to find exact troop identifiers:
 
 ```
 gm.query.troop imperial tier3
@@ -181,7 +181,7 @@ Heroes must belong to a party to receive troops:
 - Imprisoned heroes typically lack parties
 - Dead heroes cannot receive troops
 
-Use [hero query commands](API-Hero-Overview) to verify party status first.
+Use [hero query commands](../Hero/API-Hero-Overview) to verify party status first.
 
 ### WARNING: Cannot Add Hero Characters
 
@@ -221,9 +221,9 @@ Balance cost vs. effectiveness based on your needs.
 ## Related Documentation
 
 ### Command Groups
-- [Hero Management Commands](API-Hero-Overview) - Manage heroes who command troops
-- [Clan Management Commands](API-Clan-Overview) - Clan resources for troop wages
-- [Query Commands](API-Query-Overview) - Search for troop types
+- [Hero Management Commands](../Hero/API-Hero-Overview) - Manage heroes who command troops
+- [Clan Management Commands](../Clan/API-Clan-Overview) - Clan resources for troop wages
+- [Query Commands](../Query/API-Query-Overview) - Search for troop types
 
 ### Query Commands
 For finding specific troops before adding:
@@ -245,4 +245,4 @@ For finding specific troops before adding:
 **Last Updated:** 2025-12-16
 **API Version:** 1.3.11.2
 
-[Return to API Reference](API-Reference) | [Home](Home)
+[Return to API Reference](../API-Reference) | [Home](../Home)

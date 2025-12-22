@@ -102,8 +102,8 @@ TIP: Sort by strength to identify the most powerful kingdoms in the game.
 
 ## Related Commands
 
-- [`gm.query.kingdom_any`](API-Query-Kingdom-kingdom_any) - Search with OR logic
-- [`gm.query.kingdom_info`](API-Query-Kingdom-kingdom_info) - Get detailed kingdom information
+- [`gm.query.kingdom_any`](Kingdom-kingdom_any) - Search with OR logic
+- [`gm.query.kingdom_info`](Kingdom-kingdom_info) - Get detailed kingdom information
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

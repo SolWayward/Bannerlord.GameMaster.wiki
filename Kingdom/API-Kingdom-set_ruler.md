@@ -40,8 +40,8 @@ gm.kingdom.set_ruler vlandia player
 
 ## Related Commands
 
-- [gm.kingdom.add_clan](API-Kingdom-add_clan) - Add clan to kingdom
-- [gm.kingdom.remove_clan](API-Kingdom-remove_clan) - Remove clan from kingdom
+- [gm.kingdom.add_clan](add_clan) - Add clan to kingdom
+- [gm.kingdom.remove_clan](remove_clan) - Remove clan from kingdom
 - [gm.hero.set_clan](API-Hero-set_clan) - Change hero's clan
 
 **Last Updated:** 2025-12-16

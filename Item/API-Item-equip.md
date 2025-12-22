@@ -46,11 +46,11 @@ NOTE: The system automatically detects the appropriate equipment slot based on i
 
 NOTE: The item is equipped to the first appropriate slot. Weapons go to Weapon0, armor to appropriate armor slots.
 
-TIP: Use [`gm.item.equip_slot`](API-Item-equip_slot) for precise control over which slot to use.
+TIP: Use [`gm.item.equip_slot`](equip_slot) for precise control over which slot to use.
 
 ## Related Commands
 
-- [`gm.item.unequip`](API-Item-unequip) - Unequip specific item
-- [`gm.item.equip_slot`](API-Item-equip_slot) - Equip to specific slot
+- [`gm.item.unequip`](unequip) - Unequip specific item
+- [`gm.item.equip_slot`](equip_slot) - Equip to specific slot
 
 **Last Updated:** 2025-12-16

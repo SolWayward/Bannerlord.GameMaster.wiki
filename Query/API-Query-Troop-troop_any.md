@@ -10,7 +10,7 @@ gm.query.troop_any [search_terms...] [type_flags...] [sort:field[:order]]
 
 ## Description
 
-Search for troops matching ANY of the specified types (OR logic). All other parameters work the same as [`gm.query.troop`](API-Query-Troop-troop). Useful for comparing different troop types or finding alternatives across multiple categories.
+Search for troops matching ANY of the specified types (OR logic). All other parameters work the same as [`gm.query.troop`](Troop-troop). Useful for comparing different troop types or finding alternatives across multiple categories.
 
 ## Parameters
 
@@ -22,7 +22,7 @@ Search for troops matching ANY of the specified types (OR logic). All other para
 
 ## Type Flags
 
-Same as [`gm.query.troop`](API-Query-Troop-troop):
+Same as [`gm.query.troop`](Troop-troop):
 
 **Formation Types:** `infantry`, `ranged`, `cavalry`, `horsearcher`, `mounted`
 
@@ -114,8 +114,8 @@ TIP: Excellent for finding alternatives when recruiting troops with multiple spe
 
 ## Related Commands
 
-- [`gm.query.troop`](API-Query-Troop-troop) - Search with AND logic
-- [`gm.query.troop_info`](API-Query-Troop-troop_info) - Get detailed troop information
+- [`gm.query.troop`](Troop-troop) - Search with AND logic
+- [`gm.query.troop_info`](Troop-troop_info) - Get detailed troop information
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

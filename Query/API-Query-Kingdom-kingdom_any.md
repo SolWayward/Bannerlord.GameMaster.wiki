@@ -96,8 +96,8 @@ TIP: Combine with text search to narrow OR results to specific cultures while ke
 
 ## Related Commands
 
-- [`gm.query.kingdom`](API-Query-Kingdom-kingdom) - Search with AND logic
-- [`gm.query.kingdom_info`](API-Query-Kingdom-kingdom_info) - Get detailed kingdom information
+- [`gm.query.kingdom`](Kingdom-kingdom) - Search with AND logic
+- [`gm.query.kingdom_info`](Kingdom-kingdom_info) - Get detailed kingdom information
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

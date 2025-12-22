@@ -10,7 +10,7 @@ gm.query.item_any [search_terms...] [type_flags...] [tier_flags...] [sort:field[
 
 ## Description
 
-Search for items matching ANY of the specified types (OR logic). All other parameters work the same as [`gm.query.item`](API-Query-Item-item). Useful for comparing different item types or finding alternatives.
+Search for items matching ANY of the specified types (OR logic). All other parameters work the same as [`gm.query.item`](Item-item). Useful for comparing different item types or finding alternatives.
 
 ## Parameters
 
@@ -23,7 +23,7 @@ Search for items matching ANY of the specified types (OR logic). All other param
 
 ## Type Flags
 
-Same as [`gm.query.item`](API-Query-Item-item):
+Same as [`gm.query.item`](Item-item):
 
 **Weapons:** `weapon`, `1h`/`onehanded`, `2h`/`twohanded`, `ranged`, `bow`, `crossbow`, `polearm`, `thrown`, `shield`
 
@@ -105,9 +105,9 @@ TIP: Excellent for finding alternatives when a specific item type is not availab
 
 ## Related Commands
 
-- [`gm.query.item`](API-Query-Item-item) - Search with AND logic
-- [`gm.query.item_info`](API-Query-Item-item_info) - Get detailed item information
-- [`gm.query.modifiers`](API-Query-Item-modifiers) - List quality modifiers
+- [`gm.query.item`](Item-item) - Search with AND logic
+- [`gm.query.item_info`](Item-item_info) - Get detailed item information
+- [`gm.query.modifiers`](Item-modifiers) - List quality modifiers
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

@@ -117,8 +117,8 @@ TIP: Use this command before clan management commands to find exact StringIds.
 
 ## Related Commands
 
-- [`gm.query.clan_any`](API-Query-Clan-clan_any) - Search with OR logic
-- [`gm.query.clan_info`](API-Query-Clan-clan_info) - Get detailed clan information
+- [`gm.query.clan_any`](Clan-clan_any) - Search with OR logic
+- [`gm.query.clan_info`](Clan-clan_info) - Get detailed clan information
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

@@ -39,7 +39,7 @@ gm.kingdom.make_peace vland aser
 
 ## Related Commands
 
-- [gm.kingdom.declare_war](API-Kingdom-declare_war) - Declare war between kingdoms
-- [gm.kingdom.add_clan](API-Kingdom-add_clan) - Add clan to kingdom
+- [gm.kingdom.declare_war](declare_war) - Declare war between kingdoms
+- [gm.kingdom.add_clan](add_clan) - Add clan to kingdom
 
 **Last Updated:** 2025-12-16

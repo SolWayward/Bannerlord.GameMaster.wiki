@@ -46,8 +46,8 @@ Loyalty below 25 significantly increases rebellion events. Rebellions can cause 
 
 ## Related Commands
 
-- [API-Settlement-set_security](API-Settlement-set_security) - Set settlement security
-- [API-Settlement-set_prosperity](API-Settlement-set_prosperity) - Set settlement prosperity
+- [API-Settlement-set_security](set_security) - Set settlement security
+- [API-Settlement-set_prosperity](set_prosperity) - Set settlement prosperity
 - [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
 
 **Last Updated:** 2025-12-17

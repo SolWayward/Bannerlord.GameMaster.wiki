@@ -68,7 +68,7 @@ At War With: Vlandia, Sturgia
 
 ## Notes
 
-TIP: Use [`gm.query.kingdom`](API-Query-Kingdom-kingdom) to find the exact StringId before using this command.
+TIP: Use [`gm.query.kingdom`](Kingdom-kingdom) to find the exact StringId before using this command.
 
 NOTE: The StringId must be an exact match. Use query commands to locate kingdoms if you're unsure of the exact ID.
 
@@ -76,8 +76,8 @@ TIP: The military strength value helps assess kingdom power levels for strategic
 
 ## Related Commands
 
-- [`gm.query.kingdom`](API-Query-Kingdom-kingdom) - Search for kingdoms
-- [`gm.query.kingdom_any`](API-Query-Kingdom-kingdom_any) - Search with OR logic
+- [`gm.query.kingdom`](Kingdom-kingdom) - Search for kingdoms
+- [`gm.query.kingdom_any`](Kingdom-kingdom_any) - Search with OR logic
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

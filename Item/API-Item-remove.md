@@ -35,11 +35,11 @@ gm.item.remove food 100 lord_1_1
 
 NOTE: Returns an error if the party doesn't have enough of the specified item.
 
-TIP: Use [`gm.item.list_inventory`](API-Item-list_inventory) to check inventory contents first.
+TIP: Use [`gm.item.list_inventory`](list_inventory) to check inventory contents first.
 
 ## Related Commands
 
-- [`gm.item.add`](API-Item-add) - Add items to inventory
-- [`gm.item.remove_all`](API-Item-remove_all) - Remove all items
+- [`gm.item.add`](add) - Add items to inventory
+- [`gm.item.remove_all`](remove_all) - Remove all items
 
 **Last Updated:** 2025-12-16

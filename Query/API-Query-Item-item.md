@@ -155,9 +155,9 @@ NOTE: Civilian and combat filters help distinguish between cosmetic and function
 
 ## Related Commands
 
-- [`gm.query.item_any`](API-Query-Item-item_any) - Search with OR logic
-- [`gm.query.item_info`](API-Query-Item-item_info) - Get detailed item information
-- [`gm.query.modifiers`](API-Query-Item-modifiers) - List quality modifiers
+- [`gm.query.item_any`](Item-item_any) - Search with OR logic
+- [`gm.query.item_info`](Item-item_info) - Get detailed item information
+- [`gm.query.modifiers`](Item-modifiers) - List quality modifiers
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

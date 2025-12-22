@@ -113,8 +113,8 @@ TIP: Combine with text search to narrow OR results to specific kingdoms while ke
 
 ## Related Commands
 
-- [`gm.query.clan`](API-Query-Clan-clan) - Search with AND logic
-- [`gm.query.clan_info`](API-Query-Clan-clan_info) - Get detailed clan information
+- [`gm.query.clan`](Clan-clan) - Search with AND logic
+- [`gm.query.clan_info`](Clan-clan_info) - Get detailed clan information
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

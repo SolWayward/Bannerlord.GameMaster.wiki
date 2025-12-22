@@ -33,13 +33,13 @@ gm.item.remove_equipped lord_1_1
 
 WARNING: This permanently DELETES all equipped items from both battle and civilian equipment sets. They are NOT moved to inventory.
 
-WARNING: Use [`gm.item.unequip_all`](API-Item-unequip_all) if you want to keep the items in inventory instead.
+WARNING: Use [`gm.item.unequip_all`](unequip_all) if you want to keep the items in inventory instead.
 
 TIP: This is useful for completely resetting a hero's equipment before applying a new loadout.
 
 ## Related Commands
 
-- [`gm.item.unequip_all`](API-Item-unequip_all) - Unequip all (moves to inventory)
-- [`gm.item.list_equipped`](API-Item-list_equipped) - View equipped items
+- [`gm.item.unequip_all`](unequip_all) - Unequip all (moves to inventory)
+- [`gm.item.list_equipped`](list_equipped) - View equipped items
 
 **Last Updated:** 2025-12-16

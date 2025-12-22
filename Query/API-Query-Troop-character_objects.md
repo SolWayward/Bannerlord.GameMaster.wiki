@@ -10,7 +10,7 @@ gm.query.character_objects [search_terms...] [sort:field[:order]]
 
 ## Description
 
-Unfiltered query that lists all CharacterObjects in the game, including troops, heroes, lords, NPCs, and other characters. Unlike [`gm.query.troop`](API-Query-Troop-troop), this command does NOT automatically filter out non-combat characters, making it useful for advanced debugging and comprehensive game data inspection.
+Unfiltered query that lists all CharacterObjects in the game, including troops, heroes, lords, NPCs, and other characters. Unlike [`gm.query.troop`](Troop-troop), this command does NOT automatically filter out non-combat characters, making it useful for advanced debugging and comprehensive game data inspection.
 
 ## Parameters
 
@@ -81,9 +81,9 @@ Unlike the filtered troop queries, this command shows:
 
 NOTE: This is an unfiltered query primarily intended for debugging and advanced game data inspection.
 
-TIP: For standard troop queries, use [`gm.query.troop`](API-Query-Troop-troop) which automatically filters to military units only.
+TIP: For standard troop queries, use [`gm.query.troop`](Troop-troop) which automatically filters to military units only.
 
-TIP: For hero and lord queries, use [`gm.query.hero`](API-Query-Hero-hero) which provides hero-specific information.
+TIP: For hero and lord queries, use [`gm.query.hero`](Hero-hero) which provides hero-specific information.
 
 WARNING: This command can return a very large number of results. Consider using search terms to narrow results.
 
@@ -100,15 +100,15 @@ WARNING: This command can return a very large number of results. Consider using 
 - Comprehensive game data analysis
 
 **Not Recommended For:**
-- Standard troop recruitment queries (use [`gm.query.troop`](API-Query-Troop-troop))
-- Hero management tasks (use [`gm.query.hero`](API-Query-Hero-hero))
-- Clan member searches (use [`gm.query.hero`](API-Query-Hero-hero) with clan filters)
+- Standard troop recruitment queries (use [`gm.query.troop`](Troop-troop))
+- Hero management tasks (use [`gm.query.hero`](Hero-hero))
+- Clan member searches (use [`gm.query.hero`](Hero-hero) with clan filters)
 
 ## Related Commands
 
-- [`gm.query.troop`](API-Query-Troop-troop) - Filtered troop query (recommended for troops)
-- [`gm.query.hero`](API-Query-Hero-hero) - Hero and lord queries
-- [`gm.query.troop_info`](API-Query-Troop-troop_info) - Detailed character information
+- [`gm.query.troop`](Troop-troop) - Filtered troop query (recommended for troops)
+- [`gm.query.hero`](Hero-hero) - Hero and lord queries
+- [`gm.query.troop_info`](Troop-troop_info) - Detailed character information
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

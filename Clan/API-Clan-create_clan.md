@@ -186,8 +186,8 @@ gm.clan.create_clan 'Trading Co' leader:merchant_hero party:false
 - [gm.clan.generate_clans](API-Clan-generate_clans) - Generate multiple clans at once
 - [gm.clan.add_hero](API-Clan-add_hero) - Add heroes to clan
 - [gm.clan.set_leader](API-Clan-set_leader) - Change clan leader
-- [gm.clan.rename](API-Clan-rename) - Rename a clan
-- [gm.clan.set_culture](API-Clan-set_culture) - Change clan culture
+- [gm.clan.rename](rename) - Rename a clan
+- [gm.clan.set_culture](set_culture) - Change clan culture
 - [gm.clan.set_tier](API-Clan-set_tier) - Set clan tier
 - [gm.clan.add_gold](API-Clan-add_gold) - Add gold to clan
 - [gm.clan.set_renown](API-Clan-set_renown) - Set clan renown

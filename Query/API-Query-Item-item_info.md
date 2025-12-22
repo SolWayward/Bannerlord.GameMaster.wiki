@@ -97,7 +97,7 @@ Arm Armor: 12
 
 ## Notes
 
-TIP: Use [`gm.query.item`](API-Query-Item-item) to find the exact StringId before using this command.
+TIP: Use [`gm.query.item`](Item-item) to find the exact StringId before using this command.
 
 NOTE: The StringId must be an exact match. Use query commands to locate items if you're unsure of the exact ID.
 
@@ -105,9 +105,9 @@ TIP: This command is useful for comparing specific stats between similar items.
 
 ## Related Commands
 
-- [`gm.query.item`](API-Query-Item-item) - Search for items
-- [`gm.query.item_any`](API-Query-Item-item_any) - Search with OR logic
-- [`gm.query.modifier_info`](API-Query-Item-modifier_info) - Get modifier details
+- [`gm.query.item`](Item-item) - Search for items
+- [`gm.query.item_any`](Item-item_any) - Search with OR logic
+- [`gm.query.modifier_info`](Item-modifier_info) - Get modifier details
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

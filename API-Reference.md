@@ -62,7 +62,7 @@ Control settlements including cities, castles, and villages. Manage properties l
 
 Add troops to hero parties. Build balanced military forces and strengthen armies with specific troop types.
 
-[View Troop Management Commands](API-Troop-Overview)
+[View Troop Management Commands](Troop/API-Troop-Overview)
 
 ---
 
@@ -72,7 +72,7 @@ Add troops to hero parties. Build balanced military forces and strengthen armies
 
 Complete inventory and equipment control including adding items with quality modifiers, managing equipment slots, and saving/loading equipment sets.
 
-[View Item Management Commands](API-Item-Overview)
+[View Item Management Commands](Item/API-Item-Overview)
 
 ---
 
@@ -82,7 +82,7 @@ Complete inventory and equipment control including adding items with quality mod
 
 Advanced search and filtering system for heroes, clans, kingdoms, troops, and items. Supports complex queries with multiple filters, sorting, and detailed information display.
 
-[View Query Commands](API-Query-Overview)
+[View Query Commands](Query/API-Query-Overview)
 
 
 
@@ -90,13 +90,13 @@ Advanced search and filtering system for heroes, clans, kingdoms, troops, and it
 
 | Category | Commands | Primary Use | Overview Page |
 |----------|----------|-------------|---------------|
-| [HERO] Hero | 12 | Character management and modification | [API-Hero-Overview](API-Hero-Overview) |
-| [CLAN] Clan | 10 | Clan operations and membership | [API-Clan-Overview](API-Clan-Overview) |
-| [KINGDOM] Kingdom | 8 | Kingdom control and diplomacy | [API-Kingdom-Overview](API-Kingdom-Overview) |
-| [SETTLEMENT] Settlement | 20 | Settlement properties and resources | [API-Settlement-Overview](API-Settlement-Overview) |
-| [TROOP] Troop | 1 | Military force management | [API-Troop-Overview](API-Troop-Overview) |
-| [ITEM] Item | 20 | Inventory and equipment control | [API-Item-Overview](API-Item-Overview) |
-| [QUERY] Query | 18 | Search and filter entities | [API-Query-Overview](API-Query-Overview) |
+| [HERO] Hero | 12 | Character management and modification | [API-Hero-Overview](Hero/API-Hero-Overview) |
+| [CLAN] Clan | 10 | Clan operations and membership | [API-Clan-Overview](Clan/API-Clan-Overview) |
+| [KINGDOM] Kingdom | 8 | Kingdom control and diplomacy | [API-Kingdom-Overview](Kingdom/API-Kingdom-Overview) |
+| [SETTLEMENT] Settlement | 20 | Settlement properties and resources | [API-Settlement-Overview](Settlement/API-Settlement-Overview) |
+| [TROOP] Troop | 1 | Military force management | [API-Troop-Overview](Troop/API-Troop-Overview) |
+| [ITEM] Item | 20 | Inventory and equipment control | [API-Item-Overview](Item/API-Item-Overview) |
+| [QUERY] Query | 18 | Search and filter entities | [API-Query-Overview](Query/API-Query-Overview) |
 
 **Total Commands:** 89
 
@@ -226,17 +226,17 @@ gm.query.hero --id lord_1_1 --details
 ### Management Commands
 
 Commands that modify game state:
-- [Hero Management](API-Hero-Overview) - Character control
-- [Clan Management](API-Clan-Overview) - Clan operations
-- [Kingdom Management](API-Kingdom-Overview) - Kingdom control
-- [Settlement Management](API-Settlement-Overview) - Settlement properties and resources
-- [Troop Management](API-Troop-Overview) - Military forces
-- [Item Management](API-Item-Overview) - Inventory control
+- [Hero Management](Hero/API-Hero-Overview) - Character control
+- [Clan Management](Clan/API-Clan-Overview) - Clan operations
+- [Kingdom Management](Kingdom/API-Kingdom-Overview) - Kingdom control
+- [Settlement Management](Settlement/API-Settlement-Overview) - Settlement properties and resources
+- [Troop Management](Troop/API-Troop-Overview) - Military forces
+- [Item Management](Item/API-Item-Overview) - Inventory control
 
 ### Query Commands
 
 Commands that search and display information:
-- [Query Commands](API-Query-Overview) - Entity search and filtering
+- [Query Commands](Query/API-Query-Overview) - Entity search and filtering
 
 ### System Commands
 

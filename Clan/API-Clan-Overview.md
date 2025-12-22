@@ -251,9 +251,9 @@ Tier 0-6 progression significantly impacts gameplay capabilities.
 ## Related Documentation
 
 ### Command Groups
-- [Hero Management Commands](API-Hero-Overview) - Manage individual clan members
-- [Kingdom Management Commands](API-Kingdom-Overview) - Manage clan kingdom affiliations
-- [Query Commands](API-Query-Overview) - Search and find clans
+- [Hero Management Commands](../Hero/API-Hero-Overview) - Manage individual clan members
+- [Kingdom Management Commands](../Kingdom/API-Kingdom-Overview) - Manage clan kingdom affiliations
+- [Query Commands](../Query/API-Query-Overview) - Search and find clans
 
 ### Reference Materials
 - [Factions Reference](Reference-Factions) - Political factions and kingdoms
@@ -269,4 +269,4 @@ Tier 0-6 progression significantly impacts gameplay capabilities.
 **Last Updated:** 2025-12-16
 **API Version:** 1.3.11.2
 
-[Return to API Reference](API-Reference) | [Home](Home)
+[Return to API Reference](../API-Reference) | [Home](../Home)

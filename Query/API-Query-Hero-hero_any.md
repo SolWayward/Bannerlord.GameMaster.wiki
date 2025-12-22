@@ -115,8 +115,8 @@ TIP: Combine with text search to narrow OR results to specific kingdoms or clans
 
 ## Related Commands
 
-- [`gm.query.hero`](API-Query-Hero-hero) - Search with AND logic
-- [`gm.query.hero_info`](API-Query-Hero-hero_info) - Get detailed hero information
+- [`gm.query.hero`](Hero-hero) - Search with AND logic
+- [`gm.query.hero_info`](Hero-hero_info) - Get detailed hero information
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

@@ -40,7 +40,7 @@ TIP: This is useful for upgrading loot or preparing items for distribution.
 
 ## Related Commands
 
-- [`gm.item.set_equipped_modifier`](API-Item-set_equipped_modifier) - Set modifiers for equipped items
-- [`gm.item.list_inventory`](API-Item-list_inventory) - View inventory items
+- [`gm.item.set_equipped_modifier`](set_equipped_modifier) - Set modifiers for equipped items
+- [`gm.item.list_inventory`](list_inventory) - View inventory items
 
 **Last Updated:** 2025-12-16

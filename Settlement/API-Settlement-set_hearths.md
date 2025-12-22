@@ -42,8 +42,8 @@ Previous hearths: {old_value}
 
 ## Related Commands
 
-- [API-Settlement-set_prosperity](API-Settlement-set_prosperity) - Set city/castle prosperity
-- [API-Settlement-give_food](API-Settlement-give_food) - Add food to village
+- [API-Settlement-set_prosperity](set_prosperity) - Set city/castle prosperity
+- [API-Settlement-give_food](give_food) - Add food to village
 - [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
 
 **Last Updated:** 2025-12-17

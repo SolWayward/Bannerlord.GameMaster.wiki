@@ -57,11 +57,11 @@ NOTE: Returns an error if no item is equipped in the specified slot.
 
 NOTE: The unequipped item is moved to the hero's party inventory.
 
-TIP: Use [`gm.item.list_equipped`](API-Item-list_equipped) to see which slots have items equipped.
+TIP: Use [`gm.item.list_equipped`](list_equipped) to see which slots have items equipped.
 
 ## Related Commands
 
-- [`gm.item.equip_slot`](API-Item-equip_slot) - Equip to specific slot
-- [`gm.item.unequip`](API-Item-unequip) - Unequip by item name
+- [`gm.item.equip_slot`](equip_slot) - Equip to specific slot
+- [`gm.item.unequip`](unequip) - Unequip by item name
 
 **Last Updated:** 2025-12-16

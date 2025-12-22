@@ -53,7 +53,7 @@ TIP: This is the most convenient way to restore a complete equipment backup or a
 
 ## Related Commands
 
-- [`gm.item.save_equipment_both`](API-Item-save_equipment_both) - Save both equipment sets
-- [`gm.item.load_equipment`](API-Item-load_equipment) - Load battle equipment only
+- [`gm.item.save_equipment_both`](save_equipment_both) - Save both equipment sets
+- [`gm.item.load_equipment`](load_equipment) - Load battle equipment only
 
 **Last Updated:** 2025-12-16

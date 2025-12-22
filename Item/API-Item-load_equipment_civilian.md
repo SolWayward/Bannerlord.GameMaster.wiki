@@ -47,7 +47,7 @@ TIP: Civilian equipment is used for town/non-combat situations and typically con
 
 ## Related Commands
 
-- [`gm.item.save_equipment_civilian`](API-Item-save_equipment_civilian) - Save civilian equipment to file
-- [`gm.item.load_equipment_both`](API-Item-load_equipment_both) - Load both equipment sets
+- [`gm.item.save_equipment_civilian`](save_equipment_civilian) - Save civilian equipment to file
+- [`gm.item.load_equipment_both`](load_equipment_both) - Load both equipment sets
 
 **Last Updated:** 2025-12-16

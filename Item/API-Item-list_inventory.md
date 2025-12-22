@@ -55,7 +55,7 @@ TIP: Use this command before removing items to check what's available.
 
 ## Related Commands
 
-- [`gm.item.add`](API-Item-add) - Add items to inventory
-- [`gm.item.list_equipped`](API-Item-list_equipped) - View equipped items
+- [`gm.item.add`](add) - Add items to inventory
+- [`gm.item.list_equipped`](list_equipped) - View equipped items
 
 **Last Updated:** 2025-12-16

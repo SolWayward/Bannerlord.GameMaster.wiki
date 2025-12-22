@@ -18,7 +18,7 @@ gm.settlement.create_notable_caravan <settlement>
 
 Creates a new caravan in the specified settlement owned by a notable who doesn't have one yet. The caravan will be managed by the notable and will travel between settlements conducting trade, generating income for the notable's owner.
 
-The command automatically finds an available notable in the settlement who doesn't already own a caravan and assigns the new caravan to them. If all notables in the settlement already own caravans, the command will fail with an error message suggesting to use [`gm.settlement.create_player_caravan`](API-Settlement-create_player_caravan) instead.
+The command automatically finds an available notable in the settlement who doesn't already own a caravan and assigns the new caravan to them. If all notables in the settlement already own caravans, the command will fail with an error message suggesting to use [`gm.settlement.create_player_caravan`](create_player_caravan) instead.
 
 NOTE: Settlement must be a city. Caravans can only be created in cities, not in castles, villages, or hideouts.
 
@@ -58,8 +58,8 @@ Each execution will assign a caravan to a different available notable.
 ## Related Commands
 
 - [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
-- [API-Settlement-create_player_caravan](API-Settlement-create_player_caravan) - Create player-owned caravans
-- [API-Settlement-spawn_wanderer](API-Settlement-spawn_wanderer) - Spawn wanderer heroes
+- [API-Settlement-create_player_caravan](create_player_caravan) - Create player-owned caravans
+- [API-Settlement-spawn_wanderer](spawn_wanderer) - Spawn wanderer heroes
 - [gm.query.settlement](API-Query-Settlement) - Find settlements by name
 - [gm.query.settlement_info](API-Query-Settlement-settlement_info) - View settlement details
 

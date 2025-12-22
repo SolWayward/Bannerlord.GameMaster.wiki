@@ -99,9 +99,9 @@ Buildings affect various settlement aspects:
 ## Related Commands
 
 - [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
-- [gm.settlement.set_prosperity](API-Settlement-set_prosperity) - Set prosperity level
-- [gm.settlement.give_gold](API-Settlement-give_gold) - Add gold for construction
-- [gm.settlement.add_construction](API-Settlement-add_construction) - Add construction points
+- [gm.settlement.set_prosperity](set_prosperity) - Set prosperity level
+- [gm.settlement.give_gold](give_gold) - Add gold for construction
+- [gm.settlement.add_construction](add_construction) - Add construction points
 - [gm.query.settlement](API-Query-Settlement) - Find settlements by name
 
 ## Warning

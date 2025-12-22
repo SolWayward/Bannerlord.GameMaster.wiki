@@ -94,7 +94,7 @@ gm.query.modifier_info sturdy
 
 ## Usage Tips
 
-**Finding Modifier Names:** Use [`gm.query.modifiers`](API-Query-Item-modifiers) first to see available options:
+**Finding Modifier Names:** Use [`gm.query.modifiers`](Item-modifiers) first to see available options:
 ```bash
 # List all modifiers
 gm.query.modifiers
@@ -180,7 +180,7 @@ gm.query.modifier_info fine quality
 ```
 Error: Modifier '{modifier_name}' not found.
 ```
-Solution: Use [`gm.query.modifiers`](API-Query-Item-modifiers) to find valid modifier names.
+Solution: Use [`gm.query.modifiers`](Item-modifiers) to find valid modifier names.
 
 **No Parameter Provided:**
 ```
@@ -192,12 +192,12 @@ Solution: Provide a modifier name as parameter.
 
 ## Related Commands
 
-- [`gm.query.modifiers`](API-Query-Item-modifiers) - List all available modifiers
+- [`gm.query.modifiers`](Item-modifiers) - List all available modifiers
 - [`gm.item.set_equipped_modifier`](API-Item-set_equipped_modifier) - Apply modifier to equipped items
 - [`gm.item.set_inventory_modifier`](API-Item-set_inventory_modifier) - Apply modifier to inventory items
 - [`gm.item.remove_equipped_modifier`](API-Item-remove_equipped_modifier) - Remove modifiers from equipped items
-- [`gm.query.item`](API-Query-Item-item) - Search for items
-- [`gm.query.item_info`](API-Query-Item-item_info) - Get item details
+- [`gm.query.item`](Item-item) - Search for items
+- [`gm.query.item_info`](Item-item_info) - Get item details
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 ## Notes

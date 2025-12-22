@@ -72,9 +72,9 @@ gm.settlement.give_food rich_city 2000
 
 ## Related Commands
 
-- [API-Settlement-give_gold](API-Settlement-give_gold) - Add/remove settlement gold
-- [API-Settlement-fill_garrison](API-Settlement-fill_garrison) - Fill garrison (requires food)
-- [API-Settlement-set_prosperity](API-Settlement-set_prosperity) - Affects food production
+- [API-Settlement-give_gold](give_gold) - Add/remove settlement gold
+- [API-Settlement-fill_garrison](fill_garrison) - Fill garrison (requires food)
+- [API-Settlement-set_prosperity](set_prosperity) - Affects food production
 - [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
 
 **Last Updated:** 2025-12-17

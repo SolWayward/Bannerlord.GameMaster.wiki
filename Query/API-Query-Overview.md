@@ -23,24 +23,24 @@ All query commands work in campaign mode and provide detailed information withou
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
-| [gm.query.hero](API-Query-Hero-hero) | Search heroes (AND logic) | Hero Queries | STABLE |
-| [gm.query.hero_any](API-Query-Hero-hero_any) | Search heroes (OR logic) | Hero Queries | STABLE |
-| [gm.query.hero_info](API-Query-Hero-hero_info) | Get detailed hero information | Hero Queries | STABLE |
-| [gm.query.clan](API-Query-Clan-clan) | Search clans (AND logic) | Clan Queries | STABLE |
-| [gm.query.clan_any](API-Query-Clan-clan_any) | Search clans (OR logic) | Clan Queries | STABLE |
-| [gm.query.clan_info](API-Query-Clan-clan_info) | Get detailed clan information | Clan Queries | STABLE |
-| [gm.query.kingdom](API-Query-Kingdom-kingdom) | Search kingdoms (AND logic) | Kingdom Queries | STABLE |
-| [gm.query.kingdom_any](API-Query-Kingdom-kingdom_any) | Search kingdoms (OR logic) | Kingdom Queries | STABLE |
-| [gm.query.kingdom_info](API-Query-Kingdom-kingdom_info) | Get detailed kingdom information | Kingdom Queries | STABLE |
-| [gm.query.troop](API-Query-Troop-troop) | Search troops by filters | Troop Queries | STABLE |
-| [gm.query.troop_any](API-Query-Troop-troop_any) | Find specific troop | Troop Queries | STABLE |
-| [gm.query.troop_info](API-Query-Troop-troop_info) | Get troop details | Troop Queries | STABLE |
-| [gm.query.item](API-Query-Item-item) | Search items by filters | Item Queries | STABLE |
-| [gm.query.item_any](API-Query-Item-item_any) | Find specific item | Item Queries | STABLE |
-| [gm.query.item_info](API-Query-Item-item_info) | Get item details | Item Queries | STABLE |
-| [gm.query.modifiers](API-Query-Item-modifiers) | List item modifiers | Modifier Queries | STABLE |
-| [gm.query.modifier_info](API-Query-Item-modifier_info) | Get modifier details | Modifier Queries | STABLE |
-| [gm.query.character_objects](API-Query-Troop-character_objects) | List item categories | Item Queries | STABLE |
+| [gm.query.hero](Hero-hero) | Search heroes (AND logic) | Hero Queries | STABLE |
+| [gm.query.hero_any](Hero-hero_any) | Search heroes (OR logic) | Hero Queries | STABLE |
+| [gm.query.hero_info](Hero-hero_info) | Get detailed hero information | Hero Queries | STABLE |
+| [gm.query.clan](Clan-clan) | Search clans (AND logic) | Clan Queries | STABLE |
+| [gm.query.clan_any](Clan-clan_any) | Search clans (OR logic) | Clan Queries | STABLE |
+| [gm.query.clan_info](Clan-clan_info) | Get detailed clan information | Clan Queries | STABLE |
+| [gm.query.kingdom](Kingdom-kingdom) | Search kingdoms (AND logic) | Kingdom Queries | STABLE |
+| [gm.query.kingdom_any](Kingdom-kingdom_any) | Search kingdoms (OR logic) | Kingdom Queries | STABLE |
+| [gm.query.kingdom_info](Kingdom-kingdom_info) | Get detailed kingdom information | Kingdom Queries | STABLE |
+| [gm.query.troop](Troop-troop) | Search troops by filters | Troop Queries | STABLE |
+| [gm.query.troop_any](Troop-troop_any) | Find specific troop | Troop Queries | STABLE |
+| [gm.query.troop_info](Troop-troop_info) | Get troop details | Troop Queries | STABLE |
+| [gm.query.item](Item-item) | Search items by filters | Item Queries | STABLE |
+| [gm.query.item_any](Item-item_any) | Find specific item | Item Queries | STABLE |
+| [gm.query.item_info](Item-item_info) | Get item details | Item Queries | STABLE |
+| [gm.query.modifiers](Item-modifiers) | List item modifiers | Modifier Queries | STABLE |
+| [gm.query.modifier_info](Item-modifier_info) | Get modifier details | Modifier Queries | STABLE |
+| [gm.query.character_objects](Troop-character_objects) | List item categories | Item Queries | STABLE |
 
 ---
 
@@ -318,11 +318,11 @@ Query commands are read-only and never modify game state. They are completely sa
 ## Related Documentation
 
 ### Command Groups
-- [Hero Management Commands](API-Hero-Overview) - Manage heroes found via queries
-- [Clan Management Commands](API-Clan-Overview) - Manage clans found via queries
-- [Kingdom Management Commands](API-Kingdom-Overview) - Manage kingdoms found via queries
-- [Troop Management Commands](API-Troop-Overview) - Add troops found via queries
-- [Item Management Commands](API-Item-Overview) - Add items found via queries
+- [Hero Management Commands](../Hero/API-Hero-Overview) - Manage heroes found via queries
+- [Clan Management Commands](../Clan/API-Clan-Overview) - Manage clans found via queries
+- [Kingdom Management Commands](../Kingdom/API-Kingdom-Overview) - Manage kingdoms found via queries
+- [Troop Management Commands](../Troop/API-Troop-Overview) - Add troops found via queries
+- [Item Management Commands](../Item/API-Item-Overview) - Add items found via queries
 
 ### Reference Materials
 - [Cultures Reference](Reference-Cultures) - Cultural classifications used in queries
@@ -343,4 +343,4 @@ Query commands are read-only and never modify game state. They are completely sa
 **Last Updated:** 2025-12-16
 **API Version:** 1.3.11.2
 
-[Return to API Reference](API-Reference) | [Home](Home)
+[Return to API Reference](../API-Reference) | [Home](../Home)

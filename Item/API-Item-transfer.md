@@ -42,7 +42,7 @@ TIP: Use for redistributing equipment between party members or allied forces.
 
 ## Related Commands
 
-- [`gm.item.add`](API-Item-add) - Add items to inventory
-- [`gm.item.remove`](API-Item-remove) - Remove items from inventory
+- [`gm.item.add`](add) - Add items to inventory
+- [`gm.item.remove`](remove) - Remove items from inventory
 
 **Last Updated:** 2025-12-16

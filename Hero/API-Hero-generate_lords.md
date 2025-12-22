@@ -53,7 +53,7 @@ Creates multiple lords from random templates with good equipment and decent stat
 
 If no clan is specified, the command distributes lords across different clans to maintain balance. If a specific clan is provided, all generated lords join that clan.
 
-**Party Creation:** Lords will only be made party leaders if their clan is not at the maximum allowed parties for their tier. Otherwise, lords are created as regular family members. You can create parties for them later using [`gm.hero.create_party`](API-Hero-create_party).
+**Party Creation:** Lords will only be made party leaders if their clan is not at the maximum allowed parties for their tier. Otherwise, lords are created as regular family members. You can create parties for them later using [`gm.hero.create_party`](create_party).
 
 ## Examples
 
@@ -240,6 +240,6 @@ gm.query.culture bandit       # List bandit cultures only
 
 **Auto-naming:** Lords receive procedurally generated names based on their culture's name lists. For custom names, use [`gm.hero.create_lord`](API-Hero-create_lord) instead, or use [`gm.hero.rename`](API-Hero-rename) after creation.
 
-**Party Assignment Logic:** Lords are only made party leaders if their clan is below the maximum party count for their tier. Otherwise, they're created as clan members without parties. Use [`gm.hero.create_party`](API-Hero-create_party) to give them parties later.
+**Party Assignment Logic:** Lords are only made party leaders if their clan is below the maximum party count for their tier. Otherwise, they're created as clan members without parties. Use [`gm.hero.create_party`](create_party) to give them parties later.
 
 **Last Updated:** 2025-12-22

@@ -58,13 +58,13 @@ gm.item.equip_slot helmet lord_1_1 Head
 
 ## Notes
 
-NOTE: This command gives precise control over which slot to use, unlike [`gm.item.equip`](API-Item-equip) which auto-detects the slot.
+NOTE: This command gives precise control over which slot to use, unlike [`gm.item.equip`](equip) which auto-detects the slot.
 
 TIP: Weapon0 is typically the main weapon, Weapon1 for shields or off-hand weapons, and Weapon2-3 for backup weapons.
 
 ## Related Commands
 
-- [`gm.item.equip`](API-Item-equip) - Auto-equip item
-- [`gm.item.unequip_slot`](API-Item-unequip_slot) - Unequip specific slot
+- [`gm.item.equip`](equip) - Auto-equip item
+- [`gm.item.unequip_slot`](unequip_slot) - Unequip specific slot
 
 **Last Updated:** 2025-12-16

@@ -54,7 +54,7 @@ Each created lord receives:
 
 If no clan is specified, the lord is assigned to a random clan. If a specific clan is provided, the lord joins that clan.
 
-**Party Creation:** The lord will only be made a party leader if the clan is not at their maximum allowed parties for their tier. Otherwise, the lord is created as a regular family member. You can create a party for them later using [`gm.hero.create_party`](API-Hero-create_party).
+**Party Creation:** The lord will only be made a party leader if the clan is not at their maximum allowed parties for their tier. Otherwise, the lord is created as a regular family member. You can create a party for them later using [`gm.hero.create_party`](create_party).
 
 ## Examples
 
@@ -245,6 +245,6 @@ gm.hero.rename 'Initial Name' 'New Name'
 
 **Single Quotes Required:** The TaleWorlds console system requires SINGLE QUOTES (not double quotes) for multi-word arguments. Double quotes will not work.
 
-**Party Assignment Logic:** Lords are only made party leaders if their clan is below the maximum party count for their tier. Otherwise, they're created as clan members without parties. Use [`gm.hero.create_party`](API-Hero-create_party) to give them a party later.
+**Party Assignment Logic:** Lords are only made party leaders if their clan is below the maximum party count for their tier. Otherwise, they're created as clan members without parties. Use [`gm.hero.create_party`](create_party) to give them a party later.
 
 **Last Updated:** 2025-12-22

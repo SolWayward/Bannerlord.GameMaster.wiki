@@ -60,14 +60,14 @@ Status: Alive
 
 ## Notes
 
-TIP: Use [`gm.query.hero`](API-Query-Hero-hero) to find the exact StringId before using this command.
+TIP: Use [`gm.query.hero`](Hero-hero) to find the exact StringId before using this command.
 
 NOTE: The StringId must be an exact match. Use query commands to locate heroes if you're unsure of the exact ID.
 
 ## Related Commands
 
-- [`gm.query.hero`](API-Query-Hero-hero) - Search for heroes
-- [`gm.query.hero_any`](API-Query-Hero-hero_any) - Search with OR logic
+- [`gm.query.hero`](Hero-hero) - Search for heroes
+- [`gm.query.hero_any`](Hero-hero_any) - Search with OR logic
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

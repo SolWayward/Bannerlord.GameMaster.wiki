@@ -40,13 +40,13 @@ NOTE: Unequips all items from both battle and civilian equipment sets.
 
 NOTE: Items are moved to the hero's party inventory, not deleted.
 
-TIP: Use [`gm.item.list_inventory`](API-Item-list_inventory) to view the transferred items.
+TIP: Use [`gm.item.list_inventory`](list_inventory) to view the transferred items.
 
-WARNING: To permanently delete equipped items instead, use [`gm.item.remove_equipped`](API-Item-remove_equipped).
+WARNING: To permanently delete equipped items instead, use [`gm.item.remove_equipped`](remove_equipped).
 
 ## Related Commands
 
-- [`gm.item.remove_equipped`](API-Item-remove_equipped) - Delete all equipped items
-- [`gm.item.list_equipped`](API-Item-list_equipped) - View equipped items
+- [`gm.item.remove_equipped`](remove_equipped) - Delete all equipped items
+- [`gm.item.list_equipped`](list_equipped) - View equipped items
 
 **Last Updated:** 2025-12-16

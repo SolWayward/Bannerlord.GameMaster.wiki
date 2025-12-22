@@ -33,11 +33,11 @@ gm.item.remove_all lord_1_1
 
 WARNING: This permanently removes ALL items from the party's inventory. Use with caution.
 
-TIP: Use [`gm.item.list_inventory`](API-Item-list_inventory) to check contents before clearing.
+TIP: Use [`gm.item.list_inventory`](list_inventory) to check contents before clearing.
 
 ## Related Commands
 
-- [`gm.item.remove`](API-Item-remove) - Remove specific items
-- [`gm.item.list_inventory`](API-Item-list_inventory) - View inventory
+- [`gm.item.remove`](remove) - Remove specific items
+- [`gm.item.list_inventory`](list_inventory) - View inventory
 
 **Last Updated:** 2025-12-16

@@ -173,8 +173,8 @@ TIP: Start broad with formation type, then narrow with tier and culture filters.
 
 ## Related Commands
 
-- [`gm.query.troop_any`](API-Query-Troop-troop_any) - Search with OR logic
-- [`gm.query.troop_info`](API-Query-Troop-troop_info) - Get detailed troop information
+- [`gm.query.troop_any`](Troop-troop_any) - Search with OR logic
+- [`gm.query.troop_info`](Troop-troop_info) - Get detailed troop information
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

@@ -192,11 +192,11 @@ The command displays results in a formatted table with three columns:
 
 ## Related Commands
 
-- [`gm.query.culture_info`](API-Query-Culture-culture_info) - Get detailed culture information
+- [`gm.query.culture_info`](Culture-culture_info) - Get detailed culture information
 - [`gm.hero.generate_lords`](API-Hero-generate_lords) - Generate lords with culture filter
 - [`gm.hero.create_lord`](API-Hero-create_lord) - Create lord with culture filter
-- [`gm.settlement.spawn_wanderer`](API-Settlement-spawn_wanderer) - Spawn wanderer with culture filter
-- [`gm.settlement.set_culture`](API-Settlement-set_culture) - Change settlement culture
+- [`gm.settlement.spawn_wanderer`](../Settlement/API-Settlement-spawn_wanderer) - Spawn wanderer with culture filter
+- [`gm.settlement.set_culture`](../Settlement/API-Settlement-set_culture) - Change settlement culture
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 ## Notes
@@ -204,7 +204,7 @@ The command displays results in a formatted table with three columns:
 **Use in Hero Commands:** Culture IDs from this command can be used in:
 - [`gm.hero.generate_lords`](API-Hero-generate_lords) for filtering lord templates
 - [`gm.hero.create_lord`](API-Hero-create_lord) for filtering lord templates
-- [`gm.settlement.spawn_wanderer`](API-Settlement-spawn_wanderer) for filtering wanderer templates
+- [`gm.settlement.spawn_wanderer`](../Settlement/API-Settlement-spawn_wanderer) for filtering wanderer templates
 
 **Multiple Cultures in Commands:** When using hero generation commands, you can specify multiple cultures separated by semicolons (no spaces):
 ```bash

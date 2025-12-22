@@ -195,8 +195,8 @@ Solution: Try different culture/gender combinations or use broader filters.
 ## Related Commands
 
 - [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
-- [gm.settlement.create_notable_caravan](API-Settlement-create_notable_caravan) - Create notable-owned caravans
-- [gm.settlement.create_player_caravan](API-Settlement-create_player_caravan) - Create player caravans
+- [gm.settlement.create_notable_caravan](create_notable_caravan) - Create notable-owned caravans
+- [gm.settlement.create_player_caravan](create_player_caravan) - Create player caravans
 - [gm.query.settlement](API-Query-Settlement) - Find settlements by name
 - [gm.query.culture](API-Query-Culture-culture) - Query available cultures
 - [gm.hero.create_lord](API-Hero-create_lord) - Create named lords

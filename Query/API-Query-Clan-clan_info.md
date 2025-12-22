@@ -66,14 +66,14 @@ Status: Active
 
 ## Notes
 
-TIP: Use [`gm.query.clan`](API-Query-Clan-clan) to find the exact StringId before using this command.
+TIP: Use [`gm.query.clan`](Clan-clan) to find the exact StringId before using this command.
 
 NOTE: The StringId must be an exact match. Use query commands to locate clans if you're unsure of the exact ID.
 
 ## Related Commands
 
-- [`gm.query.clan`](API-Query-Clan-clan) - Search for clans
-- [`gm.query.clan_any`](API-Query-Clan-clan_any) - Search with OR logic
+- [`gm.query.clan`](Clan-clan) - Search for clans
+- [`gm.query.clan_any`](Clan-clan_any) - Search with OR logic
 - [`API-Query-Overview`](API-Query-Overview) - All query commands
 
 **Last Updated:** 2025-12-16

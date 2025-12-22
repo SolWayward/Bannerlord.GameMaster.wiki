@@ -79,9 +79,9 @@ gm.settlement.give_gold vostrum 50000
 
 ## Related Commands
 
-- [API-Settlement-give_food](API-Settlement-give_food) - Add/remove settlement food
-- [API-Settlement-add_construction](API-Settlement-add_construction) - Add construction points (requires gold)
-- [API-Settlement-fill_garrison](API-Settlement-fill_garrison) - Fill garrison (requires wage payments)
+- [API-Settlement-give_food](give_food) - Add/remove settlement food
+- [API-Settlement-add_construction](add_construction) - Add construction points (requires gold)
+- [API-Settlement-fill_garrison](fill_garrison) - Fill garrison (requires wage payments)
 - [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
 
 **Last Updated:** 2025-12-17

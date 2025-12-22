@@ -33,11 +33,11 @@ gm.item.remove_equipped_modifier lord_1_1
 
 NOTE: Removes all quality modifiers from equipped items in both battle and civilian equipment, reverting them to base quality.
 
-TIP: Use this before applying a new modifier with [`gm.item.set_equipped_modifier`](API-Item-set_equipped_modifier).
+TIP: Use this before applying a new modifier with [`gm.item.set_equipped_modifier`](set_equipped_modifier).
 
 ## Related Commands
 
-- [`gm.item.set_equipped_modifier`](API-Item-set_equipped_modifier) - Apply modifiers to equipped items
-- [`gm.item.list_equipped`](API-Item-list_equipped) - View equipped items
+- [`gm.item.set_equipped_modifier`](set_equipped_modifier) - Apply modifiers to equipped items
+- [`gm.item.list_equipped`](list_equipped) - View equipped items
 
 **Last Updated:** 2025-12-16
