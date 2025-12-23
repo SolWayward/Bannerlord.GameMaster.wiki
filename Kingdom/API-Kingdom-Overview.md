@@ -1,8 +1,8 @@
 # [KINGDOM] Kingdom Management Commands
 
 **Category:** Kingdom Management
-**Commands:** 6 commands
-**API Version:** 1.3.11.2
+**Commands:** 11 commands
+**API Version:** 1.3.11.6
 **Status:** STABLE
 
 ---
@@ -27,6 +27,11 @@ All kingdom commands require campaign mode to be active. Many operations have fa
 | [gm.kingdom.remove_clan](API-Kingdom-remove_clan) | Remove clan from kingdom | Clan Management | STABLE |
 | [gm.kingdom.declare_war](API-Kingdom-declare_war) | Declare war between kingdoms | Diplomacy | STABLE |
 | [gm.kingdom.make_peace](API-Kingdom-make_peace) | Make peace between kingdoms | Diplomacy | STABLE |
+| [gm.kingdom.declare_alliance](API-Kingdom-declare_alliance) | Form alliance between kingdoms | Diplomacy | STABLE |
+| [gm.kingdom.call_ally_to_war](API-Kingdom-call_ally_to_war) | Call allied kingdom to join war | Diplomacy | STABLE |
+| [gm.kingdom.trade_agreement](API-Kingdom-trade_agreement) | Establish trade agreement | Diplomacy | STABLE |
+| [gm.kingdom.pay_tribute](API-Kingdom-pay_tribute) | Establish tribute payment | Diplomacy | STABLE |
+| [gm.kingdom.get_tribute_info](API-Kingdom-get_tribute_info) | Query tribute arrangements | Diplomacy | STABLE |
 | [gm.kingdom.set_ruler](API-Kingdom-set_ruler) | Change kingdom ruler | Structure | STABLE |
 | [gm.kingdom.destroy](API-Kingdom-destroy) | Destroy/eliminate kingdom | Structure | STABLE |
 
@@ -46,11 +51,21 @@ Commands for managing kingdom membership and clan affiliations.
 
 ### Diplomatic Relations Commands
 
-Commands for managing war and peace between kingdoms.
+Commands for managing diplomatic relations between kingdoms, including war, peace, alliances, trade, and tribute arrangements.
 
 **gm.kingdom.declare_war** - Declares war between two kingdoms, setting them as hostile factions. This affects all clans and heroes within both kingdoms, enabling military actions, raids, and sieges. War has far-reaching effects on trade, party behavior, and AI decision-making.
 
 **gm.kingdom.make_peace** - Establishes peace between two kingdoms that are currently at war, ending hostilities. Peace enables trade, diplomatic interactions, and removes combat restrictions. Kingdoms must be at war for this command to work.
+
+**gm.kingdom.declare_alliance** - Forms an alliance between two kingdoms, establishing them as allied factions. Allied kingdoms support each other in wars and cannot declare war on each other while the alliance is active. Alliances affect diplomatic relations and enable military cooperation.
+
+**gm.kingdom.call_ally_to_war** - Calls an allied kingdom to join a war against a target kingdom. The calling kingdom must already be at war with the target and have an active alliance with the ally kingdom being called. This causes the ally to declare war on the target.
+
+**gm.kingdom.trade_agreement** - Establishes a trade agreement between two kingdoms, improving economic relations and enabling enhanced trade benefits. Trade agreements can improve relations and provide economic bonuses for both kingdoms.
+
+**gm.kingdom.pay_tribute** - Establishes a tribute payment arrangement where one kingdom pays a specified daily gold amount to another kingdom. This represents diplomatic arrangements often used after wars or to maintain peace between kingdoms of unequal power.
+
+**gm.kingdom.get_tribute_info** - Queries and displays all active tribute arrangements for a specified kingdom, including both tributes being paid and tributes being received. Shows amounts and involved parties for complete financial overview.
 
 ### Structure Management Commands
 
@@ -259,7 +274,7 @@ When clans are removed from kingdoms:
 
 ---
 
-**Last Updated:** 2025-12-16
-**API Version:** 1.3.11.2
+**Last Updated:** 2025-12-23
+**API Version:** 1.3.11.6
 
 [Return to API Reference](API-Reference) | [Home](Home)
