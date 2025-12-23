@@ -51,7 +51,7 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 | [API Reference](API-Reference) | Complete command reference | 100+ commands |
 | [Hero Management](API-Hero-Overview) | Manage characters and relationships | 16+ commands |
 | [Clan Management](API-Clan-Overview) | Control clans and memberships | 12+ commands |
-| [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 8 commands |
+| [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 11 commands |
 | [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 20 commands |
 | [Troop Management](API-Troop-Overview) | Add and manage troops | 5+ commands |
 | [Item Management](API-Item-Overview) | Inventory and equipment control | 20 commands |
