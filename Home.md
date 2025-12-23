@@ -40,6 +40,7 @@ gm.hero.generate_lords 10 vlandia;battania;sturgia
 gm.hero.generate_lords 10 vlandia, battania, sturgia
 ```
 
+[Full Command Syntax Guide](COMMAND_SYNTAX_GUIDE)
 
 ---
 
