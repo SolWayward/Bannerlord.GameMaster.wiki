@@ -17,7 +17,7 @@ All commands use the `gm.<category>.<command>` pattern and support flexible enti
 
 ### [HERO] Hero Management
 
-**Commands:** 12 | **Status:** STABLE
+**Commands:** 17 | **Status:** STABLE
 
 Manage individual heroes including their attributes, skills, relationships, health, and state. Control character creation, modification, teleportation, imprisonment, and death.
 
@@ -28,7 +28,7 @@ Manage individual heroes including their attributes, skills, relationships, heal
 
 ### [CLAN] Clan Management
 
-**Commands:** 10 | **Status:** STABLE
+**Commands:** 15 | **Status:** STABLE
 
 Create and manage clans, control membership, manage resources, and handle political affiliations. Build dynasties and manage clan hierarchies.
 
@@ -48,7 +48,7 @@ Build and manage kingdoms, control diplomacy, manage clan membership, and shape 
 
 ### [SETTLEMENT] Settlement Management
 
-**Commands:** 20 | **Status:** STABLE
+**Commands:** 19 | **Status:** STABLE
 
 Control settlements including cities, castles, and villages. Manage properties like prosperity, loyalty, security, and hearths. Control resources, military strength, building development, and spawn NPCs and caravans.
 

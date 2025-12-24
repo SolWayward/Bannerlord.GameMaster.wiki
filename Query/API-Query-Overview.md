@@ -1,7 +1,7 @@
 # [QUERY] Query Commands
 
 **Category:** Query & Search
-**Commands:** 18 commands
+**Commands:** 25 commands
 **API Version:** 1.3.11.2
 **Status:** STABLE
 
@@ -32,15 +32,22 @@ All query commands work in campaign mode and provide detailed information withou
 | [gm.query.kingdom](API-Query-Kingdom-kingdom) | Search kingdoms (AND logic) | Kingdom Queries | STABLE |
 | [gm.query.kingdom_any](API-Query-Kingdom-kingdom_any) | Search kingdoms (OR logic) | Kingdom Queries | STABLE |
 | [gm.query.kingdom_info](API-Query-Kingdom-kingdom_info) | Get detailed kingdom information | Kingdom Queries | STABLE |
+| [gm.query.settlement](API-Query-Settlement-settlement) | Search settlements (AND logic) | Settlement Queries | STABLE |
+| [gm.query.settlement_any](API-Query-Settlement-settlement_any) | Search settlements (OR logic) | Settlement Queries | STABLE |
+| [gm.query.settlement_info](API-Query-Settlement-settlement_info) | Get detailed settlement information | Settlement Queries | STABLE |
 | [gm.query.troop](API-Query-Troop-troop) | Search troops by filters | Troop Queries | STABLE |
 | [gm.query.troop_any](API-Query-Troop-troop_any) | Find specific troop | Troop Queries | STABLE |
 | [gm.query.troop_info](API-Query-Troop-troop_info) | Get troop details | Troop Queries | STABLE |
+| [gm.query.character_objects](API-Query-Troop-character_objects) | Search character objects (AND logic) | Character Queries | STABLE |
+| [gm.query.character_objects_any](API-Query-Troop-character_objects_any) | Search character objects (OR logic) | Character Queries | STABLE |
+| [gm.query.character_objects_info](API-Query-Troop-character_objects_info) | Get character object details | Character Queries | STABLE |
 | [gm.query.item](API-Query-Item-item) | Search items by filters | Item Queries | STABLE |
 | [gm.query.item_any](API-Query-Item-item_any) | Find specific item | Item Queries | STABLE |
 | [gm.query.item_info](API-Query-Item-item_info) | Get item details | Item Queries | STABLE |
 | [gm.query.modifiers](API-Query-Item-modifiers) | List item modifiers | Modifier Queries | STABLE |
 | [gm.query.modifier_info](API-Query-Item-modifier_info) | Get modifier details | Modifier Queries | STABLE |
-| [gm.query.character_objects](API-Query-Troop-character_objects) | List item categories | Item Queries | STABLE |
+| [gm.query.culture](API-Query-Culture-culture) | Search cultures | Culture Queries | STABLE |
+| [gm.query.culture_info](API-Query-Culture-culture_info) | Get culture details | Culture Queries | STABLE |
 
 ---
 

@@ -1,7 +1,7 @@
 # [SETTLEMENT] Settlement Management Commands
 
 **Category:** Settlement Management
-**Commands:** 17 commands
+**Commands:** 19 commands
 **API Version:** 1.3.11.2
 **Status:** STABLE
 
@@ -34,7 +34,6 @@ All settlement commands require campaign mode to be active. Many operations dire
 | [gm.settlement.set_owner](API-Settlement-set_owner) | Change settlement owner to hero | Ownership | STABLE |
 | [gm.settlement.set_owner_clan](API-Settlement-set_owner_clan) | Change settlement owner clan | Ownership | STABLE |
 | [gm.settlement.set_owner_kingdom](API-Settlement-set_owner_kingdom) | Change settlement owner kingdom | Ownership | STABLE |
-| [gm.settlement.add_construction](API-Settlement-add_construction) | Add construction points | Resources | STABLE |
 | [gm.settlement.upgrade_buildings](API-Settlement-upgrade_buildings) | Upgrade all buildings to level | Resources | STABLE |
 | [gm.settlement.give_food](API-Settlement-give_food) | Add/remove food stock | Resources | STABLE |
 | [gm.settlement.give_gold](API-Settlement-give_gold) | Add/remove treasury gold | Resources | STABLE |

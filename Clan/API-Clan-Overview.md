@@ -1,7 +1,7 @@
 # [CLAN] Clan Management Commands
 
 **Category:** Clan Management
-**Commands:** 13 commands
+**Commands:** 15 commands
 **API Version:** 1.3.11.2
 **Status:** STABLE
 
@@ -35,6 +35,8 @@ All clan commands require campaign mode to be active. Many operations permanentl
 | [gm.clan.add_renown](API-Clan-add_renown) | Add or subtract renown | Prestige | STABLE |
 | [gm.clan.set_tier](API-Clan-set_tier) | Set clan tier level | Prestige | STABLE |
 | [gm.clan.set_leader](API-Clan-set_leader) | Change clan leader | Structure | STABLE |
+| [gm.clan.rename](API-Clan-rename) | Rename clan | Customization | STABLE |
+| [gm.clan.set_culture](API-Clan-set_culture) | Change clan culture | Customization | STABLE |
 | [gm.clan.destroy](API-Clan-destroy) | Destroy/eliminate clan | Structure | STABLE |
 
 ---
