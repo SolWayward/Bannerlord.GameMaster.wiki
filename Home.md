@@ -61,6 +61,13 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 
 ## Recent Updates
 
+**Version 1.3.10.6** (2025-12-23)
+- gm.kingdom.declare_alliance
+- gm.kingdom.call_ally_to_war
+- gm.kingdom.trade_agreement
+- gm.kingdom.pay_tribute
+- gm.kingdom.get_tribute_info
+
 **Version 1.3.10.5** (2025-12-22)
 - Added named argument notation support
 - Changed culture separator from semicolon to comma
