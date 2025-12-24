@@ -1,7 +1,7 @@
 # Bannerlord GameMaster Wiki
 
-**Version:** 1.3.11.4
-**Last Updated:** 2025-12-22
+**Version:** 1.3.11.6
+**Last Updated:** 2025-12-23
 
 ## Command Syntax Guidelines
 
