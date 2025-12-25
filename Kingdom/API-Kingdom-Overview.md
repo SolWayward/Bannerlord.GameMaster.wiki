@@ -1,8 +1,8 @@
 # [KINGDOM] Kingdom Management Commands
 
 **Category:** Kingdom Management
-**Commands:** 11 commands
-**API Version:** 1.3.11.6
+**Commands:** 13 commands
+**API Version:** 1.3.11.7
 **Status:** STABLE
 
 ---
@@ -23,6 +23,8 @@ All kingdom commands require campaign mode to be active. Many operations have fa
 
 | Command | Description | Category | Status |
 |---------|-------------|----------|--------|
+| [gm.kingdom.create_kingdom](API-Kingdom-create_kingdom) | Create new kingdom with specified settlement | Generation | STABLE |
+| [gm.kingdom.generate_kingdoms](API-Kingdom-generate_kingdoms) | Generate multiple kingdoms at once | Generation | STABLE |
 | [gm.kingdom.add_clan](API-Kingdom-add_clan) | Add clan to kingdom | Clan Management | STABLE |
 | [gm.kingdom.remove_clan](API-Kingdom-remove_clan) | Remove clan from kingdom | Clan Management | STABLE |
 | [gm.kingdom.declare_war](API-Kingdom-declare_war) | Declare war between kingdoms | Diplomacy | STABLE |
@@ -40,6 +42,14 @@ All kingdom commands require campaign mode to be active. Many operations have fa
 ---
 
 ## Command Categories
+
+### Generation Commands
+
+Commands for creating new kingdoms and generating multiple kingdoms at once.
+
+**gm.kingdom.create_kingdom** - Creates a new kingdom with a specified settlement as the capital. A ruling clan is automatically generated, and vassal clans are created to populate the kingdom. The settlement ownership is transferred to the new ruling clan. This is ideal for creating custom kingdoms with specific names and locations.
+
+**gm.kingdom.generate_kingdoms** - Generates multiple kingdoms at once by intelligently taking settlements from existing kingdoms. Alternates between kingdoms evenly, ensuring not to take any kingdom's last settlement. Perfect for fragmenting the political map or creating test scenarios with many kingdoms. All kingdom and clan names are randomly generated.
 
 ### Clan Management Commands
 
@@ -105,7 +115,27 @@ Ruler commands accept:
 
 ## Usage Examples
 
-### Example 1: Reshaping Kingdom Alliances
+### Example 1: Creating a Custom Kingdom
+
+Create a new kingdom with a specific settlement and configuration:
+
+```
+gm.kingdom.create_kingdom pen 'Northern Alliance' 'House Stark' 5 vlandia,battania
+```
+
+**Result:** New kingdom created with Pen Cannoc as capital, 5 vassal clans, and custom names.
+
+### Example 2: Fragmenting the Political Map
+
+Generate multiple kingdoms to create a more complex political landscape:
+
+```
+gm.kingdom.generate_kingdoms 5 3
+```
+
+**Result:** Five new kingdoms created with 3 vassals each, distributed evenly across existing kingdoms' settlements.
+
+### Example 3: Reshaping Kingdom Alliances
 
 Transfer clans between kingdoms to create custom alliances:
 
@@ -117,7 +147,7 @@ gm.kingdom.remove_clan clan_empire_south_4
 
 **Result:** Two clans join Empire, one becomes independent, reshaping political landscape.
 
-### Example 2: Managing Diplomatic Relations
+### Example 4: Managing Diplomatic Relations
 
 Control wars and peace between kingdoms:
 
@@ -129,7 +159,7 @@ gm.kingdom.make_peace empire vlandia
 
 **Result:** New wars started, existing conflict resolved, creating complex diplomatic scenario.
 
-### Example 3: Leadership Transition
+### Example 5: Leadership Transition
 
 Change kingdom ruler to create succession scenarios:
 
@@ -140,7 +170,7 @@ gm.kingdom.set_ruler vlandia player
 
 **Result:** New rulers take control of kingdoms, affecting policy and diplomacy.
 
-### Example 4: Kingdom Elimination
+### Example 6: Kingdom Elimination
 
 Systematically eliminate a kingdom from the game:
 
@@ -274,7 +304,7 @@ When clans are removed from kingdoms:
 
 ---
 
-**Last Updated:** 2025-12-23
-**API Version:** 1.3.11.6
+**Last Updated:** 2025-12-25
+**API Version:** 1.3.11.7
 
 [Return to API Reference](API-Reference) | [Home](Home)

@@ -1,7 +1,7 @@
 # Bannerlord GameMaster Wiki
 
-**Version:** 1.3.11.6
-**Last Updated:** 2025-12-23
+**Version:** 1.3.11.7
+**Last Updated:** 2025-12-25
 
 ## Command Syntax Guidelines
 
@@ -51,7 +51,7 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 | [API Reference](API-Reference) | Complete command reference | 100+ commands |
 | [Hero Management](API-Hero-Overview) | Manage characters and relationships | 16+ commands |
 | [Clan Management](API-Clan-Overview) | Control clans and memberships | 12+ commands |
-| [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 11 commands |
+| [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 13 commands |
 | [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 20 commands |
 | [Troop Management](API-Troop-Overview) | Add and manage troops | 5+ commands |
 | [Item Management](API-Item-Overview) | Inventory and equipment control | 20 commands |
@@ -61,12 +61,16 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 
 ## Recent Updates
 
-**Version 1.3.10.6** (2025-12-23)
-- gm.kingdom.declare_alliance
-- gm.kingdom.call_ally_to_war
-- gm.kingdom.trade_agreement
-- gm.kingdom.pay_tribute
-- gm.kingdom.get_tribute_info
+**Version 1.3.11.7** (2025-12-25)
+- gm.kingdom.create_kingdom - Create new kingdoms with specified settlements
+- gm.kingdom.generate_kingdoms - Generate multiple kingdoms at once
+
+**Version 1.3.11.6** (2025-12-23)
+- gm.kingdom.declare_alliance - Form alliances between kingdoms
+- gm.kingdom.call_ally_to_war - Call allies to join wars
+- gm.kingdom.trade_agreement - Establish trade agreements
+- gm.kingdom.pay_tribute - Set up tribute payments
+- gm.kingdom.get_tribute_info - Query tribute arrangements
 
 **Version 1.3.10.5** (2025-12-22)
 - Added named argument notation support
