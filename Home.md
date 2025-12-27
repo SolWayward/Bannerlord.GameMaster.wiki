@@ -1,7 +1,7 @@
 # Bannerlord GameMaster Wiki
 
-**Version:** 1.3.11.7
-**Last Updated:** 2025-12-25
+**Version:** 1.3.13.1
+**Last Updated:** 2025-12-27
 
 ## Command Syntax Guidelines
 
@@ -53,13 +53,17 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 | [Clan Management](API-Clan-Overview) | Control clans and memberships | 12+ commands |
 | [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 13 commands |
 | [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 20 commands |
-| [Troop Management](API-Troop-Overview) | Add and manage troops | 5+ commands |
+| [Troop Management](API-Troop-Overview) | Add and manage troops | 7 commands |
 | [Item Management](API-Item-Overview) | Inventory and equipment control | 20 commands |
 | [Query Commands](API-Query-Overview) | Search and filter entities | 18 commands |
 
 ---
 
 ## Recent Updates
+
+**Version 1.3.13.1** (2025-12-27)
+- gm.troops.upgrade_troops - Upgrade all troops to specified tier with ratio control
+- gm.troops.give_xp - Add experience points to all troops in party
 
 **Version 1.3.11.7** (2025-12-25)
 - gm.kingdom.create_kingdom - Create new kingdoms with specified settlements

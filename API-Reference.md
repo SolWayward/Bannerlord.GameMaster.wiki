@@ -1,7 +1,7 @@
 # API Reference
 
 **Type:** API Documentation
-**Last Updated:** 2025-22-16
+**Last Updated:** 2025-12-27
 
 ---
 
@@ -58,9 +58,9 @@ Control settlements including cities, castles, and villages. Manage properties l
 
 ### [TROOP] Troop Management
 
-**Commands:** 5 | **Status:** Inprogress
+**Commands:** 7 | **Status:** STABLE
 
-Add troops to hero parties. Build balanced military forces and strengthen armies with specific troop types.
+Add troops to hero parties, upgrade troops to higher tiers, and grant experience points for troop progression. Build balanced military forces and strengthen armies with specific troop types.
 
 [View Troop Management Commands](API-Troop-Overview)
 
@@ -90,15 +90,15 @@ Advanced search and filtering system for heroes, clans, kingdoms, troops, and it
 
 | Category | Commands | Primary Use | Overview Page |
 |----------|----------|-------------|---------------|
-| [HERO] Hero | 12 | Character management and modification | [API-Hero-Overview](API-Hero-Overview) |
-| [CLAN] Clan | 10 | Clan operations and membership | [API-Clan-Overview](API-Clan-Overview) |
+| [HERO] Hero | 17 | Character management and modification | [API-Hero-Overview](API-Hero-Overview) |
+| [CLAN] Clan | 15 | Clan operations and membership | [API-Clan-Overview](API-Clan-Overview) |
 | [KINGDOM] Kingdom | 8 | Kingdom control and diplomacy | [API-Kingdom-Overview](API-Kingdom-Overview) |
-| [SETTLEMENT] Settlement | 20 | Settlement properties and resources | [API-Settlement-Overview](API-Settlement-Overview) |
-| [TROOP] Troop | 5 | Military force management | [API-Troop-Overview](API-Troop-Overview) |
+| [SETTLEMENT] Settlement | 19 | Settlement properties and resources | [API-Settlement-Overview](API-Settlement-Overview) |
+| [TROOP] Troop | 7 | Military force management | [API-Troop-Overview](API-Troop-Overview) |
 | [ITEM] Item | 20 | Inventory and equipment control | [API-Item-Overview](API-Item-Overview) |
 | [QUERY] Query | 18 | Search and filter entities | [API-Query-Overview](API-Query-Overview) |
 
-**Total Commands:** 89
+**Total Commands:** 104
 
 ---
 

@@ -1,17 +1,17 @@
 # [TROOP] Troop Management Commands
 
 **Category:** Troop Management
-**Commands:** 5 commands
-**API Version:** 1.3.11.2
+**Commands:** 7 commands
+**API Version:** 1.3.13.1
 **Status:** STABLE
 
 ---
 
 ## Overview
 
-Troop management commands provide control over military units in Mount & Blade II: Bannerlord. These commands enable you to add troops (nameless soldiers) to hero parties, allowing you to quickly build armies, reinforce companions, or strengthen allied lords for military campaigns.
+Troop management commands provide control over military units in Mount & Blade II: Bannerlord. These commands enable you to add troops (nameless soldiers) to hero parties, upgrade existing troops to higher tiers, grant experience points for troop progression, and manage army composition. Build powerful armies, reinforce companions, or strengthen allied lords for military campaigns.
 
-Troops are CharacterObjects representing nameless military units such as infantry, archers, cavalry, and specialized units. Unlike heroes, troops exist as quantities rather than individual characters. The troop management system allows you to rapidly assemble armies of specific unit types, create balanced force compositions, and test military scenarios without the time investment of traditional recruitment.
+Troops are CharacterObjects representing nameless military units such as infantry, archers, cavalry, and specialized units. Unlike heroes, troops exist as quantities rather than individual characters. The troop management system allows you to rapidly assemble armies of specific unit types, create balanced force compositions, upgrade troops through their progression trees, and test military scenarios without the time investment of traditional recruitment and training.
 
 All troop commands require campaign mode to be active. Heroes must have valid parties to receive troops, and standard party size limits still apply. Troops are added immediately to party rosters, ready for deployment in battles and sieges.
 
@@ -28,6 +28,8 @@ All troop commands require campaign mode to be active. Heroes must have valid pa
 | [gm.troops.add_elite](API-Troop-add_elite) | Add elite tier troops from leader's culture | Bulk Addition | STABLE |
 | [gm.troops.add_mercenary](API-Troop-add_mercenary) | Add random mercenary troops | Bulk Addition | STABLE |
 | [gm.troops.add_mixed](API-Troop-add_mixed) | Add mixed tier troops (basic, elite, mercenary) | Bulk Addition | STABLE |
+| [gm.troops.upgrade_troops](API-Troop-upgrade_troops) | Upgrade all troops to specified tier with ratio control | Troop Progression | STABLE |
+| [gm.troops.give_xp](API-Troop-give_xp) | Add experience points to all troops in party | Troop Progression | STABLE |
 
 ---
 
@@ -50,6 +52,14 @@ Commands for quickly adding culture-based troops to party leaders. These command
 **gm.troops.add_mercenary** - Adds random mercenary troops from the party leader's culture. Troops are randomly selected from the culture's mercenary pool, providing variety and specialized units.
 
 **gm.troops.add_mixed** - Adds mixed tier troops (basic, elite, and mercenary) in equal proportions. The count parameter specifies how many of EACH type to add, resulting in 3x total troops. Perfect for creating balanced, diverse armies quickly.
+
+### Troop Progression
+
+Commands for upgrading existing troops and managing their experience. These commands only work for party leaders.
+
+**gm.troops.upgrade_troops** - Upgrades all troops in the party to a specified tier (default tier 7) while maintaining desired unit type ratios. Intelligently upgrades troops through their upgrade trees, respecting maximum tier limits for each troop type. Allows customization of infantry, ranged, and cavalry ratios to create specialized army compositions.
+
+**gm.troops.give_xp** - Adds experience points to all troops in the party. Provides rapid troop progression without requiring combat. Troops gain XP and can naturally level up and become eligible for upgrades. Essential for quickly preparing armies for battle or testing different troop progression scenarios.
 
 ---
 
@@ -154,6 +164,39 @@ gm.troops.give_hero_troops player imperial_cataphract 10
 
 **Result:** 100-troop army with 40% infantry, 30% archers, 30% cavalry.
 
+### Example 7: Rapid Army Upgrade and Experience
+
+Upgrade existing troops to battle-ready status:
+
+```
+gm.troops.give_xp player 2000
+gm.troops.upgrade_troops player 6
+```
+
+**Result:** All troops gain 2000 XP and are upgraded to tier 6, creating an elite fighting force.
+
+### Example 8: Custom Army Composition via Upgrade Ratios
+
+Create a specialized cavalry-focused army:
+
+```
+gm.troops.upgrade_troops player 7 0.3 0.2 0.5
+```
+
+**Result:** Army upgraded to tier 7 with 30% infantry, 20% ranged, 50% cavalry - perfect for mobile warfare.
+
+### Example 9: Progressive Troop Training
+
+Natural progression from recruits to veterans:
+
+```
+gm.troops.give_hero_troops player imperial_recruit 100
+gm.troops.give_xp player 1000
+gm.troops.upgrade_troops player 4
+```
+
+**Result:** Start with 100 recruits, give them combat experience, upgrade to tier 4 - simulating campaign progression.
+
 ---
 
 ## Best Practices
@@ -192,6 +235,14 @@ Create effective armies with balanced composition:
 - 20-30% Cavalry (flanking, pursuit)
 
 Adjust ratios based on tactical preferences and terrain.
+
+### TIP: Troop Progression Strategy
+
+Combine XP and upgrade commands for optimal army development:
+- Use [`gm.troops.give_xp`](API-Troop-give_xp) to prepare troops for upgrades
+- Then use [`gm.troops.upgrade_troops`](API-Troop-upgrade_troops) to execute upgrades with desired ratios
+- Start with lower tiers for cost-effective progression
+- Jump to high tiers when immediate power is needed
 
 ### TIP: Cultural Troop Considerations
 
@@ -275,7 +326,7 @@ For finding specific troops before adding:
 
 ---
 
-**Last Updated:** 2025-12-22
-**API Version:** 1.3.11.2
+**Last Updated:** 2025-12-27
+**API Version:** 1.3.13.1
 
 [Return to API Reference](API-Reference) | [Home](Home)
