@@ -53,7 +53,7 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 | [Clan Management](API-Clan-Overview) | Control clans and memberships | 15 commands |
 | [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 8 commands |
 | [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 19 commands |
-| [Bandit Management](Bandit/API-Bandit-Overview) | Control bandit parties and hideouts | 4 commands |
+| [Bandit Management](API-Bandit-Overview) | Control bandit parties and hideouts | 4 commands |
 | [Troop Management](API-Troop-Overview) | Add and manage troops | 7 commands |
 | [Item Management](API-Item-Overview) | Inventory and equipment control | 20 commands |
 | [Query Commands](API-Query-Overview) | Search and filter entities | 18 commands |
