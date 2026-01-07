@@ -15,6 +15,8 @@ Bandits are hostile non-faction mobile parties that roam Calradia, attacking vil
 
 All bandit management commands require campaign mode to be active. Bandit removal is permanent until natural game mechanics respawn them. It's recommended to understand the gameplay impact before eliminating large numbers of bandits, as they play a role in the game's economic and military ecosystem.
 
+Note destroying all bandit parties will also clear all hideouts as the game considers a hideout cleared if it has no associated bandit parties.
+
 ---
 
 ## Command Reference
