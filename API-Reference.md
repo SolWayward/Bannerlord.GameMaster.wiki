@@ -1,13 +1,13 @@
 # API Reference
 
 **Type:** API Documentation
-**Last Updated:** 2025-12-27
+**Last Updated:** 2026-01-06
 
 ---
 
 ## Overview
 
-This page provides a complete reference to all Bannerlord GameMaster console commands. Commands are organized into seven major categories, each addressing different aspects of game management and control.
+This page provides a complete reference to all Bannerlord GameMaster console commands. Commands are organized into eight major categories, each addressing different aspects of game management and control.
 
 All commands use the `gm.<category>.<command>` pattern and support flexible entity identification through partial names, StringIds, and the powerful query system.
 
@@ -56,6 +56,16 @@ Control settlements including cities, castles, and villages. Manage properties l
 
 ---
 
+### [BANDIT] Bandit Management
+
+**Commands:** 4 | **Status:** STABLE
+
+Control bandit parties and hideouts across Calradia. Monitor bandit populations, selectively remove parties by type, clear hideouts, and manage overall bandit presence for custom difficulty and gameplay scenarios.
+
+[View Bandit Management Commands](Bandit/API-Bandit-Overview)
+
+---
+
 ### [TROOP] Troop Management
 
 **Commands:** 7 | **Status:** STABLE
@@ -94,11 +104,12 @@ Advanced search and filtering system for heroes, clans, kingdoms, troops, and it
 | [CLAN] Clan | 15 | Clan operations and membership | [API-Clan-Overview](API-Clan-Overview) |
 | [KINGDOM] Kingdom | 8 | Kingdom control and diplomacy | [API-Kingdom-Overview](API-Kingdom-Overview) |
 | [SETTLEMENT] Settlement | 19 | Settlement properties and resources | [API-Settlement-Overview](API-Settlement-Overview) |
+| [BANDIT] Bandit | 4 | Bandit party and hideout control | [Bandit/API-Bandit-Overview](Bandit/API-Bandit-Overview) |
 | [TROOP] Troop | 7 | Military force management | [API-Troop-Overview](API-Troop-Overview) |
 | [ITEM] Item | 20 | Inventory and equipment control | [API-Item-Overview](API-Item-Overview) |
 | [QUERY] Query | 18 | Search and filter entities | [API-Query-Overview](API-Query-Overview) |
 
-**Total Commands:** 104
+**Total Commands:** 108
 
 ---
 
@@ -230,6 +241,7 @@ Commands that modify game state:
 - [Clan Management](API-Clan-Overview) - Clan operations
 - [Kingdom Management](API-Kingdom-Overview) - Kingdom control
 - [Settlement Management](API-Settlement-Overview) - Settlement properties and resources
+- [Bandit Management](Bandit/API-Bandit-Overview) - Bandit party and hideout control
 - [Troop Management](API-Troop-Overview) - Military forces
 - [Item Management](API-Item-Overview) - Inventory control
 

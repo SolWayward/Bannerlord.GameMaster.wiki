@@ -1,7 +1,7 @@
 # Bannerlord GameMaster Wiki
 
-**Version:** 1.3.13.1
-**Last Updated:** 2025-12-27
+**Version:** 1.3.13.2
+**Last Updated:** 2026-01-06
 
 ## Command Syntax Guidelines
 
@@ -48,11 +48,12 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 
 | Section | Description | Commands |
 |---------|-------------|----------|
-| [API Reference](API-Reference) | Complete command reference | 100+ commands |
-| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 16+ commands |
-| [Clan Management](API-Clan-Overview) | Control clans and memberships | 12+ commands |
-| [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 13 commands |
-| [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 20 commands |
+| [API Reference](API-Reference) | Complete command reference | 108 commands |
+| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 17 commands |
+| [Clan Management](API-Clan-Overview) | Control clans and memberships | 15 commands |
+| [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 8 commands |
+| [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 19 commands |
+| [Bandit Management](Bandit/API-Bandit-Overview) | Control bandit parties and hideouts | 4 commands |
 | [Troop Management](API-Troop-Overview) | Add and manage troops | 7 commands |
 | [Item Management](API-Item-Overview) | Inventory and equipment control | 20 commands |
 | [Query Commands](API-Query-Overview) | Search and filter entities | 18 commands |
@@ -60,6 +61,12 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 ---
 
 ## Recent Updates
+
+**Version 1.3.13.2** (2026-01-06)
+- gm.bandit.count - Display counts of all bandit parties and hideouts
+- gm.bandit.destroy_bandit_parties - Destroy bandit parties by type
+- gm.bandit.clear_hideouts - Clear bandit hideouts by type
+- gm.bandit.remove_all - Remove all bandit parties and hideouts
 
 **Version 1.3.13.1** (2025-12-27)
 - gm.troops.upgrade_troops - Upgrade all troops to specified tier with ratio control
