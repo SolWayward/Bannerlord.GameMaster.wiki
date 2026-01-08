@@ -64,7 +64,7 @@ Control settlements including cities, castles, and villages. Manage properties l
 
 Control bandit parties and hideouts across Calradia. Monitor bandit populations, selectively remove parties by type, clear hideouts, and manage overall bandit presence for custom difficulty and gameplay scenarios.
 
-[View Bandit Management Commands](Bandit/API-Bandit-Overview)
+[View Bandit Management Commands](API-Bandit-Overview)
 
 ---
 
