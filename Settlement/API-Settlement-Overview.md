@@ -1,8 +1,9 @@
 # [SETTLEMENT] Settlement Management Commands
 
 **Category:** Settlement Management
-**Commands:** 19 commands
-**API Version:** 1.3.11.2
+**Commands:** 17 commands
+**BLGM Version:** v1.3.13.3
+**Game Version:** v1.3.13
 **Status:** STABLE
 
 ---
@@ -12,6 +13,8 @@
 Settlement management commands provide comprehensive control over settlements in Mount & Blade II: Bannerlord. These commands enable you to manipulate settlement properties, manage resources, control military strength, and customize settlement characteristics across all settlement types including cities, castles, villages, and hideouts.
 
 Settlements are the core economic and military infrastructure in Bannerlord, serving as centers of trade, production, and defense. Each settlement type has unique properties and capabilities. Cities and castles have prosperity, loyalty, and security systems along with garrisons and militia. Villages have hearth values representing population and productivity. The settlement management system allows you to fine-tune economic balance, test gameplay scenarios, and customize the campaign world.
+
+**Note:** Caravan creation and management commands have been moved to the [Caravan Management](../Caravan/API-Caravan-Overview) category.
 
 All settlement commands require campaign mode to be active. Many operations directly modify settlement state and affect gameplay mechanics, so careful consideration is recommended for maintaining game balance.
 
@@ -40,8 +43,6 @@ All settlement commands require campaign mode to be active. Many operations dire
 | [gm.settlement.add_militia](API-Settlement-add_militia) | Add militia troops | Military | STABLE |
 | [gm.settlement.fill_garrison](API-Settlement-fill_garrison) | Fill garrison to capacity | Military | STABLE |
 | [gm.settlement.spawn_wanderer](API-Settlement-spawn_wanderer) | Spawn wanderer hero | NPCs | STABLE |
-| [gm.settlement.create_notable_caravan](API-Settlement-create_notable_caravan) | Create notable-owned caravan | NPCs | STABLE |
-| [gm.settlement.create_player_caravan](API-Settlement-create_player_caravan) | Create player-owned caravan | NPCs | STABLE |
 
 ---
 
@@ -404,7 +405,7 @@ Spawned wanderers have age 25-35 and appear as settlement notables.
 
 ---
 
-**Last Updated:** 2025-12-17
-**API Version:** 1.3.11.2
+**Last Updated:** 2025-01-07
+**API Version:** v1.3.13.3
 
 [Return to API Reference](API-Reference) | [Home](Home)

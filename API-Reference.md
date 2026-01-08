@@ -1,13 +1,15 @@
 # API Reference
 
 **Type:** API Documentation
-**Last Updated:** 2026-01-06
+**BLGM Version:** v1.3.13.3
+**Game Version:** v1.3.13
+**Last Updated:** 2025-01-07
 
 ---
 
 ## Overview
 
-This page provides a complete reference to all Bannerlord GameMaster console commands. Commands are organized into eight major categories, each addressing different aspects of game management and control.
+This page provides a complete reference to all Bannerlord GameMaster console commands. Commands are organized into nine major categories, each addressing different aspects of game management and control.
 
 All commands use the `gm.<category>.<command>` pattern and support flexible entity identification through partial names, StringIds, and the powerful query system.
 
@@ -109,7 +111,7 @@ Advanced search and filtering system for heroes, clans, kingdoms, troops, and it
 | [ITEM] Item | 20 | Inventory and equipment control | [API-Item-Overview](API-Item-Overview) |
 | [QUERY] Query | 18 | Search and filter entities | [API-Query-Overview](API-Query-Overview) |
 
-**Total Commands:** 108
+**Total Commands:** 109
 
 ---
 

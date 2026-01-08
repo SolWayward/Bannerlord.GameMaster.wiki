@@ -5,7 +5,7 @@
 ## Syntax
 
 ```
-gm.settlement.set_culture <settlement> <culture>
+gm.settlement.set_culture <settlement> <culture> [update_bound_villages]
 ```
 
 ## Parameters
@@ -14,6 +14,7 @@ gm.settlement.set_culture <settlement> <culture>
 |-----------|------|----------|-------------|
 | `settlement` | string | Yes | Settlement identifier (StringId or partial name match) |
 | `culture` | string | Yes | Culture identifier or partial name (empire, sturgia, aserai, vlandia, battania, khuzait) |
+| `update_bound_villages` | boolean | No | When true AND settlement is a town, also updates all bound villages to the new culture (default: false) |
 
 ## Description
 
@@ -24,10 +25,11 @@ Changing a settlement's culture affects:
 - Architecture and visual appearance
 - Settlement character and atmosphere
 - Cultural bonuses and penalties
+- All notables in the settlement are automatically updated to provide troops of the correct culture
 
-**Save Persistence:** Culture changes are saved with your game and persist through save/load cycles automatically.
+**Save Persistence:** Culture changes persist through save/load cycles via the SettlementCultureBehavior system. This behavior tracks culture changes and ensures they are maintained across game sessions.
 
-## Example
+## Examples
 
 ### Changing Settlement to Empire Culture
 
@@ -50,6 +52,19 @@ gm.settlement.set_culture zeonica vlandia
 **Output:**
 ```
 Settlement 'Zeonica' (ID: castle_EN2) culture changed from 'Battania' to 'Vlandia'.
+This change persists through save/load automatically.
+```
+
+### Changing Town Culture with Bound Villages
+
+```bash
+gm.settlement.set_culture pen empire true
+```
+
+**Output:**
+```
+Settlement 'Penraic' (ID: town_EN1) culture changed from 'Vlandia' to 'Empire'.
+All 3 bound villages updated to Empire culture.
 This change persists through save/load automatically.
 ```
 

@@ -1,7 +1,8 @@
 # Bannerlord GameMaster Wiki
 
-**Version:** 1.3.13.2
-**Last Updated:** 2026-01-06
+**Version:** v1.3.13.3
+**Game Version:** v1.3.13
+**Last Updated:** 2025-01-07
 
 ## Command Syntax Guidelines
 
@@ -48,7 +49,7 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 
 | Section | Description | Commands |
 |---------|-------------|----------|
-| [API Reference](API-Reference) | Complete command reference | 108 commands |
+| [API Reference](API-Reference) | Complete command reference | 109 commands |
 | [Hero Management](API-Hero-Overview) | Manage characters and relationships | 17 commands |
 | [Clan Management](API-Clan-Overview) | Control clans and memberships | 15 commands |
 | [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 8 commands |

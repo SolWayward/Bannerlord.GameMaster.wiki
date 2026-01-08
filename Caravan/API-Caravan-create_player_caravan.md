@@ -1,11 +1,11 @@
-# gm.settlement.create_player_caravan
+# gm.caravan.create_player_caravan
 
-**Endpoint:** `gm.settlement.create_player_caravan`
+**Endpoint:** `gm.caravan.create_player_caravan`
 
 ## Syntax
 
 ```
-gm.settlement.create_player_caravan <settlement> [leader_hero]
+gm.caravan.create_player_caravan <settlement> [leader_hero]
 ```
 
 ## Parameters
@@ -30,7 +30,7 @@ NOTE: Settlement must be a city. Caravans can only be created in cities, not in 
 ### Creating a Caravan Without Specifying a Leader
 
 ```bash
-gm.settlement.create_player_caravan pen
+gm.caravan.create_player_caravan pen
 ```
 
 **Output:**
@@ -42,7 +42,7 @@ The caravan will generate trade profits for your clan.
 ### Creating a Caravan With a Specific Companion Leader
 
 ```bash
-gm.settlement.create_player_caravan pen companion_hero
+gm.caravan.create_player_caravan pen companion_hero
 ```
 
 **Output:**
@@ -66,9 +66,9 @@ gm.query.hero_any clan:player occupation:wanderer
 
 **Managing Multiple Caravans:** You can create multiple player caravans for increased trade income:
 ```bash
-gm.settlement.create_player_caravan pen companion_1
-gm.settlement.create_player_caravan pravend companion_2
-gm.settlement.create_player_caravan vostrum companion_3
+gm.caravan.create_player_caravan pen companion_1
+gm.caravan.create_player_caravan pravend companion_2
+gm.caravan.create_player_caravan vostrum companion_3
 ```
 
 **Companion Requirements:** The specified leader must:
@@ -85,11 +85,12 @@ gm.settlement.create_player_caravan vostrum companion_3
 
 ## Related Commands
 
-- [API-Settlement-Overview](API-Settlement-Overview) - All settlement commands
-- [API-Settlement-create_notable_caravan](create_notable_caravan) - Create notable-owned caravans
-- [API-Settlement-spawn_wanderer](spawn_wanderer) - Spawn wanderer heroes
-- [gm.query.hero](API-Query-Hero-hero) - Find heroes by name
-- [gm.query.hero_any](API-Query-Hero-hero_any) - Advanced hero search
-- [gm.query.settlement](API-Query-Settlement) - Find settlements by name
+- [API-Caravan-Overview](API-Caravan-Overview) - All caravan commands
+- [API-Caravan-create_notable_caravan](API-Caravan-create_notable_caravan) - Create notable-owned caravans
+- [API-Caravan-disband_player_caravans](API-Caravan-disband_player_caravans) - Disband player caravans
+- [API-Caravan-disband_caravans](API-Caravan-disband_caravans) - Disband caravans by various filters
+- [gm.query.hero](../Query/API-Query-Hero-hero) - Find heroes by name
+- [gm.query.hero_any](../Query/API-Query-Hero-hero_any) - Advanced hero search
+- [gm.query.settlement](../Query/API-Query-Settlement-settlement) - Find settlements by name
 
-**Last Updated:** 2025-12-17
+**Last Updated:** 2025-01-07
