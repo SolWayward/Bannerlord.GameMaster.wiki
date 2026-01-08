@@ -68,6 +68,16 @@ Control bandit parties and hideouts across Calradia. Monitor bandit populations,
 
 ---
 
+### [CARAVAN] Caravan Management
+
+**Commands:** 8 | **Status:** STABLE
+
+Create and manage trade caravans across Calradia. Control caravan ownership between player, notables, and NPC lords. Count existing caravans, disband caravans by owner type, and customize the economic landscape through strategic caravan management.
+
+[View Caravan Management Commands](API-Caravan-Overview)
+
+---
+
 ### [TROOP] Troop Management
 
 **Commands:** 7 | **Status:** STABLE
@@ -106,7 +116,8 @@ Advanced search and filtering system for heroes, clans, kingdoms, troops, and it
 | [CLAN] Clan | 15 | Clan operations and membership | [API-Clan-Overview](API-Clan-Overview) |
 | [KINGDOM] Kingdom | 8 | Kingdom control and diplomacy | [API-Kingdom-Overview](API-Kingdom-Overview) |
 | [SETTLEMENT] Settlement | 19 | Settlement properties and resources | [API-Settlement-Overview](API-Settlement-Overview) |
-| [BANDIT] Bandit | 4 | Bandit party and hideout control | [Bandit/API-Bandit-Overview](Bandit/API-Bandit-Overview) |
+| [BANDIT] Bandit | 4 | Bandit party and hideout control | [API-Bandit-Overview](API-Bandit-Overview) |
+| [CARAVAN] Caravan | 8 | Trade caravan control | [API-Caravan-Overview](API-Caravan-Overview) |
 | [TROOP] Troop | 7 | Military force management | [API-Troop-Overview](API-Troop-Overview) |
 | [ITEM] Item | 20 | Inventory and equipment control | [API-Item-Overview](API-Item-Overview) |
 | [QUERY] Query | 18 | Search and filter entities | [API-Query-Overview](API-Query-Overview) |
@@ -243,7 +254,8 @@ Commands that modify game state:
 - [Clan Management](API-Clan-Overview) - Clan operations
 - [Kingdom Management](API-Kingdom-Overview) - Kingdom control
 - [Settlement Management](API-Settlement-Overview) - Settlement properties and resources
-- [Bandit Management](Bandit/API-Bandit-Overview) - Bandit party and hideout control
+- [Bandit Management](API-Bandit-Overview) - Bandit party and hideout control
+- [Caravan Management](API-Caravan-Overview) - Trade caravan control
 - [Troop Management](API-Troop-Overview) - Military forces
 - [Item Management](API-Item-Overview) - Inventory control
 
