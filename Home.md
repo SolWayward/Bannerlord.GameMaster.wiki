@@ -64,7 +64,7 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 
 ## Recent Updates
 
-**Version 1.3.13.4** (2026-01-10)
+### **Version 1.3.13.4** (2026-01-10)
 Added Settlement commands to change which settlement a village is bound to
   - gm.settlement.set_village_bound_settlement <village> <settlement>
   - gm.settlement.set_village_trade_bound_settlement <village> <settlement>
@@ -76,7 +76,7 @@ Fixed Several Minor Hero Issues
   - Generated Heroes leading parties will no longer prefer to upgrade troops to cavalry, and will now upgrade troops more evenly
   - Generated Heroes now get assigned a random date to die based on them reaching a random age of 55-92 years old
 
-**Version 1.3.13.3** (2026-01-07)
+### **Version 1.3.13.3** (2026-01-07)
 Fixed settlement.set_culture
   - Changes now persist when saving / loading
   - notables are automatically set to new culture, ensuring recruits are proper culture
@@ -86,28 +86,28 @@ Caravans
   - Added several commands to clear caravan parties
   - Moved caravan creation commands from settlement to caravan command group
 
-**Version 1.3.13.2** (2026-01-06)
+### **Version 1.3.13.2** (2026-01-06)
 - gm.bandit.count - Display counts of all bandit parties and hideouts
 - gm.bandit.destroy_bandit_parties - Destroy bandit parties by type
 - gm.bandit.clear_hideouts - Clear bandit hideouts by type
 - gm.bandit.remove_all - Remove all bandit parties and hideouts
 
-**Version 1.3.13.1** (2025-12-27)
+### **Version 1.3.13.1** (2025-12-27)
 - gm.troops.upgrade_troops - Upgrade all troops to specified tier with ratio control
 - gm.troops.give_xp - Add experience points to all troops in party
 
-**Version 1.3.11.7** (2025-12-25)
+### **Version 1.3.11.7** (2025-12-25)
 - gm.kingdom.create_kingdom - Create new kingdoms with specified settlements
 - gm.kingdom.generate_kingdoms - Generate multiple kingdoms at once
 
-**Version 1.3.11.6** (2025-12-23)
+### **Version 1.3.11.6** (2025-12-23)
 - gm.kingdom.declare_alliance - Form alliances between kingdoms
 - gm.kingdom.call_ally_to_war - Call allies to join wars
 - gm.kingdom.trade_agreement - Establish trade agreements
 - gm.kingdom.pay_tribute - Set up tribute payments
 - gm.kingdom.get_tribute_info - Query tribute arrangements
 
-**Version 1.3.10.5** (2025-12-22)
+### **Version 1.3.10.5** (2025-12-22)
 - Added named argument notation support
 - Changed culture separator from semicolon to comma
 - Revamped clan generation system
@@ -116,7 +116,7 @@ Caravans
 - Extended custom name pools
 - Fixed issues with hero and clan creation
 
-**Version 1.0.0** (2025-12-16)
+### **Version 1.0.0** (2025-12-16)
 - Complete wiki restructuring with hierarchical organization
 - Added comprehensive command documentation
 - Implemented advanced query system
