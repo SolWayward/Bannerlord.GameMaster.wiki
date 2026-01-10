@@ -1,8 +1,8 @@
 # [SETTLEMENT] Settlement Management Commands
 
 **Category:** Settlement Management
-**Commands:** 17 commands
-**BLGM Version:** v1.3.13.3
+**Commands:** 19 commands
+**BLGM Version:** v1.3.13.4
 **Game Version:** v1.3.13
 **Status:** STABLE
 
@@ -28,6 +28,8 @@ All settlement commands require campaign mode to be active. Many operations dire
 |---------|-------------|----------|--------|
 | [gm.settlement.set_prosperity](API-Settlement-set_prosperity) | Set city/castle prosperity | Properties | STABLE |
 | [gm.settlement.set_hearths](API-Settlement-set_hearths) | Set village hearth value | Properties | STABLE |
+| [gm.settlement.set_village_bound_settlement](API-Settlement-set_village_bound_settlement) | Change village bound settlement | Village | STABLE |
+| [gm.settlement.set_village_trade_bound_settlement](API-Settlement-set_village_trade_bound_settlement) | Change village trade bound settlement | Village | STABLE |
 | [gm.settlement.rename](API-Settlement-rename) | Rename any settlement | Properties | STABLE |
 | [gm.settlement.reset_name](API-Settlement-reset_names) | Reset settlement to original name | Properties | STABLE |
 | [gm.settlement.reset_all_names](API-Settlement-reset_names) | Reset all settlements to original names | Properties | STABLE |

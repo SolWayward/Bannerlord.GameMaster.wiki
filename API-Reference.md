@@ -1,9 +1,9 @@
 # API Reference
 
 **Type:** API Documentation
-**BLGM Version:** v1.3.13.3
+**BLGM Version:** v1.3.13.4
 **Game Version:** v1.3.13
-**Last Updated:** 2025-01-07
+**Last Updated:** 1/10/2025
 
 ---
 
