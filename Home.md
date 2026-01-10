@@ -64,6 +64,28 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 
 ## Recent Updates
 
+**Version 1.3.13.4** (2026-01-10)
+Added Settlement commands to change which settlement a village is bound to
+  - gm.settlement.set_village_bound_settlement <village> <settlement>
+  - gm.settlement.set_village_trade_bound_settlement <village> <settlement>
+
+Fixed Several Minor Hero Issues
+  - Fixed generated heroes not showing their troop influence and captain perks in battle deployment
+  - Fixed generated heroes being level 10 with enough xp to go way beyond level 10 causing them to level up 10+ levels after one or two battles
+  - Fixed some heroes being generated at age 16 instead of as an adult
+  - Generated Heroes leading parties will no longer prefer to upgrade troops to cavalry, and will now upgrade troops more evenly
+  - Generated Heroes now get assigned a random date to die based on them reaching a random age of 55-92 years old
+
+**Version 1.3.13.3** (2026-01-07)
+Fixed settlement.set_culture
+  - Changes now persist when saving / loading
+  - notables are automatically set to new culture, ensuring recruits are proper culture
+  - Added optional parameter, passing true will also change any bound villages
+
+Caravans
+  - Added several commands to clear caravan parties
+  - Moved caravan creation commands from settlement to caravan command group
+
 **Version 1.3.13.2** (2026-01-06)
 - gm.bandit.count - Display counts of all bandit parties and hideouts
 - gm.bandit.destroy_bandit_parties - Destroy bandit parties by type
