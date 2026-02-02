@@ -187,10 +187,3 @@
 - [gm.query.troop_info](API-Query-Troop-troop_info)
 
 </details>
-
-<details>
-<summary><a href="API-System-Overview">System Commands</a></summary>
-
-*System overview and documentation*
-
-</details>
