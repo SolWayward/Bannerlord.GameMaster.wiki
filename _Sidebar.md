@@ -1,8 +1,6 @@
 ## Quick Links
 
-[🏠 Home](Home)  
-[Quick Reference](API-Reference)  
-[Syntax Guide](COMMAND_SYNTAX_GUIDE)
+[🏠 Home](Home) | [Quick Reference](API-Reference) | [Syntax Guide](COMMAND_SYNTAX_GUIDE)
 
 ---
 
