@@ -7,7 +7,7 @@
 ---
 
 <details>
-<summary><a href="Hero/API-Hero-Overview">Hero Commands</a></summary>
+<summary><a href="API-Hero-Overview">Hero Commands</a></summary>
 
 - [gm.hero.add_gold](Hero/API-Hero-add_gold)
 - [gm.hero.add_hero_to_party](Hero/API-Hero-add_hero_to_party)
