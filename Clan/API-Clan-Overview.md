@@ -1,8 +1,8 @@
 # [CLAN] Clan Management Commands
 
 **Category:** Clan Management
-**Commands:** 15 commands
-**API Version:** 1.3.11.2
+**Commands:** 16 commands
+**API Version:** 1.3.13.16
 **Status:** STABLE
 
 ---
@@ -37,6 +37,7 @@ All clan commands require campaign mode to be active. Many operations permanentl
 | [gm.clan.set_leader](API-Clan-set_leader) | Change clan leader | Structure | STABLE |
 | [gm.clan.rename](API-Clan-rename) | Rename clan | Customization | STABLE |
 | [gm.clan.set_culture](API-Clan-set_culture) | Change clan culture | Customization | STABLE |
+| [gm.clan.equip_heroes](API-Clan-equip_heroes) | Equip all heroes in clan | Equipment | STABLE |
 | [gm.clan.destroy](API-Clan-destroy) | Destroy/eliminate clan | Structure | STABLE |
 
 ---
@@ -80,6 +81,12 @@ Commands for creating and modifying clan organizational structure.
 **gm.clan.set_leader** - Changes the clan's leader to a different member. The new leader must already be a member of the clan. This affects clan decision-making and political influence.
 
 **gm.clan.destroy** - Permanently destroys and eliminates a clan from the game. All clan properties and fiefs are lost, and member heroes lose their clan affiliation. This action is irreversible.
+
+### Equipment Management
+
+Commands for managing equipment for all heroes in a clan.
+
+**gm.clan.equip_heroes** - Equips all heroes in a clan with level-appropriate equipment based on their combat skills. By default only equips BLGM-created heroes to preserve native character appearances. Can optionally equip all heroes including native game characters. Equipment is culturally appropriate and weapon loadouts are derived from individual hero skills.
 
 ---
 
@@ -270,7 +277,7 @@ Tier 0-6 progression significantly impacts gameplay capabilities.
 
 ---
 
-**Last Updated:** 2025-12-16
-**API Version:** 1.3.11.2
+**Last Updated:** 2026-02-02
+**API Version:** 1.3.13.16
 
 [Return to API Reference](API-Reference) | [Home](Home)

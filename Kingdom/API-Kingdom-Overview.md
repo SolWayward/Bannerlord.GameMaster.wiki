@@ -1,8 +1,8 @@
 # [KINGDOM] Kingdom Management Commands
 
 **Category:** Kingdom Management
-**Commands:** 13 commands
-**API Version:** 1.3.11.7
+**Commands:** 14 commands
+**API Version:** 1.3.13.16
 **Status:** STABLE
 
 ---
@@ -35,6 +35,7 @@ All kingdom commands require campaign mode to be active. Many operations have fa
 | [gm.kingdom.pay_tribute](API-Kingdom-pay_tribute) | Establish tribute payment | Diplomacy | STABLE |
 | [gm.kingdom.get_tribute_info](API-Kingdom-get_tribute_info) | Query tribute arrangements | Diplomacy | STABLE |
 | [gm.kingdom.set_ruler](API-Kingdom-set_ruler) | Change kingdom ruler | Structure | STABLE |
+| [gm.kingdom.equip_heroes](API-Kingdom-equip_heroes) | Equip all heroes in kingdom | Equipment | STABLE |
 | [gm.kingdom.destroy](API-Kingdom-destroy) | Destroy/eliminate kingdom | Structure | STABLE |
 
 **Note:** Settlement ownership is now managed through [Settlement Commands](API-Settlement-Overview). Use `gm.settlement.set_owner`, `gm.settlement.set_owner_clan`, or `gm.settlement.set_owner_kingdom` instead of the deprecated `give_fief` commands.
@@ -84,6 +85,12 @@ Commands for modifying kingdom political structure.
 **gm.kingdom.set_ruler** - Changes the ruler of a kingdom by setting a new ruling clan. The specified hero becomes both the clan leader (if not already) and the kingdom ruler. This affects kingdom decision-making, diplomacy, and political influence.
 
 **gm.kingdom.destroy** - Permanently destroys and eliminates a kingdom from the game. All settlements are transferred to other kingdoms, member clans become independent, and all diplomatic relations are ended. This action is irreversible.
+
+### Equipment Management Commands
+
+Commands for managing equipment for all heroes across a kingdom.
+
+**gm.kingdom.equip_heroes** - Equips all heroes across all clans in a kingdom with level-appropriate equipment based on their combat skills. By default only equips BLGM-created heroes to preserve native character appearances. Can optionally equip all heroes including native game characters. Equipment is culturally appropriate and weapon loadouts are derived from individual hero skills. Useful for quickly outfitting entire kingdoms after generating new lords.
 
 ---
 
@@ -304,7 +311,7 @@ When clans are removed from kingdoms:
 
 ---
 
-**Last Updated:** 2025-12-25
-**API Version:** 1.3.11.7
+**Last Updated:** 2026-02-02
+**API Version:** 1.3.13.16
 
 [Return to API Reference](API-Reference) | [Home](Home)

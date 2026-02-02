@@ -1,8 +1,8 @@
 # [HERO] Hero Management Commands
 
 **Category:** Hero Management
-**Commands:** 17 commands
-**API Version:** 1.3.11.2
+**Commands:** 18 commands
+**API Version:** 1.3.13.16
 **Status:** STABLE
 
 ---
@@ -34,6 +34,7 @@ All hero management commands require campaign mode to be active. Many operations
 | [gm.hero.heal](API-Hero-heal) | Heal hero to full health | Attributes | STABLE |
 | [gm.hero.rename](API-Hero-rename) | Change hero's display name | Attributes | STABLE |
 | [gm.hero.set_culture](API-Hero-set_culture) | Change hero's culture | Attributes | STABLE |
+| [gm.hero.equip_hero](API-Hero-equip_hero) | Equip hero with skill-based equipment | Equipment | STABLE |
 | [gm.hero.set_relation](API-Hero-set_relation) | Set relationship between heroes | Relationships | STABLE |
 | [gm.hero.add_hero_to_party](API-Hero-add_hero_to_party) | Add hero to another's party | Party Management | STABLE |
 | [gm.hero.create_party](API-Hero-create_party) | Create party for hero | Party Management | STABLE |
@@ -74,6 +75,12 @@ Commands for modifying hero attributes, resources, and health.
 **gm.hero.add_gold** - Adds or subtracts gold from a hero's current amount. Use negative values to reduce gold.
 
 **gm.hero.heal** - Instantly heals a hero to maximum hit points. Cannot revive dead heroes.
+
+### Equipment Management Commands
+
+Commands for managing hero equipment and gear.
+
+**gm.hero.equip_hero** - Equips a hero with level-appropriate equipment based on their combat skills. The system analyzes hero skills to determine optimal weapon loadout (one-handed, two-handed, polearm, bow, crossbow, throwing, shield) and selects culturally appropriate armor and weapons for the specified tier. Tier can be specified or auto-calculated from hero level. Optionally replaces civilian equipment as well.
 
 ### Relationship Management Commands
 
@@ -340,7 +347,7 @@ Lords created through generation commands have these characteristics:
 
 ---
 
-**Last Updated:** 2025-12-17
-**API Version:** 1.3.11.2
+**Last Updated:** 2026-02-02
+**API Version:** 1.3.13.16
 
 [Return to API Reference](API-Reference) | [Home](Home)

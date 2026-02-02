@@ -1,9 +1,9 @@
 # API Reference
 
 **Type:** API Documentation
-**BLGM Version:** v1.3.13.4
+**BLGM Version:** v1.3.13.16
 **Game Version:** v1.3.13
-**Last Updated:** 1/10/2025
+**Last Updated:** 2/2/2026
 
 ---
 
@@ -19,7 +19,7 @@ All commands use the `gm.<category>.<command>` pattern and support flexible enti
 
 ### [HERO] Hero Management
 
-**Commands:** 17 | **Status:** STABLE
+**Commands:** 18 | **Status:** STABLE
 
 Manage individual heroes including their attributes, skills, relationships, health, and state. Control character creation, modification, teleportation, imprisonment, and death.
 
@@ -30,7 +30,7 @@ Manage individual heroes including their attributes, skills, relationships, heal
 
 ### [CLAN] Clan Management
 
-**Commands:** 15 | **Status:** STABLE
+**Commands:** 16 | **Status:** STABLE
 
 Create and manage clans, control membership, manage resources, and handle political affiliations. Build dynasties and manage clan hierarchies.
 
@@ -40,7 +40,7 @@ Create and manage clans, control membership, manage resources, and handle politi
 
 ### [KINGDOM] Kingdom Management
 
-**Commands:** 8 | **Status:** STABLE
+**Commands:** 14 | **Status:** STABLE
 
 Build and manage kingdoms, control diplomacy, manage clan membership, and shape the political landscape of Calradia.
 
@@ -112,9 +112,9 @@ Advanced search and filtering system for heroes, clans, kingdoms, troops, and it
 
 | Category | Commands | Primary Use | Overview Page |
 |----------|----------|-------------|---------------|
-| [HERO] Hero | 17 | Character management and modification | [API-Hero-Overview](API-Hero-Overview) |
-| [CLAN] Clan | 15 | Clan operations and membership | [API-Clan-Overview](API-Clan-Overview) |
-| [KINGDOM] Kingdom | 8 | Kingdom control and diplomacy | [API-Kingdom-Overview](API-Kingdom-Overview) |
+| [HERO] Hero | 18 | Character management and modification | [API-Hero-Overview](API-Hero-Overview) |
+| [CLAN] Clan | 16 | Clan operations and membership | [API-Clan-Overview](API-Clan-Overview) |
+| [KINGDOM] Kingdom | 14 | Kingdom control and diplomacy | [API-Kingdom-Overview](API-Kingdom-Overview) |
 | [SETTLEMENT] Settlement | 19 | Settlement properties and resources | [API-Settlement-Overview](API-Settlement-Overview) |
 | [BANDIT] Bandit | 4 | Bandit party and hideout control | [API-Bandit-Overview](API-Bandit-Overview) |
 | [CARAVAN] Caravan | 8 | Trade caravan control | [API-Caravan-Overview](API-Caravan-Overview) |
@@ -122,7 +122,7 @@ Advanced search and filtering system for heroes, clans, kingdoms, troops, and it
 | [ITEM] Item | 20 | Inventory and equipment control | [API-Item-Overview](API-Item-Overview) |
 | [QUERY] Query | 18 | Search and filter entities | [API-Query-Overview](API-Query-Overview) |
 
-**Total Commands:** 109
+**Total Commands:** 112
 
 ---
 

@@ -1,8 +1,29 @@
 # Bannerlord GameMaster Wiki
 
-**Version:** v1.3.13.4
+**Version:** v1.3.13.16
 **Game Version:** v1.3.13
-**Last Updated:** 1/10/2025
+**Last Updated:** 2/2/2026
+
+## System Console
+
+BLGM includes an optional system console that displays additional debug information alongside the game console. To enable the system console:
+
+**In-Game Command:**
+```bash
+gm.show_system_console
+```
+
+**Command Line Launch Option:**
+```
+/systemconsole
+```
+
+The system console is **optional** - all commands work in both the game console and system console. The system console additionally shows:
+- Debug output and logging
+- Detailed command execution information
+- System messages and warnings
+
+---
 
 ## Command Syntax Guidelines
 
@@ -49,10 +70,10 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 
 | Section | Description | Commands |
 |---------|-------------|----------|
-| [API Reference](API-Reference) | Complete command reference | 109 commands |
-| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 17 commands |
-| [Clan Management](API-Clan-Overview) | Control clans and memberships | 15 commands |
-| [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 8 commands |
+| [API Reference](API-Reference) | Complete command reference | 112 commands |
+| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 18 commands |
+| [Clan Management](API-Clan-Overview) | Control clans and memberships | 16 commands |
+| [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 14 commands |
 | [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 19 commands |
 | [Bandit Management](API-Bandit-Overview) | Control bandit parties and hideouts | 4 commands |
 | [Caravan Management](API-Caravan-Overview) | Create and manage trade caravans | 8 commands |
@@ -63,6 +84,16 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 ---
 
 ## Recent Updates
+
+### **Version 1.3.13.16** (2026-02-02)
+Added Equipment Commands for Heroes, Clans, and Kingdoms
+  - gm.hero.equip_hero - Equip hero with skill-based equipment
+  - gm.clan.equip_heroes - Equip all heroes in clan
+  - gm.kingdom.equip_heroes - Equip all heroes in kingdom
+  - Equipment system analyzes hero skills to determine optimal weapon loadout
+  - Automatically selects culturally appropriate equipment
+  - Tier can be specified or auto-calculated from hero level
+  - Optional includeNativeHeroes parameter to preserve native character appearances
 
 ### **Version 1.3.13.4** (2026-01-10)
 Added Settlement commands to change which settlement a village is bound to
