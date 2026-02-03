@@ -1,8 +1,13 @@
-# Bannerlord GameMaster Wiki
+# Bannerlord GameMaster User Command Wiki
 
 **Version:** v1.3.13.16
 **Game Version:** v1.3.13
 **Last Updated:** 2/2/2026
+
+This wiki is for players using BLGM to enhance their gameplay and contains documentation for the console commands provided by blgm  
+
+If you are looking for the developer Api reference, instead use the below link  
+[Developer API Reference](https://solwayward.github.io/Bannerlord.GameMaster/api/index)
 
 ## System Console
 
