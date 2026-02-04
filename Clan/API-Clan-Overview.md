@@ -1,8 +1,8 @@
 # [CLAN] Clan Management Commands
 
 **Category:** Clan Management
-**Commands:** 16 commands
-**API Version:** 1.3.13.16
+**Commands:** 17 commands
+**API Version:** 1.3.13.17
 **Status:** STABLE
 
 ---
@@ -37,6 +37,7 @@ All clan commands require campaign mode to be active. Many operations permanentl
 | [gm.clan.set_leader](API-Clan-set_leader) | Change clan leader | Structure | STABLE |
 | [gm.clan.rename](API-Clan-rename) | Rename clan | Customization | STABLE |
 | [gm.clan.set_culture](API-Clan-set_culture) | Change clan culture | Customization | STABLE |
+| [gm.clan.edit_banner](API-Clan-edit_banner) | Edit clan banner design | Customization | STABLE |
 | [gm.clan.equip_heroes](API-Clan-equip_heroes) | Equip all heroes in clan | Equipment | STABLE |
 | [gm.clan.destroy](API-Clan-destroy) | Destroy/eliminate clan | Structure | STABLE |
 
@@ -87,6 +88,16 @@ Commands for creating and modifying clan organizational structure.
 Commands for managing equipment for all heroes in a clan.
 
 **gm.clan.equip_heroes** - Equips all heroes in a clan with level-appropriate equipment based on their combat skills. By default only equips BLGM-created heroes to preserve native character appearances. Can optionally equip all heroes including native game characters. Equipment is culturally appropriate and weapon loadouts are derived from individual hero skills.
+
+### Customization
+
+Commands for customizing clan appearance and identity.
+
+**gm.clan.rename** - Changes the displayed name of a clan. Use single quotes for multi-word names. The clan's StringId remains unchanged, ensuring save compatibility.
+
+**gm.clan.set_culture** - Changes the cultural affiliation of a clan, affecting name pools, equipment preferences, and cultural bonuses. Useful for creating culturally diverse or cross-cultural clans.
+
+**gm.clan.edit_banner** - Opens the native banner editor for a specified clan, allowing full customization of the clan's banner design. When editing the banner of a ruling clan, the changes also affect the kingdom banner and all vassal clan displays.
 
 ---
 
@@ -277,7 +288,7 @@ Tier 0-6 progression significantly impacts gameplay capabilities.
 
 ---
 
-**Last Updated:** 2026-02-02
-**API Version:** 1.3.13.16
+**Last Updated:** 2026-02-04
+**API Version:** 1.3.13.17
 
 [Return to API Reference](API-Reference) | [Home](Home)

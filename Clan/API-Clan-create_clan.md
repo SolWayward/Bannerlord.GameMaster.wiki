@@ -5,7 +5,7 @@
 ## Syntax
 
 ```
-gm.clan.create_clan <clan_name> [leaderHero] [kingdom] [createParty] [companionCount]
+gm.clan.create_clan <clan_name> [leaderHero] [kingdom] [createParty] [companionCount] [culture]
 ```
 
 ## Parameters
@@ -17,6 +17,7 @@ gm.clan.create_clan <clan_name> [leaderHero] [kingdom] [createParty] [companionC
 | `kingdom` | string | No | Kingdom identifier (StringId or partial name) for the clan to join. If not specified or 'null', the clan is independent |
 | `createParty` | boolean | No | Whether to create a party for the clan leader (default: true) |
 | `companionCount` | integer | No | Number of companions to add to the leader's party (0-10, default: 2) |
+| `culture` | string | No | Culture pool for auto-generated leader. Use comma-separated list (e.g., vlandia,battania) or culture groups (main_cultures, bandit_cultures, all_cultures). Default: main_cultures |
 
 ## Named Arguments
 
@@ -30,18 +31,18 @@ This command supports **named argument notation**, allowing you to specify optio
 **Examples:**
 ```bash
 # Using named arguments
-gm.clan.create_clan name:'The Highland Clan' kingdom:empire companions:5
+gm.clan.create_clan name:'The Highland Clan' kingdom:empire companions:5 culture:vlandia
 
 # Specify only what you need
-gm.clan.create_clan 'House Stark' kingdom:sturgia party:true
+gm.clan.create_clan 'House Stark' kingdom:sturgia party:true culture:sturgia
 
 # Mix positional and named arguments
-gm.clan.create_clan NewClan myHero kingdom:empire companions:3
+gm.clan.create_clan NewClan myHero kingdom:empire companions:3 culture:empire
 ```
 
 ## Description
 
-Creates a new clan with the specified name. If no leader is specified, a new hero will be automatically generated as the clan leader. The clan can optionally be assigned to a kingdom and configured with various initial settings.
+Creates a new clan with the specified name. If no leader is specified, a new hero will be automatically generated as the clan leader from the specified culture pool. The clan can optionally be assigned to a kingdom and configured with various initial settings.
 
 The newly created clan:
 - Has the specified hero as its leader (or an auto-generated leader)
@@ -51,7 +52,7 @@ The newly created clan:
 - Fully functional and ready for recruitment and expansion
 - Persists through save/load cycles
 
-**Generated Clans Behavior:** When a leader is auto-generated, the clan acts like a normal clan and can be recruited by NPC kingdoms or by the player kingdom. The clan leader starts with a decent party and optional companions.
+**Generated Clans Behavior:** When a leader is auto-generated, the clan acts like a normal clan and can be recruited by NPC kingdoms or by the player kingdom. The clan leader starts with a decent party and optional companions. The leader's culture is randomly selected from the specified culture pool (defaults to main cultures).
 
 **IMPORTANT:** Use SINGLE QUOTES for multi-word clan names, as the TaleWorlds console removes double quotes from arguments.
 
@@ -105,8 +106,14 @@ gm.clan.create_clan TradingFamily null null false 0
 # Create clan with many companions
 gm.clan.create_clan 'War Band' myHero sturgia true 8
 
+# Create clan with specific culture
+gm.clan.create_clan name:'House Stark' kingdom:sturgia culture:sturgia companions:5
+
+# Create clan with multiple culture options
+gm.clan.create_clan TradingFamily null null false 0 vlandia,battania
+
 # Using named arguments for clarity
-gm.clan.create_clan name:'Elite Guards' kingdom:empire party:true companions:5
+gm.clan.create_clan name:'Elite Guards' kingdom:empire party:true companions:5 culture:empire
 ```
 
 ## Usage Tips
@@ -146,7 +153,22 @@ gm.clan.create_clan Traders null null false 0
 gm.clan.create_clan Warriors null null true 10
 
 # Using named arguments
-gm.clan.create_clan MyClan party:false companions:0
+gm.clan.create_clan MyClan party:false companions:0 culture:main_cultures
+```
+
+**Culture Selection:** Control the culture of auto-generated clan leaders:
+```bash
+# Default: main_cultures (vlandia, battania, empire, aserai, khuzait, sturgia)
+gm.clan.create_clan NewClan
+
+# Specific culture
+gm.clan.create_clan 'House Vlandia' null null true 3 vlandia
+
+# Multiple culture options
+gm.clan.create_clan Mercenaries null null true 5 vlandia,battania,sturgia
+
+# Using named arguments
+gm.clan.create_clan name:'Northern Clan' culture:sturgia,nord companions:4
 ```
 
 **After Creation:** Customize the new clan with additional commands:
@@ -200,7 +222,13 @@ gm.clan.create_clan 'Trading Co' leader:merchant_hero party:false
 
 **Clan Creation:** The new clan is created with default properties suitable for a tier 3 noble house. It can be customized immediately after creation using other clan management commands.
 
-**Auto-Generated Leaders:** When no leader is specified, the system creates a new lord with appropriate stats, equipment, and culture. The leader will have a random name from their culture's name pool.
+**Auto-Generated Leaders:** When no leader is specified, the system creates a new lord with appropriate stats, equipment, and culture from the specified culture pool. The leader will have a random name from their culture's name pool.
+
+**Culture Pool:** The culture parameter accepts:
+- **Single culture:** `vlandia`, `battania`, `empire`, `aserai`, `khuzait`, `sturgia`, `nord`
+- **Multiple cultures:** `vlandia,battania,empire` (comma-separated, no spaces)
+- **Culture groups:** `main_cultures`, `all_cultures`, `bandit_cultures`
+- **Default:** `main_cultures` if not specified
 
 **Party Creation:** By default, the clan leader gets a party with 10 basic troops and 20000 trade gold, plus the specified number of companions. This makes the clan immediately operational.
 
@@ -212,4 +240,6 @@ gm.clan.create_clan 'Trading Co' leader:merchant_hero party:false
 
 **Generated Clan Behavior:** Clans with auto-generated leaders behave like normal NPC clans. They can be recruited by kingdoms, expand their forces, and participate in wars. This makes them ideal for populating the world with new factions.
 
-**Last Updated:** 2025-12-22
+**Culture Matching:** When creating a clan for a specific kingdom, it's recommended to match the culture to the kingdom's culture for better immersion and gameplay balance.
+
+**Last Updated:** 2026-02-04

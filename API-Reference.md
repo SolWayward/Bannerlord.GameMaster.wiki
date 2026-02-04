@@ -1,9 +1,9 @@
 # API Reference
 
 **Type:** API Documentation
-**BLGM Version:** v1.3.13.16
+**BLGM Version:** v1.3.13.17
 **Game Version:** v1.3.13
-**Last Updated:** 2/2/2026
+**Last Updated:** 2/4/2026
 
 ---
 
@@ -30,7 +30,7 @@ Manage individual heroes including their attributes, skills, relationships, heal
 
 ### [CLAN] Clan Management
 
-**Commands:** 16 | **Status:** STABLE
+**Commands:** 17 | **Status:** STABLE
 
 Create and manage clans, control membership, manage resources, and handle political affiliations. Build dynasties and manage clan hierarchies.
 
@@ -113,7 +113,7 @@ Advanced search and filtering system for heroes, clans, kingdoms, troops, and it
 | Category | Commands | Primary Use | Overview Page |
 |----------|----------|-------------|---------------|
 | [HERO] Hero | 18 | Character management and modification | [API-Hero-Overview](API-Hero-Overview) |
-| [CLAN] Clan | 16 | Clan operations and membership | [API-Clan-Overview](API-Clan-Overview) |
+| [CLAN] Clan | 17 | Clan operations and membership | [API-Clan-Overview](API-Clan-Overview) |
 | [KINGDOM] Kingdom | 14 | Kingdom control and diplomacy | [API-Kingdom-Overview](API-Kingdom-Overview) |
 | [SETTLEMENT] Settlement | 19 | Settlement properties and resources | [API-Settlement-Overview](API-Settlement-Overview) |
 | [BANDIT] Bandit | 4 | Bandit party and hideout control | [API-Bandit-Overview](API-Bandit-Overview) |
@@ -122,7 +122,7 @@ Advanced search and filtering system for heroes, clans, kingdoms, troops, and it
 | [ITEM] Item | 20 | Inventory and equipment control | [API-Item-Overview](API-Item-Overview) |
 | [QUERY] Query | 18 | Search and filter entities | [API-Query-Overview](API-Query-Overview) |
 
-**Total Commands:** 112
+**Total Commands:** 113
 
 ---
 

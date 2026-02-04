@@ -1,8 +1,8 @@
 # Bannerlord GameMaster Wiki
 
-**Version:** v1.3.13.16
+**Version:** v1.3.13.17
 **Game Version:** v1.3.13
-**Last Updated:** 2/2/2026
+**Last Updated:** 2/4/2026
 
 ## System Console
 
@@ -70,9 +70,9 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 
 | Section | Description | Commands |
 |---------|-------------|----------|
-| [API Reference](API-Reference) | Complete command reference | 112 commands |
+| [API Reference](API-Reference) | Complete command reference | 113 commands |
 | [Hero Management](API-Hero-Overview) | Manage characters and relationships | 18 commands |
-| [Clan Management](API-Clan-Overview) | Control clans and memberships | 16 commands |
+| [Clan Management](API-Clan-Overview) | Control clans and memberships | 17 commands |
 | [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 14 commands |
 | [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 19 commands |
 | [Bandit Management](API-Bandit-Overview) | Control bandit parties and hideouts | 4 commands |
@@ -84,6 +84,15 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 ---
 
 ## Recent Updates
+
+### **Version 1.3.13.17** (2026-02-04)
+Added Banner Editor and Culture Selection
+  - gm.clan.edit_banner - Open the native banner editor for any clan
+  - When editing a ruling clan's banner, the kingdom banner is also updated
+  - Banner changes affect all vassal clans in the kingdom
+  - gm.clan.create_clan now supports optional culture parameter for auto-generated leaders
+  - Culture parameter accepts single cultures, multiple comma-separated cultures, or culture groups
+  - Default culture is main_cultures if not specified
 
 ### **Version 1.3.13.16** (2026-02-02)
 Added Equipment Commands for Heroes, Clans, and Kingdoms

@@ -38,6 +38,7 @@
 - [gm.clan.create_clan](API-Clan-create_clan)
 - [gm.clan.create_minor_clan](API-Clan-create_minor_clan)
 - [gm.clan.destroy](API-Clan-destroy)
+- [gm.clan.edit_banner](API-Clan-edit_banner)
 - [gm.clan.equip_heroes](API-Clan-equip_heroes)
 - [gm.clan.generate_clans](API-Clan-generate_clans)
 - [gm.clan.give_gold](API-Clan-give_gold)
