@@ -2,7 +2,7 @@
 
 **Category:** Kingdom Management
 **Commands:** 14 commands
-**API Version:** 1.3.13.16
+**API Version:** 1.3.14.1
 **Status:** STABLE
 
 ---
@@ -311,7 +311,7 @@ When clans are removed from kingdoms:
 
 ---
 
-**Last Updated:** 2026-02-02
-**API Version:** 1.3.13.16
+**Last Updated:** 2026-02-05
+**API Version:** 1.3.14.1
 
 [Return to API Reference](API-Reference) | [Home](Home)

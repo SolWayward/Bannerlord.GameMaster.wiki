@@ -1,8 +1,8 @@
 # [HERO] Hero Management Commands
 
 **Category:** Hero Management
-**Commands:** 18 commands
-**API Version:** 1.3.13.16
+**Commands:** 19 commands
+**API Version:** 1.3.14.1
 **Status:** STABLE
 
 ---
@@ -41,6 +41,7 @@ All hero management commands require campaign mode to be active. Many operations
 | [gm.hero.create_lord](API-Hero-create_lord) | Create fresh lord with minimal stats | Generation | STABLE |
 | [gm.hero.generate_lords](API-Hero-generate_lords) | Generate lords with good equipment | Generation | STABLE |
 | [gm.hero.create_companions](API-Hero-create_companions) | Create companions for a party | Generation | STABLE |
+| [gm.hero.edit_appearance](API-Hero-edit_appearance) | Open native face generator UI | Appearance | STABLE |
 
 ---
 
@@ -75,6 +76,12 @@ Commands for modifying hero attributes, resources, and health.
 **gm.hero.add_gold** - Adds or subtracts gold from a hero's current amount. Use negative values to reduce gold.
 
 **gm.hero.heal** - Instantly heals a hero to maximum hit points. Cannot revive dead heroes.
+
+### Appearance Management Commands
+
+Commands for modifying hero visual appearance.
+
+**gm.hero.edit_appearance** - Opens the native face generator UI to edit the specified hero's appearance. This allows full customization of facial features, hair, beard, and body properties for any hero in the game, not just the player character.
 
 ### Equipment Management Commands
 
@@ -347,7 +354,7 @@ Lords created through generation commands have these characteristics:
 
 ---
 
-**Last Updated:** 2026-02-02
-**API Version:** 1.3.13.16
+**Last Updated:** 2026-02-05
+**API Version:** 1.3.14.1
 
 [Return to API Reference](API-Reference) | [Home](Home)

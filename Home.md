@@ -1,8 +1,8 @@
 # Bannerlord GameMaster User Command Wiki
 
-**Version:** v1.3.13.17
-**Game Version:** v1.3.13
-**Last Updated:** 2/4/2026
+**Version:** v1.3.14.1
+**Game Version:** v1.3.14
+**Last Updated:** 2/5/2026
 
 This wiki is for players using BLGM to enhance their gameplay and contains documentation for the console commands provided by blgm  
 
@@ -75,8 +75,8 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 
 | Section | Description | Commands |
 |---------|-------------|----------|
-| [API Reference](API-Reference) | Complete command reference | 113 commands |
-| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 18 commands |
+| [API Reference](API-Reference) | Complete command reference | 114 commands |
+| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 19 commands |
 | [Clan Management](API-Clan-Overview) | Control clans and memberships | 17 commands |
 | [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 14 commands |
 | [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 19 commands |
@@ -89,6 +89,12 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 ---
 
 ## Recent Updates
+
+### **Version 1.3.14.1** (2026-02-05)
+Added Hero Appearance Editor
+  - gm.hero.edit_appearance - Open the native face generator UI to edit any hero's appearance
+  - Full customization of facial features, hair, beard, and body properties
+  - Works with any hero including lords, companions, wanderers, and notables
 
 ### **Version 1.3.13.17** (2026-02-04)
 Added Banner Editor and Culture Selection

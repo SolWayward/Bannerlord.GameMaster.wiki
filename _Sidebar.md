@@ -25,6 +25,7 @@
 - [gm.hero.set_culture](API-Hero-set_culture)
 - [gm.hero.set_gold](API-Hero-set_gold)
 - [gm.hero.set_relation](API-Hero-set_relation)
+- [gm.hero.edit_appearance](API-Hero-edit_appearance)
 
 </details>
 
