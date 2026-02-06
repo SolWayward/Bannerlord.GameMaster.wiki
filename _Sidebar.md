@@ -17,6 +17,7 @@
 - [gm.hero.heal](API-Hero-heal)
 - [gm.hero.imprison](API-Hero-imprison)
 - [gm.hero.kill](API-Hero-kill)
+- [gm.hero.open_inventory](API-Hero-open_inventory)
 - [gm.hero.release](API-Hero-release)
 - [gm.hero.remove_clan](API-Hero-remove_clan)
 - [gm.hero.rename](API-Hero-rename)

@@ -1,8 +1,8 @@
 # Bannerlord GameMaster User Command Wiki
 
-**Version:** v1.3.14.1
+**Version:** v1.3.14.2
 **Game Version:** v1.3.14
-**Last Updated:** 2/5/2026
+**Last Updated:** 2/6/2026
 
 This wiki is for players using BLGM to enhance their gameplay and contains documentation for the console commands provided by blgm  
 
@@ -75,8 +75,8 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 
 | Section | Description | Commands |
 |---------|-------------|----------|
-| [API Reference](API-Reference) | Complete command reference | 114 commands |
-| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 19 commands |
+| [API Reference](API-Reference) | Complete command reference | 115 commands |
+| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 20 commands |
 | [Clan Management](API-Clan-Overview) | Control clans and memberships | 17 commands |
 | [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 14 commands |
 | [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 19 commands |
@@ -89,6 +89,13 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 ---
 
 ## Recent Updates
+
+### **Version 1.3.14.2** (2026-02-06)
+Added Hero Inventory Management
+  - gm.hero.open_inventory - Open the native inventory screen for any hero
+  - View and transfer items between any two heroes' party inventories
+  - Equip items on any hero regardless of clan affiliation
+  - Supports hero-vs-hero inventory with synthetic roster support for cross-clan heroes
 
 ### **Version 1.3.14.1** (2026-02-05)
 Added Hero Appearance Editor

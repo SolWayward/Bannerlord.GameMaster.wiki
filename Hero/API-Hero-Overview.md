@@ -1,8 +1,8 @@
 # [HERO] Hero Management Commands
 
 **Category:** Hero Management
-**Commands:** 19 commands
-**API Version:** 1.3.14.1
+**Commands:** 20 commands
+**API Version:** 1.3.14.2
 **Status:** STABLE
 
 ---
@@ -35,6 +35,7 @@ All hero management commands require campaign mode to be active. Many operations
 | [gm.hero.rename](API-Hero-rename) | Change hero's display name | Attributes | STABLE |
 | [gm.hero.set_culture](API-Hero-set_culture) | Change hero's culture | Attributes | STABLE |
 | [gm.hero.equip_hero](API-Hero-equip_hero) | Equip hero with skill-based equipment | Equipment | STABLE |
+| [gm.hero.open_inventory](API-Hero-open_inventory) | Open native inventory screen for a hero | Inventory | STABLE |
 | [gm.hero.set_relation](API-Hero-set_relation) | Set relationship between heroes | Relationships | STABLE |
 | [gm.hero.add_hero_to_party](API-Hero-add_hero_to_party) | Add hero to another's party | Party Management | STABLE |
 | [gm.hero.create_party](API-Hero-create_party) | Create party for hero | Party Management | STABLE |
@@ -88,6 +89,12 @@ Commands for modifying hero visual appearance.
 Commands for managing hero equipment and gear.
 
 **gm.hero.equip_hero** - Equips a hero with level-appropriate equipment based on their combat skills. The system analyzes hero skills to determine optimal weapon loadout (one-handed, two-handed, polearm, bow, crossbow, throwing, shield) and selects culturally appropriate armor and weapons for the specified tier. Tier can be specified or auto-calculated from hero level. Optionally replaces civilian equipment as well.
+
+### Inventory Management Commands
+
+Commands for managing hero inventory through the native UI.
+
+**gm.hero.open_inventory** - Opens the native inventory screen for a specified hero, allowing item management and transfers. The hero's equipment is shown in the center panel, their party inventory on the left, and the other hero's (or player's) party inventory on the right. Supports cross-clan inventory access using synthetic roster support.
 
 ### Relationship Management Commands
 
@@ -354,7 +361,7 @@ Lords created through generation commands have these characteristics:
 
 ---
 
-**Last Updated:** 2026-02-05
-**API Version:** 1.3.14.1
+**Last Updated:** 2026-02-06
+**API Version:** 1.3.14.2
 
 [Return to API Reference](API-Reference) | [Home](Home)
