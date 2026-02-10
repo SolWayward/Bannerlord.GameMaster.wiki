@@ -5,14 +5,14 @@
 ## Syntax
 
 ```
-gm.clan.edit_banner [clan]
+gm.clan.edit_banner <clan>
 ```
 
 ## Parameters
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
-| `clan` | string | No | Clan identifier (StringId or partial name match). If not specified, opens the editor for the player's clan |
+| `clan` | string | Yes | Clan identifier (StringId or partial name match). If the clan is a ruler of a kingdom, then the kingdom banner and colors are updated |
 
 ## Named Arguments
 
@@ -21,15 +21,15 @@ This command supports **named argument notation**, allowing you to specify the c
 **Examples:**
 ```bash
 # Using named arguments
-gm.clan.edit_banner clan:empire_south
+gm.clan.edit_banner clan:'dey meroc'
 
 # Using positional argument
-gm.clan.edit_banner empire_south
+gm.clan.edit_banner player
 ```
 
 ## Description
 
-Opens the native Bannerlord banner editor for the specified clan, allowing you to customize the clan's banner design. If no clan is specified, the command opens the banner editor for the player's clan by default.
+Opens the native Bannerlord banner editor for the specified clan, allowing you to customize the clan's banner design. If the clan is the ruling clan of a kingdom, then the kingdom banner will be updated which will update the banner colors of vassal clans that are members of the kingdom. Vassal member clan banners can edited after updating the kingdom banner to diverge their banner colors from the kingdom colors. Clothing / Armor colors will always match the kingdom colors instead of the clan colors if the clan is a member of a kingdom, but shields will retain the clan colors over the kingdom colors.
 
 **Kingdom Banner Effects:** When you edit the banner for a clan that rules a kingdom, the changes will also update the kingdom's banner. This means all vassal clans that are members of that kingdom will reflect the new banner design, as kingdom banners are inherited from the ruling clan.
 
@@ -41,7 +41,7 @@ Opens the native Bannerlord banner editor for the specified clan, allowing you t
 
 ```bash
 # Open banner editor for player's clan
-gm.clan.edit_banner
+gm.clan.edit_banner player
 ```
 
 **Output:**
@@ -52,38 +52,19 @@ Opened banner editor for clan '{Player Clan Name}' (ID: {clan_id})
 ### Edit Specific Clan Banner
 
 ```bash
-# Edit banner for the Southern Empire clan
-gm.clan.edit_banner empire_south
+# Edit banner for the Western Empire ruling clan
+gm.clan.edit_banner comnos
 
-# Edit banner for Battania
-gm.clan.edit_banner battania
+# Edit banner for dey Rothad clan without having to use single quotes
+gm.clan.edit_banner rothad
 ```
-
-**Output:**
-```
-Opened banner editor for clan 'Southern Empire' (ID: clan_empire_south_1)
-```
-
-### Edit Ruling Clan Banner (Affects Kingdom)
-
-```bash
-# Edit the ruling clan's banner (this will also change the kingdom banner)
-gm.clan.edit_banner vlandia
-```
-
-**Output:**
-```
-Opened banner editor for clan 'Vlandia' (ID: clan_vlandia_1)
-```
-
-**Result:** The banner changes will affect both the Vlandia clan and the Kingdom of Vlandia, including all vassal clans' kingdom banner display.
 
 ## Usage Tips
 
-**Default to Player Clan:** If you omit the clan parameter, the command automatically opens the editor for your clan:
-```bash
-gm.clan.edit_banner
-```
+Clan names or clanIds can be used.
+
+If using clan names with spaces, use single quotes 'dey Rothad'
+Alternatively, you can just use rothad without single quotes omitting the dey
 
 **Find Clans:** Use query commands to find the exact clan identifier:
 ```bash
