@@ -24,7 +24,7 @@ WARNING: Due to Bannerlord's clan tier system, tiers can only be increased, not 
 ## Example
 
 ```bash
-gm.clan.set_tier empire_south 5
+gm.clan.set_tier clan_empire_south_1 5
 ```
 
 **Output:**
@@ -42,4 +42,7 @@ TIP: Clan tier requirements are based on renown thresholds defined by the game's
 - [API-Clan-add_renown](API-Clan-add_renown) - Add or subtract renown
 - [API-Clan-Overview](API-Clan-Overview) - Clan management overview
 
-**Last Updated:** 2025-12-16
+**Last Updated:** 2026-02-10
+
+**BLGM Version:** 1.3.14.3
+**Bannerlord Version:** e1.3.1

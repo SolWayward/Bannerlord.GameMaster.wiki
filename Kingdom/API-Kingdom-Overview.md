@@ -1,8 +1,8 @@
 # [KINGDOM] Kingdom Management Commands
 
 **Category:** Kingdom Management
-**Commands:** 14 commands
-**API Version:** 1.3.14.1
+**Commands:** 16 commands
+**API Version:** 1.3.14.3
 **Status:** STABLE
 
 ---
@@ -36,6 +36,8 @@ All kingdom commands require campaign mode to be active. Many operations have fa
 | [gm.kingdom.get_tribute_info](API-Kingdom-get_tribute_info) | Query tribute arrangements | Diplomacy | STABLE |
 | [gm.kingdom.set_ruler](API-Kingdom-set_ruler) | Change kingdom ruler | Structure | STABLE |
 | [gm.kingdom.equip_heroes](API-Kingdom-equip_heroes) | Equip all heroes in kingdom | Equipment | STABLE |
+| [gm.kingdom.edit_banner](API-Kingdom-edit_banner) | Open banner editor for kingdom's ruling clan | Banner | STABLE |
+| [gm.kingdom.sync_vassal_banners](API-Kingdom-sync_vassal_banners) | Sync vassal clan banner colors to kingdom | Banner | STABLE |
 | [gm.kingdom.destroy](API-Kingdom-destroy) | Destroy/eliminate kingdom | Structure | STABLE |
 
 **Note:** Settlement ownership is now managed through [Settlement Commands](API-Settlement-Overview). Use `gm.settlement.set_owner`, `gm.settlement.set_owner_clan`, or `gm.settlement.set_owner_kingdom` instead of the deprecated `give_fief` commands.
@@ -91,6 +93,14 @@ Commands for modifying kingdom political structure.
 Commands for managing equipment for all heroes across a kingdom.
 
 **gm.kingdom.equip_heroes** - Equips all heroes across all clans in a kingdom with level-appropriate equipment based on their combat skills. By default only equips BLGM-created heroes to preserve native character appearances. Can optionally equip all heroes including native game characters. Equipment is culturally appropriate and weapon loadouts are derived from individual hero skills. Useful for quickly outfitting entire kingdoms after generating new lords.
+
+### Banner Management Commands
+
+Commands for managing kingdom and clan banner colors.
+
+**gm.kingdom.edit_banner** - Opens the native banner editor for the kingdom's ruling clan. This is a shortcut so you don't need to look up the ruling clan ID first. Changes made to the ruling clan's banner will propagate to the kingdom and all vassal clans.
+
+**gm.kingdom.sync_vassal_banners** - Manually syncs all vassal clan banner colors back to match the kingdom's ruling clan banner colors. Useful if vassal clan banners were individually edited and you want to restore uniformity across the kingdom. WARNING: This will overwrite any custom clan banner colors for all member clans of the kingdom.
 
 ---
 
@@ -311,7 +321,7 @@ When clans are removed from kingdoms:
 
 ---
 
-**Last Updated:** 2026-02-05
-**API Version:** 1.3.14.1
+**Last Updated:** 2026-02-10
+**API Version:** 1.3.14.3
 
 [Return to API Reference](API-Reference) | [Home](Home)

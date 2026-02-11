@@ -22,7 +22,7 @@ Sets the clan's total gold by first zeroing all member gold, then distributing t
 ## Example
 
 ```bash
-gm.clan.set_gold empire_south 100000
+gm.clan.set_gold clan_empire_south_1 100000
 ```
 
 **Output:**
@@ -43,4 +43,7 @@ gm.clan.set_gold rebel_clan 0
 - [API-Clan-give_gold](API-Clan-give_gold) - Give gold to specific clan member
 - [API-Hero-set_gold](API-Hero-set_gold) - Set gold for individual hero
 
-**Last Updated:** 2025-12-16
+**Last Updated:** 2026-02-10
+
+**BLGM Version:** 1.3.14.3
+**Bannerlord Version:** e1.3.1

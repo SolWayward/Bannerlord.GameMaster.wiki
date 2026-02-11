@@ -1,8 +1,8 @@
 # Bannerlord GameMaster User Command Wiki
 
-**Version:** v1.3.14.2
+**Version:** v1.3.14.3
 **Game Version:** v1.3.14
-**Last Updated:** 2/6/2026
+**Last Updated:** 2/10/2026
 
 This wiki is for players using BLGM to enhance their gameplay and contains documentation for the console commands provided by blgm  
 
@@ -75,10 +75,10 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 
 | Section | Description | Commands |
 |---------|-------------|----------|
-| [API Reference](API-Reference) | Complete command reference | 115 commands |
+| [API Reference](API-Reference) | Complete command reference | 118 commands |
 | [Hero Management](API-Hero-Overview) | Manage characters and relationships | 20 commands |
-| [Clan Management](API-Clan-Overview) | Control clans and memberships | 17 commands |
-| [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 14 commands |
+| [Clan Management](API-Clan-Overview) | Control clans and memberships | 18 commands |
+| [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 16 commands |
 | [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 19 commands |
 | [Bandit Management](API-Bandit-Overview) | Control bandit parties and hideouts | 4 commands |
 | [Caravan Management](API-Caravan-Overview) | Create and manage trade caravans | 8 commands |
@@ -89,6 +89,12 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 ---
 
 ## Recent Updates
+
+### **Version 1.3.14.3** (2026-02-10)
+Added Banner Sync Commands
+  - gm.kingdom.sync_vassal_banners - Sync all vassal clan banner colors to the kingdom's ruling clan banner colors
+  - gm.kingdom.edit_banner - Shortcut to open the banner editor for a kingdom's ruling clan
+  - gm.clan.sync_kingdom_colors - Sync a single clan's banner colors to match the kingdom colors
 
 ### **Version 1.3.14.2** (2026-02-06)
 Added Hero Inventory Management

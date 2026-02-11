@@ -23,7 +23,7 @@ Adds renown to a clan's current amount. Use negative values to subtract renown. 
 
 Add 100 renown:
 ```bash
-gm.clan.add_renown empire_south 100
+gm.clan.add_renown clan_empire_south_1 100
 ```
 
 **Output:**
@@ -47,4 +47,7 @@ gm.clan.add_renown rebel_clan -50
 - [API-Clan-set_tier](API-Clan-set_tier) - Set clan tier (affects renown)
 - [API-Clan-Overview](API-Clan-Overview) - Clan management overview
 
-**Last Updated:** 2025-12-16
+**Last Updated:** 2026-02-10
+
+**BLGM Version:** 1.3.14.3
+**Bannerlord Version:** e1.3.1

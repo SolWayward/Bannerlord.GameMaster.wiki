@@ -5,7 +5,7 @@
 ## Syntax
 
 ```
-gm.clan.edit_banner <clan>
+gm.clan.edit_banner <clan> [removeExtraIcons:false]
 ```
 
 ## Parameters
@@ -13,6 +13,7 @@ gm.clan.edit_banner <clan>
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
 | `clan` | string | Yes | Clan identifier (StringId or partial name match). If the clan is a ruler of a kingdom, then the kingdom banner and colors are updated |
+| `removeExtraIcons` | bool | No | When `true`, removes all icons except the last one (main icon), centers it, and resets rotation. Defaults to `false`. If cancelled, the original multi-icon banner is fully restored. |
 
 ## Named Arguments
 
@@ -25,11 +26,17 @@ gm.clan.edit_banner clan:'dey meroc'
 
 # Using positional argument
 gm.clan.edit_banner player
+
+# Strip to single icon before editing
+gm.clan.edit_banner 'dey Meroc' removeExtraIcons:true
+gm.clan.edit_banner clan:sturgia removeExtraIcons:true
 ```
 
 ## Description
 
 Opens the native Bannerlord banner editor for the specified clan, allowing you to customize the clan's banner design. If the clan is the ruling clan of a kingdom, then the kingdom banner will be updated which will update the banner colors of vassal clans that are members of the kingdom. Vassal member clan banners can edited after updating the kingdom banner to diverge their banner colors from the kingdom colors. Clothing / Armor colors will always match the kingdom colors instead of the clan colors if the clan is a member of a kingdom, but shields will retain the clan colors over the kingdom colors.
+
+**Remove Extra Icons:** Many banners in Bannerlord have multiple layered icons. The banner editor only allows editing one icon at a time, and the primary (main) icon is often the last layer, hidden behind other decorative layers. Using `removeExtraIcons:true` strips all icons except the main icon, centers it, and resets its rotation to 0. This allows you to clearly see and edit the primary icon. If you cancel the editor, the original multi-icon banner is fully restored. This also works on single-icon banners to reset a rotated or off-center icon.
 
 **Kingdom Banner Effects:** When you edit the banner for a clan that rules a kingdom, the changes will also update the kingdom's banner. This means all vassal clans that are members of that kingdom will reflect the new banner design, as kingdom banners are inherited from the ruling clan.
 
@@ -52,11 +59,26 @@ Opened banner editor for clan '{Player Clan Name}' (ID: {clan_id})
 ### Edit Specific Clan Banner
 
 ```bash
-# Edit banner for the Western Empire ruling clan
-gm.clan.edit_banner comnos
+# Edit banner for Meroc clan
+gm.clan.edit_banner Meroc
 
-# Edit banner for dey Rothad clan without having to use single quotes
-gm.clan.edit_banner rothad
+# Edit banner for dey Meroc clan using single quotes for multi-word name
+gm.clan.edit_banner 'dey Meroc'
+```
+
+### Edit Banner with Icon Stripping
+
+```bash
+# Strip multi-icon banner to single icon before editing
+gm.clan.edit_banner 'dey Meroc' removeExtraIcons:true
+
+# Reset rotation on a single-icon banner using named argument
+gm.clan.edit_banner clan:sturgia removeExtraIcons:true
+```
+
+**Output:**
+```
+Opened banner editor for clan 'dey Meroc' (ID: clan_dey_meroc) (stripped to single icon)
 ```
 
 ## Usage Tips
@@ -81,6 +103,12 @@ gm.query.clan --kingdom vlandia
 ```bash
 gm.clan.edit_banner clan:sturgia
 ```
+
+**Icon Stripping:** Use `removeExtraIcons:true` when:
+- The banner has multiple layered icons and you want to edit just the main icon
+- The main icon is rotated or off-center and you want to reset it
+- You want a cleaner starting point for redesigning the banner
+- If you cancel, the original banner is fully restored
 
 ## Related Commands
 
@@ -110,4 +138,7 @@ gm.clan.edit_banner clan:sturgia
 
 **Save Persistence:** Banner changes persist through save/load cycles and are stored with the clan data.
 
-**Last Updated:** 2026-02-04
+**Last Updated:** 2026-02-10
+
+**BLGM Version:** 1.3.14.3
+**Bannerlord Version:** e1.3.1

@@ -25,7 +25,7 @@ NOTE: Hero must be a member of the specified clan. Returns an error if the hero 
 ## Example
 
 ```bash
-gm.clan.give_gold empire_south lord_1_1 10000
+gm.clan.give_gold clan_empire_south_1 lord_1_1 10000
 ```
 
 **Output:**
@@ -42,4 +42,7 @@ Clan total gold: {previous_clan_gold} → {new_clan_gold}
 - [API-Clan-set_gold](API-Clan-set_gold) - Set total clan gold
 - [API-Hero-add_gold](API-Hero-add_gold) - Add gold to individual hero
 
-**Last Updated:** 2025-12-16
+**Last Updated:** 2026-02-10
+
+**BLGM Version:** 1.3.14.3
+**Bannerlord Version:** e1.3.1

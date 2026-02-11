@@ -24,7 +24,7 @@ NOTE: The hero must already be a member of the specified clan. Returns an error 
 ## Example
 
 ```bash
-gm.clan.set_leader empire_south lord_1_1
+gm.clan.set_leader clan_empire_south_1 lord_1_1
 ```
 
 **Output:**
@@ -38,4 +38,7 @@ gm.clan.set_leader empire_south lord_1_1
 - [API-Clan-add_gold_leader](API-Clan-add_gold_leader) - Add gold to clan leader
 - [API-Clan-Overview](API-Clan-Overview) - Clan management overview
 
-**Last Updated:** 2025-12-16
+**Last Updated:** 2026-02-10
+
+**BLGM Version:** 1.3.14.3
+**Bannerlord Version:** e1.3.1

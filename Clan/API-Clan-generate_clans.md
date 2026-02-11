@@ -30,7 +30,7 @@ This command supports **named argument notation**, allowing you to specify optio
 **Examples:**
 ```bash
 # Using named arguments
-gm.clan.generate_clans count:10 cultures:vlandia,battania kingdom:empire
+gm.clan.generate_clans count:10 cultures:vlandia,battania kingdom:vlandia
 
 # Specify only what you need
 gm.clan.generate_clans 5 kingdom:sturgia companions:5
@@ -84,7 +84,7 @@ Generated 10 clan(s) and joined Vlandia (with parties) and 2 companions each
 ### Culture-Specific Generation
 
 ```bash
-# Generate 3 Empire clans
+# Generate 3 Imperial clans
 gm.clan.generate_clans 3 empire
 
 # Generate 5 clans from multiple cultures
@@ -98,7 +98,7 @@ gm.clan.generate_clans 10 main_cultures
 
 ```bash
 # Generate clans without parties (civilian/trading clans)
-gm.clan.generate_clans 3 empire null false 0
+gm.clan.generate_clans 3 empire vlandia false 0
 
 # Generate war-focused clans with many companions
 gm.clan.generate_clans 5 vlandia vlandia true 8
@@ -129,7 +129,7 @@ gm.clan.generate_clans 5
 gm.clan.generate_clans 5 vlandia null
 
 # Join specific kingdom
-gm.clan.generate_clans 10 empire empire
+gm.clan.generate_clans 10 empire empire_s
 gm.clan.generate_clans 5 vlandia,battania vlandia
 ```
 
@@ -160,7 +160,7 @@ gm.clan.generate_clans 5 main_cultures null true 8
 **Named Arguments for Complex Setups:**
 ```bash
 # Skip positional parameters
-gm.clan.generate_clans count:10 kingdom:empire companions:5
+gm.clan.generate_clans count:10 kingdom:vlandia companions:5
 
 # Specify only what matters
 gm.clan.generate_clans 5 cultures:battania parties:false
@@ -233,4 +233,7 @@ gm.query.culture bandit       # List bandit cultures only
 
 **Custom Names:** For custom clan names, use [`gm.clan.create_clan`](API-Clan-create_clan) instead, or use [`gm.clan.rename`](rename) after generation.
 
-**Last Updated:** 2025-12-22
+**Last Updated:** 2026-02-10
+
+**BLGM Version:** 1.3.14.3
+**Bannerlord Version:** e1.3.1

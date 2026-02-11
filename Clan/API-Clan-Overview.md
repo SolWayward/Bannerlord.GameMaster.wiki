@@ -1,8 +1,8 @@
 # [CLAN] Clan Management Commands
 
 **Category:** Clan Management
-**Commands:** 17 commands
-**API Version:** 1.3.13.17
+**Commands:** 18 commands
+**API Version:** 1.3.14.3
 **Status:** STABLE
 
 ---
@@ -38,6 +38,7 @@ All clan commands require campaign mode to be active. Many operations permanentl
 | [gm.clan.rename](API-Clan-rename) | Rename clan | Customization | STABLE |
 | [gm.clan.set_culture](API-Clan-set_culture) | Change clan culture | Customization | STABLE |
 | [gm.clan.edit_banner](API-Clan-edit_banner) | Edit clan banner design | Customization | STABLE |
+| [gm.clan.sync_kingdom_colors](API-Clan-sync_kingdom_colors) | Sync clan banner colors to kingdom | Customization | STABLE |
 | [gm.clan.equip_heroes](API-Clan-equip_heroes) | Equip all heroes in clan | Equipment | STABLE |
 | [gm.clan.destroy](API-Clan-destroy) | Destroy/eliminate clan | Structure | STABLE |
 
@@ -98,6 +99,8 @@ Commands for customizing clan appearance and identity.
 **gm.clan.set_culture** - Changes the cultural affiliation of a clan, affecting name pools, equipment preferences, and cultural bonuses. Useful for creating culturally diverse or cross-cultural clans.
 
 **gm.clan.edit_banner** - Opens the native banner editor for a specified clan, allowing full customization of the clan's banner design. When editing the banner of a ruling clan, the changes also affect the kingdom banner and all vassal clan displays.
+
+**gm.clan.sync_kingdom_colors** - Syncs an individual clan's banner colors back to match the kingdom's colors. Useful when a single clan's banner was edited and you want to restore it to the kingdom colors without affecting other clans. Cannot be used on the ruling clan (the ruling clan defines the kingdom colors). WARNING: This will overwrite the specified clan's banner colors.
 
 ---
 
@@ -288,7 +291,7 @@ Tier 0-6 progression significantly impacts gameplay capabilities.
 
 ---
 
-**Last Updated:** 2026-02-04
-**API Version:** 1.3.13.17
+**Last Updated:** 2026-02-10
+**API Version:** 1.3.14.3
 
 [Return to API Reference](API-Reference) | [Home](Home)

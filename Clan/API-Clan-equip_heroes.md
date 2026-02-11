@@ -34,7 +34,7 @@ This allows you to equip custom-generated heroes without modifying the equipment
 ### Example 1: Basic Usage
 Equip BLGM heroes in a clan with auto-calculated tier:
 ```bash
-gm.clan.equip_heroes empire_south
+gm.clan.equip_heroes clan_empire_south_1
 ```
 
 **Output:**
@@ -45,7 +45,7 @@ Equipped {count} heroes in {Clan Name} with tier {tier} equipment.
 ### Example 2: Specific Tier
 Equip clan heroes with tier 5 equipment:
 ```bash
-gm.clan.equip_heroes clan:empire_south tier:5
+gm.clan.equip_heroes clan:clan_empire_south_1 tier:5
 ```
 
 ### Example 3: Multi-Word Clan Name
@@ -56,7 +56,7 @@ gm.clan.equip_heroes 'Clan of the Southern Empire' tier:4 civilian:true
 ### Example 4: Include All Heroes
 Equip all heroes in clan, including native game characters:
 ```bash
-gm.clan.equip_heroes clan:empire_south includeNativeHeroes:true
+gm.clan.equip_heroes clan:clan_empire_south_1 includeNativeHeroes:true
 ```
 
 ### Example 5: Full Options
@@ -79,4 +79,7 @@ gm.clan.equip_heroes clan:battania tier:5 civilian:true includeNativeHeroes:fals
 - [API-Kingdom-equip_heroes](../Kingdom/API-Kingdom-equip_heroes) - Equip all heroes in a kingdom
 - [API-Clan-Overview](API-Clan-Overview) - Clan command overview
 
-**Last Updated:** 2026-02-02
+**Last Updated:** 2026-02-10
+
+**BLGM Version:** 1.3.14.3
+**Bannerlord Version:** e1.3.1

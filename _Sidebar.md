@@ -50,6 +50,7 @@
 - [gm.clan.set_leader](API-Clan-set_leader)
 - [gm.clan.set_renown](API-Clan-set_renown)
 - [gm.clan.set_tier](API-Clan-set_tier)
+- [gm.clan.sync_kingdom_colors](API-Clan-sync_kingdom_colors)
 
 </details>
 
@@ -62,6 +63,7 @@
 - [gm.kingdom.declare_alliance](API-Kingdom-declare_alliance)
 - [gm.kingdom.declare_war](API-Kingdom-declare_war)
 - [gm.kingdom.destroy](API-Kingdom-destroy)
+- [gm.kingdom.edit_banner](API-Kingdom-edit_banner)
 - [gm.kingdom.equip_heroes](API-Kingdom-equip_heroes)
 - [gm.kingdom.generate_kingdoms](API-Kingdom-generate_kingdoms)
 - [gm.kingdom.get_tribute_info](API-Kingdom-get_tribute_info)
@@ -69,6 +71,7 @@
 - [gm.kingdom.pay_tribute](API-Kingdom-pay_tribute)
 - [gm.kingdom.remove_clan](API-Kingdom-remove_clan)
 - [gm.kingdom.set_ruler](API-Kingdom-set_ruler)
+- [gm.kingdom.sync_vassal_banners](API-Kingdom-sync_vassal_banners)
 - [gm.kingdom.trade_agreement](API-Kingdom-trade_agreement)
 
 </details>

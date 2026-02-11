@@ -24,7 +24,7 @@ NOTE: Gold is distributed to all living clan members, not just the leader. The C
 ## Example
 
 ```bash
-gm.clan.add_gold empire_south 50000
+gm.clan.add_gold clan_empire_south_1 50000
 ```
 
 **Output:**
@@ -40,4 +40,7 @@ Clan gold changed from {previous_gold} to {new_gold}.
 - [API-Clan-give_gold](API-Clan-give_gold) - Give gold to specific clan member
 - [API-Hero-add_gold](API-Hero-add_gold) - Add gold to individual hero
 
-**Last Updated:** 2025-12-16
+**Last Updated:** 2026-02-10
+
+**BLGM Version:** 1.3.14.3
+**Bannerlord Version:** e1.3.1

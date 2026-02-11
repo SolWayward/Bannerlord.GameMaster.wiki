@@ -28,7 +28,7 @@ NOTE: If the clan is already part of the target kingdom, the command will return
 
 Add a clan as a vassal (default):
 ```bash
-gm.kingdom.add_clan clan_battania_1 empire
+gm.kingdom.add_clan clan_battania_1 empire_s
 ```
 
 **Output:**
@@ -38,7 +38,7 @@ Clan Battania joined Empire as vassal from Previous Kingdom.
 
 Add a clan as a mercenary:
 ```bash
-gm.kingdom.add_clan clan_battania_1 empire asMercenary:true
+gm.kingdom.add_clan clan_battania_1 empire_s asMercenary:true
 ```
 
 **Output:**
@@ -62,4 +62,7 @@ gm.kingdom.add_clan aserai_clan vlandia
 - [gm.kingdom.set_ruler](set_ruler) - Change kingdom ruler
 - [gm.clan.create](API-Clan-create) - Create new clan
 
-**Last Updated:** 2026-02-05
+**Last Updated:** 2026-02-10
+
+**BLGM Version:** 1.3.14.3
+**Bannerlord Version:** e1.3.1

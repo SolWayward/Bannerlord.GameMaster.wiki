@@ -31,13 +31,13 @@ This command supports **named argument notation**, allowing you to specify optio
 **Examples:**
 ```bash
 # Using named arguments
-gm.clan.create_clan name:'The Highland Clan' kingdom:empire companions:5 culture:vlandia
+gm.clan.create_clan name:'The Highland Clan' kingdom:empire_s companions:5 culture:vlandia
 
 # Specify only what you need
 gm.clan.create_clan 'House Stark' kingdom:sturgia party:true culture:sturgia
 
 # Mix positional and named arguments
-gm.clan.create_clan NewClan myHero kingdom:empire companions:3 culture:empire
+gm.clan.create_clan NewClan myHero kingdom:empire_s companions:3 culture:empire
 ```
 
 ## Description
@@ -86,7 +86,7 @@ Created clan 'The Highland Clan' with Derthert as leader as independent (with pa
 
 ```bash
 # Create clan and join a kingdom
-gm.clan.create_clan 'House Redmont' null empire
+gm.clan.create_clan 'House Redmont' null vlandia
 
 # With existing hero as leader
 gm.clan.create_clan NewClan lord_v_1 vlandia
@@ -113,7 +113,7 @@ gm.clan.create_clan name:'House Stark' kingdom:sturgia culture:sturgia companion
 gm.clan.create_clan TradingFamily null null false 0 vlandia,battania
 
 # Using named arguments for clarity
-gm.clan.create_clan name:'Elite Guards' kingdom:empire party:true companions:5 culture:empire
+gm.clan.create_clan name:'Elite Guards' kingdom:empire_s party:true companions:5 culture:empire
 ```
 
 ## Usage Tips
@@ -134,7 +134,7 @@ gm.clan.create_clan NewClan null
 **Kingdom Assignment:** Specify a kingdom or use 'null' for independent:
 ```bash
 # Join a kingdom
-gm.clan.create_clan NewClan myHero empire
+gm.clan.create_clan NewClan myHero vlandia
 
 # Stay independent
 gm.clan.create_clan NewClan myHero null
@@ -196,7 +196,7 @@ gm.query.hero --clan none
 **Named Arguments for Complex Setups:**
 ```bash
 # Skip positional parameters
-gm.clan.create_clan name:'My Clan' kingdom:empire companions:5
+gm.clan.create_clan name:'My Clan' kingdom:vlandia companions:5
 
 # Specify only what matters
 gm.clan.create_clan 'Trading Co' leader:merchant_hero party:false
@@ -242,4 +242,7 @@ gm.clan.create_clan 'Trading Co' leader:merchant_hero party:false
 
 **Culture Matching:** When creating a clan for a specific kingdom, it's recommended to match the culture to the kingdom's culture for better immersion and gameplay balance.
 
-**Last Updated:** 2026-02-04
+**Last Updated:** 2026-02-10
+
+**BLGM Version:** 1.3.14.3
+**Bannerlord Version:** e1.3.1

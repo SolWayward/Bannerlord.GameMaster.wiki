@@ -23,7 +23,7 @@ Renames the specified clan. Use single quotes for multi-word names (double quote
 
 Rename a clan to a single word:
 ```bash
-gm.clan.rename empire_south NewClanName
+gm.clan.rename clan_empire_south_1 NewClanName
 ```
 
 **Output:**
@@ -33,12 +33,12 @@ Clan renamed from '{Previous Name}' to 'NewClanName' (ID: {clan_id})
 
 Rename with multi-word name:
 ```bash
-gm.clan.rename empire_south 'Southern Empire Lords'
+gm.clan.rename clan_empire_south_1 'Southern Empire Lords'
 ```
 
 Using named arguments:
 ```bash
-gm.clan.rename clan:empire_south newName:'Southern Empire Lords'
+gm.clan.rename clan:clan_empire_south_1 newName:'Southern Empire Lords'
 ```
 
 ## Notes
@@ -54,4 +54,7 @@ gm.clan.rename clan:empire_south newName:'Southern Empire Lords'
 - [API-Clan-Overview](API-Clan-Overview) - Clan command overview
 - [API-Hero-rename](../Hero/API-Hero-rename) - Rename a hero
 
-**Last Updated:** 2025-12-23
+**Last Updated:** 2026-02-10
+
+**BLGM Version:** 1.3.14.3
+**Bannerlord Version:** e1.3.1
