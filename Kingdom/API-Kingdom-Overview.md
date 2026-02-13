@@ -1,8 +1,8 @@
 # [KINGDOM] Kingdom Management Commands
 
 **Category:** Kingdom Management
-**Commands:** 16 commands
-**API Version:** 1.3.14.3
+**Commands:** 17 commands
+**API Version:** 1.3.14.4
 **Status:** STABLE
 
 ---
@@ -34,6 +34,7 @@ All kingdom commands require campaign mode to be active. Many operations have fa
 | [gm.kingdom.trade_agreement](API-Kingdom-trade_agreement) | Establish trade agreement | Diplomacy | STABLE |
 | [gm.kingdom.pay_tribute](API-Kingdom-pay_tribute) | Establish tribute payment | Diplomacy | STABLE |
 | [gm.kingdom.get_tribute_info](API-Kingdom-get_tribute_info) | Query tribute arrangements | Diplomacy | STABLE |
+| [gm.kingdom.rename](API-Kingdom-rename) | Rename a kingdom | Structure | STABLE |
 | [gm.kingdom.set_ruler](API-Kingdom-set_ruler) | Change kingdom ruler | Structure | STABLE |
 | [gm.kingdom.equip_heroes](API-Kingdom-equip_heroes) | Equip all heroes in kingdom | Equipment | STABLE |
 | [gm.kingdom.edit_banner](API-Kingdom-edit_banner) | Open banner editor for kingdom's ruling clan | Banner | STABLE |
@@ -83,6 +84,8 @@ Commands for managing diplomatic relations between kingdoms, including war, peac
 ### Structure Management Commands
 
 Commands for modifying kingdom political structure.
+
+**gm.kingdom.rename** - Renames a kingdom to a new name. Use single quotes for multi-word names. The name change is immediate and affects all references to the kingdom.
 
 **gm.kingdom.set_ruler** - Changes the ruler of a kingdom by setting a new ruling clan. The specified hero becomes both the clan leader (if not already) and the kingdom ruler. This affects kingdom decision-making, diplomacy, and political influence.
 
@@ -321,7 +324,7 @@ When clans are removed from kingdoms:
 
 ---
 
-**Last Updated:** 2026-02-10
-**API Version:** 1.3.14.3
+**Last Updated:** 2/13/2026
+**API Version:** 1.3.14.4
 
 [Return to API Reference](API-Reference) | [Home](Home)

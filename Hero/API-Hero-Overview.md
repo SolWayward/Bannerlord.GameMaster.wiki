@@ -1,8 +1,8 @@
 # [HERO] Hero Management Commands
 
 **Category:** Hero Management
-**Commands:** 20 commands
-**API Version:** 1.3.14.2
+**Commands:** 23 commands
+**API Version:** 1.3.14.4
 **Status:** STABLE
 
 ---
@@ -37,6 +37,9 @@ All hero management commands require campaign mode to be active. Many operations
 | [gm.hero.equip_hero](API-Hero-equip_hero) | Equip hero with skill-based equipment | Equipment | STABLE |
 | [gm.hero.open_inventory](API-Hero-open_inventory) | Open native inventory screen for a hero | Inventory | STABLE |
 | [gm.hero.set_relation](API-Hero-set_relation) | Set relationship between heroes | Relationships | STABLE |
+| [gm.hero.marry](API-Hero-marry) | Marry two heroes | Relationships | STABLE |
+| [gm.hero.divorce](API-Hero-divorce) | Divorce hero from spouse | Relationships | STABLE |
+| [gm.hero.impregnate](API-Hero-impregnate) | Make female hero pregnant | Relationships | STABLE |
 | [gm.hero.add_hero_to_party](API-Hero-add_hero_to_party) | Add hero to another's party | Party Management | STABLE |
 | [gm.hero.create_party](API-Hero-create_party) | Create party for hero | Party Management | STABLE |
 | [gm.hero.create_lord](API-Hero-create_lord) | Create fresh lord with minimal stats | Generation | STABLE |
@@ -101,6 +104,12 @@ Commands for managing hero inventory through the native UI.
 Commands for managing diplomatic and personal relationships between heroes.
 
 **gm.hero.set_relation** - Sets the relationship value between two heroes. Relations range from -100 (enemies) to 100 (close friends). Affects diplomacy, marriage eligibility, and hero interactions.
+
+**gm.hero.marry** - Marries two heroes together. The second hero joins the first hero's clan by default. Supports `forceMarriage` to bypass native validation (gender, age, relation checks) and `joinClan` to control clan transfer behavior.
+
+**gm.hero.divorce** - Divorces the specified hero from their current spouse. Both the hero and their spouse have their marriage status cleared. Only one hero needs to be specified.
+
+**gm.hero.impregnate** - Makes a female hero pregnant. Optionally specify a father, or the system will use the mother's spouse or a random nearby male hero. Supports `allowAnyCulture` to bypass culture restrictions.
 
 ### Hero Generation Commands
 
@@ -361,7 +370,7 @@ Lords created through generation commands have these characteristics:
 
 ---
 
-**Last Updated:** 2026-02-06
-**API Version:** 1.3.14.2
+**Last Updated:** 2/13/2026
+**API Version:** 1.3.14.4
 
 [Return to API Reference](API-Reference) | [Home](Home)
