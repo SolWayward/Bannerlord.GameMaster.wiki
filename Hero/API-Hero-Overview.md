@@ -1,7 +1,7 @@
 # [HERO] Hero Management Commands
 
 **Category:** Hero Management
-**Commands:** 24 commands
+**Commands:** 25 commands
 **API Version:** 1.3.14.5
 **Status:** STABLE
 
@@ -34,6 +34,7 @@ All hero management commands require campaign mode to be active. Many operations
 | [gm.hero.heal](API-Hero-heal) | Heal hero to full health | Attributes | STABLE |
 | [gm.hero.rename](API-Hero-rename) | Change hero's display name | Attributes | STABLE |
 | [gm.hero.set_culture](API-Hero-set_culture) | Change hero's culture | Attributes | STABLE |
+| [gm.hero.edit_appearance](API-Hero-edit_appearance) | Open native face generator UI | Appearance | STABLE |
 | [gm.hero.equip_hero](API-Hero-equip_hero) | Equip hero with skill-based equipment | Equipment | STABLE |
 | [gm.hero.open_inventory](API-Hero-open_inventory) | Open native inventory screen for a hero | Inventory | STABLE |
 | [gm.hero.set_relation](API-Hero-set_relation) | Set relationship between heroes | Relationships | STABLE |
@@ -46,7 +47,7 @@ All hero management commands require campaign mode to be active. Many operations
 | [gm.hero.create_lord](API-Hero-create_lord) | Create fresh lord with minimal stats | Generation | STABLE |
 | [gm.hero.generate_lords](API-Hero-generate_lords) | Generate lords with good equipment | Generation | STABLE |
 | [gm.hero.create_companions](API-Hero-create_companions) | Create companions for a party | Generation | STABLE |
-| [gm.hero.edit_appearance](API-Hero-edit_appearance) | Open native face generator UI | Appearance | STABLE |
+| [gm.hero.start_convrsation](API-Hero-start_conversation) | Start conversation with hero | Conversation | STABLE |
 
 ---
 

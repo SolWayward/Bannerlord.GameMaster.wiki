@@ -13,6 +13,7 @@
 - [gm.hero.create_lord](API-Hero-create_lord)
 - [gm.hero.create_party](API-Hero-create_party)
 - [gm.hero.divorce](API-Hero-divorce)
+- [gm.hero.edit_appearance](API-Hero-edit_appearance)
 - [gm.hero.edit_party](API-Hero-edit_party)
 - [gm.hero.equip_hero](API-Hero-equip_hero)
 - [gm.hero.generate_lords](API-Hero-generate_lords)
@@ -30,7 +31,7 @@
 - [gm.hero.set_culture](API-Hero-set_culture)
 - [gm.hero.set_gold](API-Hero-set_gold)
 - [gm.hero.set_relation](API-Hero-set_relation)
-- [gm.hero.edit_appearance](API-Hero-edit_appearance)
+- [gm.hero.start_convrsation](API-Hero-start_conversation)
 
 </details>
 
