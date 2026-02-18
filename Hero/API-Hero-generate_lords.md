@@ -5,7 +5,7 @@
 ## Syntax
 
 ```
-gm.hero.generate_lords <count> [cultures] [gender] [clan] [randomFactor]
+gm.hero.generate_lords <count> [cultures] [gender] [clan] [settlement] [randomFactor] [level] [age]
 ```
 
 ## Parameters
@@ -16,7 +16,10 @@ gm.hero.generate_lords <count> [cultures] [gender] [clan] [randomFactor]
 | `cultures` | string | No | Culture filter(s). Use commas to separate multiple cultures (e.g., vlandia,battania). Can also use group keywords: main_cultures (default), bandit_cultures, all_cultures. Run [`gm.query.culture`](API-Query-Culture-culture) to see available cultures |
 | `gender` | string | No | Gender filter: 'both'/'b' (default), 'male'/'m', or 'female'/'f' |
 | `clan` | string | No | Clan identifier (StringId or partial name match). If not specified, each lord is assigned to a different random clan |
+| `settlement` | string | No | Settlement for spawning parties or home settlement. Settlement StringId or partial name match. Defaults to automatic selection |
 | `randomFactor` | float | No | Template randomization factor (0.0-1.0). Default is 1.0. Controls how much the template is randomized within its constraints (1 = more variety and still good looking, 0 = less variety, better looking) |
+| `level` | integer | No | Target level for each lord (1-62). If not specified, a random level between 10-25 is assigned per hero |
+| `age` | integer | No | Age for each lord (minimum 18). If not specified, a random age between 18-30 is assigned per hero |
 
 ## Named Arguments
 
@@ -30,13 +33,13 @@ This command supports **named argument notation**, allowing you to specify optio
 **Examples:**
 ```bash
 # Using named arguments to skip positional parameters
-gm.hero.generate_lords count:10 gender:female
+gm.hero.generate_lords count:10 gender:female level:20 age:25
 
 # Specify cultures using named notation
-gm.hero.generate_lords 12 cultures:vlandia,battania gender:male
+gm.hero.generate_lords 12 cultures:vlandia,battania gender:male level:18
 
 # Mix positional and named arguments
-gm.hero.generate_lords 15 vlandia clan:player_faction
+gm.hero.generate_lords 15 vlandia clan:player_faction age:30
 ```
 
 ## Description
@@ -44,7 +47,8 @@ gm.hero.generate_lords 15 vlandia clan:player_faction
 Creates multiple lords from random templates with good equipment and decent stats. This command is ideal for quickly populating clans with capable lords ready for battle and governance. Each generated lord receives:
 
 - **Random Template:** Selected from available lord templates matching culture and gender filters
-- **Age:** 20-30 (randomly selected)
+- **Level:** 10-25 (randomly selected per hero), or a specific level if provided
+- **Age:** 18-30 (randomly selected per hero), or a specific age if provided
 - **Names:** Culture-appropriate names selected from their culture's name list
 - **Equipment:** High-tier armor and weapons matching their culture
 - **Occupation:** Lord
@@ -53,7 +57,7 @@ Creates multiple lords from random templates with good equipment and decent stat
 
 If no clan is specified, the command distributes lords across different clans to maintain balance. If a specific clan is provided, all generated lords join that clan.
 
-**Party Creation:** Lords will only be made party leaders if their clan is not at the maximum allowed parties for their tier. Otherwise, lords are created as regular family members. You can create parties for them later using [`gm.hero.create_party`](create_party).
+**Party Creation:** Lords will only be made party leaders if their clan is not at the maximum allowed parties for their tier. Otherwise, lords are created as regular family members. You can create parties for them later using [`gm.hero.create_party`](API-Hero-create_party).
 
 ## Examples
 
@@ -81,6 +85,22 @@ Created 15 lord(s):
 [15 Vlandian male lords added to player faction]
 ```
 
+### Generate Lords with Level and Age
+
+```bash
+# All lords at level 20
+gm.hero.generate_lords 10 vlandia level:20
+
+# All lords at age 40
+gm.hero.generate_lords 10 empire age:40
+
+# All lords at level 30 and age 35
+gm.hero.generate_lords 10 sturgia male level:30 age:35
+
+# Using positional arguments with level and age at the end
+gm.hero.generate_lords 12 aserai,sturgia,khuzait,empire both 'dey Meroc' pen 0.7 20 25
+```
+
 ### Culture and Gender Filtering
 
 ```bash
@@ -88,7 +108,7 @@ Created 15 lord(s):
 gm.hero.generate_lords 5 main_cultures female
 
 # Generate 7 female lords from specific cultures
-gm.hero.generate_lords 7 main_cultures female
+gm.hero.generate_lords 7 vlandia,battania female
 
 # Generate 2 female lords from bandit cultures
 gm.hero.generate_lords 2 bandit_cultures f 0.9
@@ -104,14 +124,24 @@ gm.hero.generate_lords 30 all_cultures m
 gm.hero.generate_lords 10 vlandia,battania,sturgia both
 
 # Generate 12 lords from multiple cultures with specific clan
-gm.hero.generate_lords 12 aserai,sturgia,khuzait,empire both 'dey Meroc' 0.7
+gm.hero.generate_lords 12 aserai,sturgia,khuzait,empire both 'dey Meroc' null 0.7
+```
+
+### Named Arguments - Full Control
+
+```bash
+# Specify everything using named arguments
+gm.hero.generate_lords count:12 cultures:aserai,sturgia,khuzait clan:'dey Meroc' settlement:quyaz level:18 age:28
+
+# Specify only what you need
+gm.hero.generate_lords count:10 clan:player_faction level:25
 ```
 
 ### Advanced Randomization Control
 
 ```bash
 # Generate lords with specific randomization factor
-gm.hero.generate_lords 5 main_cultures player_faction b 0.8
+gm.hero.generate_lords 5 main_cultures both player_faction null 0.8
 ```
 
 ## Usage Tips
@@ -146,6 +176,22 @@ gm.hero.generate_lords 10 main_cultures female
 gm.hero.generate_lords 10 main_cultures f
 ```
 
+**Level and Age Control:**
+```bash
+# Set specific level for all lords (1-62)
+gm.hero.generate_lords 10 vlandia level:40
+
+# Set specific age for all lords (18+)
+gm.hero.generate_lords 10 empire age:50
+
+# Set both level and age for all lords
+gm.hero.generate_lords 10 sturgia level:30 age:45
+
+# Default values when not specified:
+# Level: Random between 10-25 per hero
+# Age: Random between 18-30 per hero
+```
+
 **Smart Argument Parsing:** The command intelligently parses arguments:
 ```bash
 # Gender keyword detected first, cultures defaults to main_cultures
@@ -167,10 +213,10 @@ gm.hero.generate_lords 15 vlandia both
 gm.hero.generate_lords 10 vlandia
 
 # Less randomization for more template-like appearance
-gm.hero.generate_lords 10 vlandia both player_faction 0.5
+gm.hero.generate_lords 10 vlandia both player_faction null 0.5
 
 # Maximum randomization for unique appearances
-gm.hero.generate_lords 10 vlandia both player_faction 1.0
+gm.hero.generate_lords 10 vlandia both player_faction null 1.0
 ```
 
 **Multi-word Clan Names:** Use SINGLE QUOTES for clan names with spaces:
@@ -186,7 +232,7 @@ This creates 10 lords distributed across different clans.
 
 **Strengthening Weak Clans:** Reinforce clans that need more members:
 ```bash
-gm.hero.generate_lords 5 main_cultures both weakened_clan
+gm.hero.generate_lords 5 main_cultures both 'dey Meroc'
 ```
 
 **Query Available Cultures:** Use culture query command to see all available options:
@@ -208,12 +254,14 @@ gm.query.culture bandit       # List bandit cultures only
 **Use [`gm.hero.create_lord`](API-Hero-create_lord) when you want:**
 - A single lord with custom name
 - More control over naming
+- Party creation control (withParty / settlement)
 - Similar culture/gender filtering options
 
 ## Related Commands
 
 - [API-Hero-Overview](API-Hero-Overview) - All hero commands
 - [API-Hero-create_lord](API-Hero-create_lord) - Create single lord with custom name
+- [API-Hero-create_companions](API-Hero-create_companions) - Create companions for a party
 - [API-Hero-rename](API-Hero-rename) - Rename existing heroes
 - [gm.hero.set_age](API-Hero-set_age) - Adjust lord age
 - [gm.hero.set_clan](API-Hero-set_clan) - Transfer lord to different clan
@@ -226,7 +274,8 @@ gm.query.culture bandit       # List bandit cultures only
 
 **Random Generation:** Lords are created with random:
 - Gender based on filter (or 50/50 split if 'both')
-- Age (20-30 range)
+- Level (10-25 range, or specific level if provided)
+- Age (18-30 range, or specific age if provided)
 - Template selection from available lord templates matching culture and gender
 - Appearance (face, hair, body within template range controlled by randomFactor)
 - Names from their culture's name list
@@ -240,6 +289,10 @@ gm.query.culture bandit       # List bandit cultures only
 
 **Auto-naming:** Lords receive procedurally generated names based on their culture's name lists. For custom names, use [`gm.hero.create_lord`](API-Hero-create_lord) instead, or use [`gm.hero.rename`](API-Hero-rename) after creation.
 
-**Party Assignment Logic:** Lords are only made party leaders if their clan is below the maximum party count for their tier. Otherwise, they're created as clan members without parties. Use [`gm.hero.create_party`](create_party) to give them parties later.
+**Party Assignment Logic:** Lords are only made party leaders if their clan is below the maximum party count for their tier. Otherwise, they're created as clan members without parties. Use [`gm.hero.create_party`](API-Hero-create_party) to give them parties later.
 
-**Last Updated:** 2025-12-22
+**Level Range:** When specifying a level, valid values are 1-62. If not specified, a random level between 10-25 is assigned per hero. Higher levels result in better skills and attributes.
+
+**Age Range:** When specifying an age, the minimum is 18. If not specified, a random age between 18-30 is assigned per hero. Age affects various game mechanics including death probability and attribute decay at very high ages.
+
+**Last Updated:** 2026-02-16

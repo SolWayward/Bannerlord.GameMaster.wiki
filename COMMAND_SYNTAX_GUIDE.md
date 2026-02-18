@@ -134,6 +134,9 @@ gm.hero.generate_lords count:15 cultures:vlandia,battania gender:male clan:playe
 
 # Mixed approach
 gm.hero.generate_lords 15 cultures:vlandia,battania gender:male
+
+# With level and age
+gm.hero.generate_lords count:10 cultures:vlandia clan:player_faction level:20 age:30
 ```
 
 #### Create Single Lord with Custom Name
@@ -146,6 +149,12 @@ gm.hero.create_lord name:'Sir Percival' cultures:vlandia gender:male clan:player
 
 # Named with defaults
 gm.hero.create_lord name:'Sir Percival' clan:player_faction
+
+# With level and age
+gm.hero.create_lord name:'Lady Elara' cultures:empire gender:female level:15 age:22
+
+# Without party, at a settlement
+gm.hero.create_lord name:'Sir Aldric' clan:player_faction withParty:false settlement:pen_cannoc level:25
 ```
 
 #### Create Companions
@@ -158,6 +167,9 @@ gm.hero.create_companions count:5 hero:player cultures:vlandia,battania gender:f
 
 # Skip optional arguments
 gm.hero.create_companions count:5 hero:player gender:female
+
+# With level and age
+gm.hero.create_companions count:3 hero:player cultures:empire level:10 age:25
 ```
 
 ### Clan Generation

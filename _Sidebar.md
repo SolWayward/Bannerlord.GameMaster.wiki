@@ -13,6 +13,7 @@
 - [gm.hero.create_lord](API-Hero-create_lord)
 - [gm.hero.create_party](API-Hero-create_party)
 - [gm.hero.divorce](API-Hero-divorce)
+- [gm.hero.edit_party](API-Hero-edit_party)
 - [gm.hero.equip_hero](API-Hero-equip_hero)
 - [gm.hero.generate_lords](API-Hero-generate_lords)
 - [gm.hero.heal](API-Hero-heal)

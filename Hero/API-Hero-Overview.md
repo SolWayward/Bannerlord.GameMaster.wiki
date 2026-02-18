@@ -1,8 +1,8 @@
 # [HERO] Hero Management Commands
 
 **Category:** Hero Management
-**Commands:** 23 commands
-**API Version:** 1.3.14.4
+**Commands:** 24 commands
+**API Version:** 1.3.14.5
 **Status:** STABLE
 
 ---
@@ -42,6 +42,7 @@ All hero management commands require campaign mode to be active. Many operations
 | [gm.hero.impregnate](API-Hero-impregnate) | Make female hero pregnant | Relationships | STABLE |
 | [gm.hero.add_hero_to_party](API-Hero-add_hero_to_party) | Add hero to another's party | Party Management | STABLE |
 | [gm.hero.create_party](API-Hero-create_party) | Create party for hero | Party Management | STABLE |
+| [gm.hero.edit_party](API-Hero-edit_party) | Open native party editor for hero | Party Management | STABLE |
 | [gm.hero.create_lord](API-Hero-create_lord) | Create fresh lord with minimal stats | Generation | STABLE |
 | [gm.hero.generate_lords](API-Hero-generate_lords) | Generate lords with good equipment | Generation | STABLE |
 | [gm.hero.create_companions](API-Hero-create_companions) | Create companions for a party | Generation | STABLE |
@@ -93,6 +94,12 @@ Commands for managing hero equipment and gear.
 
 **gm.hero.equip_hero** - Equips a hero with level-appropriate equipment based on their combat skills. The system analyzes hero skills to determine optimal weapon loadout (one-handed, two-handed, polearm, bow, crossbow, throwing, shield) and selects culturally appropriate armor and weapons for the specified tier. Tier can be specified or auto-calculated from hero level. Optionally replaces civilian equipment as well.
 
+### Party Editor Commands
+
+Commands for managing party troop composition through the native UI.
+
+**gm.hero.edit_party** - Opens the native party editor UI for a hero's party. In single-hero mode, the left side is populated with all game troops (100 each) as a discard roster for freely adding or removing troops. In two-hero mode, troops can be transferred between both heroes' parties.
+
 ### Inventory Management Commands
 
 Commands for managing hero inventory through the native UI.
@@ -115,9 +122,11 @@ Commands for managing diplomatic and personal relationships between heroes.
 
 Commands for creating new hero characters.
 
-**gm.hero.create_lord** - Creates a fresh lord with minimal stats and equipment. Specify gender, name, and clan. The lord starts at age 20-24 with level 1 and only civilian clothes, ideal for customization. Random appearance is generated for uniqueness.
+**gm.hero.create_lord** - Creates a single lord from random templates with good gear and decent stats. Specify name, culture, gender, clan, party creation, settlement, randomization factor, level, and age. Default level is random 10-25 and default age is random 18-30. Supports `withParty` control and optional settlement placement.
 
-**gm.hero.generate_lords** - Creates multiple lords with good equipment and decent stats. Lords have age 30-40, level 15-25, and high-tier culturally appropriate equipment. Can specify count and clan, or let the system distribute lords across different clans for balance.
+**gm.hero.generate_lords** - Creates multiple lords with good equipment and decent stats. Default level is random 10-25 per hero and default age is random 18-30 per hero. High-tier culturally appropriate equipment. Can specify count, clan, settlement, level, and age. If no clan specified, lords are distributed across different clans for balance.
+
+**gm.hero.create_companions** - Creates companions and adds them directly to a party leader's party. Default level is random 1-14 per companion and default age is random 18-30. Supports culture, gender, randomization, level, and age parameters.
 
 ---
 
@@ -333,18 +342,26 @@ Hero age affects:
 Lords created through generation commands have these characteristics:
 
 **create_lord:**
-- Age: 20-24
-- Level: 1
-- Equipment: Civilian clothes only
+- Age: 18-30 (random, or specify with `age` parameter, minimum 18)
+- Level: 10-25 (random, or specify with `level` parameter, range 1-62)
+- Equipment: High-tier armor and weapons matching culture
 - Custom name specified by user
 - Random appearance
+- Optional party creation and settlement placement
 
 **generate_lords:**
-- Age: 30-40
-- Level: 15-25
-- Equipment: Tier 4+ armor, Tier 3+ weapons
-- Auto-generated names
+- Age: 18-30 per hero (random, or specify with `age` parameter, minimum 18)
+- Level: 10-25 per hero (random, or specify with `level` parameter, range 1-62)
+- Equipment: High-tier armor and weapons matching culture
+- Auto-generated culture-appropriate names
 - Random gender distribution
+
+**create_companions:**
+- Age: 18-30 per companion (random, or specify with `age` parameter, minimum 18)
+- Level: 1-14 per companion (random, or specify with `level` parameter, range 1-62)
+- Equipment: Basic equipment matching culture
+- Auto-generated culture-appropriate names
+- Added directly to specified party leader's party
 
 ---
 
@@ -370,7 +387,7 @@ Lords created through generation commands have these characteristics:
 
 ---
 
-**Last Updated:** 2/13/2026
-**API Version:** 1.3.14.4
+**Last Updated:** 2/17/2026
+**API Version:** 1.3.14.5
 
 [Return to API Reference](API-Reference) | [Home](Home)
