@@ -19,8 +19,6 @@ gm.clan.set_tier <clan> <tier>
 
 Sets the clan's tier level by adjusting renown to the appropriate threshold. Tier affects party size limits, companion capacity, and workshop limits.
 
-WARNING: Due to Bannerlord's clan tier system, tiers can only be increased, not decreased. Attempting to lower a tier will result in an error. This is a game engine limitation.
-
 ## Example
 
 ```bash
