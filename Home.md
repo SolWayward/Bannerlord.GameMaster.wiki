@@ -1,8 +1,8 @@
 # Bannerlord GameMaster User Command Wiki
 
-**Version:** v1.3.14.5
+**Version:** v1.3.14.10
 **Game Version:** v1.3.14
-**Last Updated:** 2/17/2026
+**Last Updated:** 3/1/2026
 
 This wiki is for players using BLGM to enhance their gameplay and contains documentation for the console commands provided by blgm  
 
@@ -75,8 +75,8 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 
 | Section | Description | Commands |
 |---------|-------------|----------|
-| [API Reference](API-Reference) | Complete command reference | 123 commands |
-| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 24 commands |
+| [API Reference](API-Reference) | Complete command reference | 126 commands |
+| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 27 commands |
 | [Clan Management](API-Clan-Overview) | Control clans and memberships | 18 commands |
 | [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 17 commands |
 | [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 19 commands |
@@ -89,6 +89,11 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 ---
 
 ## Recent Updates
+
+### **Version 1.3.14.10** (2026-03-01)
+Added Pregnancy Management Commands
+  - gm.hero.give_birth - Force immediate birth for a pregnant hero with optional father and child gender
+  - gm.hero.abort_pregnancy - Terminate a hero's pregnancy without delivering a child
 
 ### **Version 1.3.14.5** (2026-02-17)
 Added party editor command and optional level/age arguments to hero generation commands

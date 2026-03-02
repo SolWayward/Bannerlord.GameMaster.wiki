@@ -1,9 +1,9 @@
 # API Reference
 
 **Type:** API Documentation
-**BLGM Version:** v1.3.14.5
+**BLGM Version:** v1.3.14.10
 **Game Version:** v1.3.14
-**Last Updated:** 2/18/2026
+**Last Updated:** 3/1/2026
 
 ---
 
@@ -19,7 +19,7 @@ All commands use the `gm.<category>.<command>` pattern and support flexible enti
 
 ### [HERO] Hero Management
 
-**Commands:** 25 | **Status:** STABLE
+**Commands:** 27 | **Status:** STABLE
 
 Manage individual heroes including their attributes, skills, relationships, health, and state. Control character creation, modification, appearance editing, imprisonment, and death.
 
@@ -112,7 +112,7 @@ Advanced search and filtering system for heroes, clans, kingdoms, troops, and it
 
 | Category | Commands | Primary Use | Overview Page |
 |----------|----------|-------------|---------------|
-| [HERO] Hero | 25 | Character management and modification | [API-Hero-Overview](API-Hero-Overview) |
+| [HERO] Hero | 27 | Character management and modification | [API-Hero-Overview](API-Hero-Overview) |
 | [CLAN] Clan | 18 | Clan operations and membership | [API-Clan-Overview](API-Clan-Overview) |
 | [KINGDOM] Kingdom | 17 | Kingdom control and diplomacy | [API-Kingdom-Overview](API-Kingdom-Overview) |
 | [SETTLEMENT] Settlement | 19 | Settlement properties and resources | [API-Settlement-Overview](API-Settlement-Overview) |
@@ -122,7 +122,7 @@ Advanced search and filtering system for heroes, clans, kingdoms, troops, and it
 | [ITEM] Item | 20 | Inventory and equipment control | [API-Item-Overview](API-Item-Overview) |
 | [QUERY] Query | 18 | Search and filter entities | [API-Query-Overview](API-Query-Overview) |
 
-**Total Commands:** 124
+**Total Commands:** 126
 
 ---
 

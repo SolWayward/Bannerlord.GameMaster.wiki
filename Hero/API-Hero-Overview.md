@@ -1,8 +1,8 @@
 # [HERO] Hero Management Commands
 
 **Category:** Hero Management
-**Commands:** 25 commands
-**API Version:** 1.3.14.5
+**Commands:** 27 commands
+**API Version:** 1.3.14.10
 **Status:** STABLE
 
 ---
@@ -41,6 +41,8 @@ All hero management commands require campaign mode to be active. Many operations
 | [gm.hero.marry](API-Hero-marry) | Marry two heroes | Relationships | STABLE |
 | [gm.hero.divorce](API-Hero-divorce) | Divorce hero from spouse | Relationships | STABLE |
 | [gm.hero.impregnate](API-Hero-impregnate) | Make female hero pregnant | Relationships | STABLE |
+| [gm.hero.give_birth](API-Hero-give_birth) | Force immediate birth for pregnant hero | Relationships | STABLE |
+| [gm.hero.abort_pregnancy](API-Hero-abort_pregnancy) | Terminate pregnancy without birth | Relationships | STABLE |
 | [gm.hero.add_hero_to_party](API-Hero-add_hero_to_party) | Add hero to another's party | Party Management | STABLE |
 | [gm.hero.create_party](API-Hero-create_party) | Create party for hero | Party Management | STABLE |
 | [gm.hero.edit_party](API-Hero-edit_party) | Open native party editor for hero | Party Management | STABLE |
@@ -118,6 +120,10 @@ Commands for managing diplomatic and personal relationships between heroes.
 **gm.hero.divorce** - Divorces the specified hero from their current spouse. Both the hero and their spouse have their marriage status cleared. Only one hero needs to be specified.
 
 **gm.hero.impregnate** - Makes a female hero pregnant. Optionally specify a father, or the system will use the mother's spouse or a random nearby male hero. Supports `allowAnyCulture` to bypass culture restrictions.
+
+**gm.hero.give_birth** - Forces immediate birth for a pregnant hero, bypassing the normal pregnancy duration. Optionally specify the father and child gender. Delivers the offspring, fires native birth events, and clears pregnancy state.
+
+**gm.hero.abort_pregnancy** - Terminates a hero's pregnancy without delivering a child. Removes the pregnancy record and clears the pregnancy flag cleanly.
 
 ### Hero Generation Commands
 
@@ -388,7 +394,7 @@ Lords created through generation commands have these characteristics:
 
 ---
 
-**Last Updated:** 2/17/2026
-**API Version:** 1.3.14.5
+**Last Updated:** 3/1/2026
+**API Version:** 1.3.14.10
 
 [Return to API Reference](API-Reference) | [Home](Home)
