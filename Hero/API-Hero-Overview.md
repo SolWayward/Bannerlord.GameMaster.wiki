@@ -1,8 +1,8 @@
 # [HERO] Hero Management Commands
 
 **Category:** Hero Management
-**Commands:** 27 commands
-**API Version:** 1.3.14.10
+**Commands:** 40 commands
+**API Version:** 1.3.14.11
 **Status:** STABLE
 
 ---
@@ -35,6 +35,19 @@ All hero management commands require campaign mode to be active. Many operations
 | [gm.hero.rename](API-Hero-rename) | Change hero's display name | Attributes | STABLE |
 | [gm.hero.set_culture](API-Hero-set_culture) | Change hero's culture | Attributes | STABLE |
 | [gm.hero.edit_appearance](API-Hero-edit_appearance) | Open native face generator UI | Appearance | STABLE |
+| [gm.hero.save_appearance](API-Hero-save_appearance) | Save hero appearance to file | Appearance | STABLE |
+| [gm.hero.load_appearance](API-Hero-load_appearance) | Load saved appearance onto hero | Appearance | STABLE |
+| [gm.hero.list_appearances](API-Hero-list_appearances) | List all saved appearance files | Appearance | STABLE |
+| [gm.hero.save_development](API-Hero-save_development) | Save hero skills/attributes/perks to file | Development | STABLE |
+| [gm.hero.load_development](API-Hero-load_development) | Load saved development onto hero | Development | STABLE |
+| [gm.hero.list_developments](API-Hero-list_developments) | List all saved development files | Development | STABLE |
+| [gm.hero.save_traits](API-Hero-save_traits) | Save hero traits to file | Traits | STABLE |
+| [gm.hero.load_traits](API-Hero-load_traits) | Load saved traits onto hero | Traits | STABLE |
+| [gm.hero.list_traits](API-Hero-list_traits) | List all saved trait files | Traits | STABLE |
+| [gm.hero.export_character](API-Hero-export_character) | Export full character data to file | Character Sets | STABLE |
+| [gm.hero.load_character](API-Hero-load_character) | Load character set onto existing hero | Character Sets | STABLE |
+| [gm.hero.import_character](API-Hero-import_character) | Create new hero from character set file | Character Sets | STABLE |
+| [gm.hero.list_characters](API-Hero-list_characters) | List all saved character set files | Character Sets | STABLE |
 | [gm.hero.equip_hero](API-Hero-equip_hero) | Equip hero with skill-based equipment | Equipment | STABLE |
 | [gm.hero.open_inventory](API-Hero-open_inventory) | Open native inventory screen for a hero | Inventory | STABLE |
 | [gm.hero.set_relation](API-Hero-set_relation) | Set relationship between heroes | Relationships | STABLE |
@@ -90,6 +103,44 @@ Commands for modifying hero attributes, resources, and health.
 Commands for modifying hero visual appearance.
 
 **gm.hero.edit_appearance** - Opens the native face generator UI to edit the specified hero's appearance. This allows full customization of facial features, hair, beard, and body properties for any hero in the game, not just the player character.
+
+**gm.hero.save_appearance** - Saves a hero's appearance (face, hair, tattoos, body shape, height) to a JSON file. Age is not included. The saved file can be loaded onto any hero of the same gender.
+
+**gm.hero.load_appearance** - Loads a previously saved appearance onto a hero. Gender matching is enforced by default; use `force:true` to allow cross-gender loading.
+
+**gm.hero.list_appearances** - Lists all saved appearance files in the BLGM appearances directory.
+
+### Development Management Commands
+
+Commands for saving, loading, and managing hero skill progression.
+
+**gm.hero.save_development** - Saves a hero's full development state (skills, attributes, perks, focus points, XP, level) to a JSON file. The saved file can be applied to any hero.
+
+**gm.hero.load_development** - Loads a previously saved development state onto a hero. Level is recalculated after loading to match the loaded skills.
+
+**gm.hero.list_developments** - Lists all saved development files in the BLGM developments directory.
+
+### Trait Management Commands
+
+Commands for saving, loading, and managing hero traits.
+
+**gm.hero.save_traits** - Saves all of a hero's traits (personality, persona, political, role/skill) to a JSON file. Captures all traits including those added by mods.
+
+**gm.hero.load_traits** - Loads a previously saved trait set onto a hero. Traits not found in the current game session are skipped gracefully.
+
+**gm.hero.list_traits** - Lists all saved trait files in the BLGM traits directory.
+
+### Character Set Commands
+
+Commands for exporting, loading, and importing complete hero character snapshots.
+
+**gm.hero.export_character** - Exports a hero's complete data (appearance, development, traits, battle equipment, civilian equipment) to a single JSON character set file. The most comprehensive save option.
+
+**gm.hero.load_character** - Loads a character set file onto an existing hero. Applies appearance, development, traits, equipment, age, and culture. Does NOT change the hero's name, gender, StringId, MBGUID, or occupation.
+
+**gm.hero.import_character** - Creates a brand new hero using a previously exported character set file. The new hero receives all the saved visual and gameplay data with a fresh identity (new name, StringId, MBGUID).
+
+**gm.hero.list_characters** - Lists all saved character set files in the BLGM character sets directory.
 
 ### Equipment Management Commands
 
@@ -394,7 +445,7 @@ Lords created through generation commands have these characteristics:
 
 ---
 
-**Last Updated:** 3/1/2026
-**API Version:** 1.3.14.10
+**Last Updated:** 3/3/2026
+**API Version:** 1.3.14.11
 
 [Return to API Reference](API-Reference) | [Home](Home)

@@ -1,8 +1,8 @@
 # Bannerlord GameMaster User Command Wiki
 
-**Version:** v1.3.14.10
+**Version:** v1.3.14.11
 **Game Version:** v1.3.14
-**Last Updated:** 3/1/2026
+**Last Updated:** 3/3/2026
 
 This wiki is for players using BLGM to enhance their gameplay and contains documentation for the console commands provided by blgm  
 
@@ -75,8 +75,8 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 
 | Section | Description | Commands |
 |---------|-------------|----------|
-| [API Reference](API-Reference) | Complete command reference | 126 commands |
-| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 27 commands |
+| [API Reference](API-Reference) | Complete command reference | 139 commands |
+| [Hero Management](API-Hero-Overview) | Manage characters and relationships | 40 commands |
 | [Clan Management](API-Clan-Overview) | Control clans and memberships | 18 commands |
 | [Kingdom Management](API-Kingdom-Overview) | Build kingdoms and manage diplomacy | 17 commands |
 | [Settlement Management](API-Settlement-Overview) | Control settlements and properties | 19 commands |
@@ -89,6 +89,22 @@ gm.hero.generate_lords 10 vlandia, battania, sturgia
 ---
 
 ## Recent Updates
+
+### **Version 1.3.14.11** (2026-03-03)
+Added Hero Serialization & Character Set Commands
+  - gm.hero.save_appearance - Save a hero's appearance (face, hair, tattoos, body shape, height) to a JSON file
+  - gm.hero.load_appearance - Load a saved appearance onto any hero (gender-matched by default, use force:true to override)
+  - gm.hero.list_appearances - List all saved appearance files
+  - gm.hero.save_development - Save a hero's full development state (skills, attributes, perks, focus, XP, level) to a JSON file
+  - gm.hero.load_development - Load a saved development state onto any hero (level recalculated after load)
+  - gm.hero.list_developments - List all saved development files
+  - gm.hero.save_traits - Save all of a hero's traits to a JSON file (includes modded traits)
+  - gm.hero.load_traits - Load saved traits onto any hero (missing mod traits are skipped gracefully)
+  - gm.hero.list_traits - List all saved trait files
+  - gm.hero.export_character - Export a hero's complete character data (appearance + development + traits + equipment) to a single file
+  - gm.hero.load_character - Load a character set onto an existing hero (preserves name, gender, StringId, MBGUID, occupation)
+  - gm.hero.import_character - Create a brand new hero from a character set file with a fresh identity
+  - gm.hero.list_characters - List all saved character set files
 
 ### **Version 1.3.14.10** (2026-03-01)
 Added Pregnancy Management Commands
