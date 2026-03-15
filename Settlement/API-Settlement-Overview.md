@@ -2,8 +2,8 @@
 
 **Category:** Settlement Management
 **Commands:** 19 commands
-**BLGM Version:** v1.3.13.4
-**Game Version:** v1.3.13
+**BLGM Version:** v1.3.14.11
+**Game Version:** v1.3.14
 **Status:** STABLE
 
 ---
@@ -407,7 +407,7 @@ Spawned wanderers have age 25-35 and appear as settlement notables.
 
 ---
 
-**Last Updated:** 2025-01-07
-**API Version:** v1.3.13.3
+**Last Updated:** 2026-03-15
+**API Version:** v1.3.14.11
 
 [Return to API Reference](API-Reference) | [Home](Home)

@@ -3,7 +3,7 @@
 **Type:** API Documentation
 **BLGM Version:** v1.3.14.11
 **Game Version:** v1.3.14
-**Last Updated:** 3/3/2026
+**Last Updated:** 3/15/2026
 
 ---
 

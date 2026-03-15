@@ -109,6 +109,8 @@
 - [gm.settlement.set_culture](API-Settlement-set_culture)
 - [gm.settlement.set_hearths](API-Settlement-set_hearths)
 - [gm.settlement.set_loyalty](API-Settlement-set_loyalty)
+- [gm.settlement.set_owner](API-Settlement-set_owner)
+- [gm.settlement.set_owner_clan](API-Settlement-set_owner_clan)
 - [gm.settlement.set_prosperity](API-Settlement-set_prosperity)
 - [gm.settlement.set_security](API-Settlement-set_security)
 - [gm.settlement.set_village_bound_settlement](API-Settlement-set_village_bound_settlement)
